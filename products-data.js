@@ -10949,96 +10949,95 @@ const Products = [
     }
 },
 // ============================================================
-//  🔧 配件 → LEMKEN 645mm 圆盘耙片 (Disc Blade)
+//  🔧 配件 → LEMKEN 645mm 波浪形圆盘耙片 (Wavy Disc Blade)
 // ============================================================
 {
     id: "PT-014", 
     category: "parts",
     subCategory: null,
-    image: "/image/lemken-disc-blade.jpg", // 请替换为你的真实图片路径
+    image: "/image/lemken-wavy-disc-blade.jpg", // 请替换为你的真实图片路径
     name: {
-        en: "645x6mm LEMKEN Disc Blade - 5-Hole 'Daisy' Boron Steel Harrow Disc (SMART PART)",
-        es: "Disco de Grada LEMKEN 645x6mm - Disco de Arado de Acero al Boro de 5 Agujeros (SMART PART)",
-        fr: "Disque de Pulvérisateur LEMKEN 645x6mm - Disque de Herse en Acier au Bore à 5 Trous (SMART PART)",
-        ar: "قرص محراث LEMKEN 645×6 ملم - قرص من الفولاذ البوروني بخمسة ثقوب (SMART PART)",
-        ru: "Диск бороны LEMKEN 645x6 мм - 5-отверстный диск из борированной стали (SMART PART)",
-        pt: "Disco de Grade LEMKEN 645x6mm - Disco de Arado de Aço Boro com 5 Furos (SMART PART)"
+        en: "645x6mm Wavy Disc Blade for LEMKEN Harrows - 5-Hole Boron Steel Blade",
+        es: "Disco Ondulado de 645x6mm para Gradas LEMKEN - Disco de Acero al Boro de 5 Agujeros",
+        fr: "Disque Ondulé 645x6mm pour Pulvérisateurs LEMKEN - Disque en Acier au Bore à 5 Trous",
+        ar: "قرص مموج 645×6 ملم لمحاريث LEMKEN - قرص من الفولاذ البوروني بـ 5 ثقوب",
+        ru: "Волнистый диск 645x6 мм для борон LEMKEN - 5-отверстный диск из борированной стали",
+        pt: "Disco Ondulado 645x6mm para Grades LEMKEN - Disco de Aço Boro com 5 Furos"
     },
     desc: {
-        en: "Upgrade your tillage equipment with this premium 645x6mm 'Daisy' disc blade, engineered specifically for LEMKEN agricultural machinery. Manufactured by SMART PART, this disc is crafted from high-grade boron steel, offering exceptional wear resistance and structural integrity in the most demanding soil conditions. Featuring a 5-hole flange design, it provides stable and secure mounting. It is a direct aftermarket replacement for OEM part numbers 34910029-SP, 34910030, and 34910031, delivering original quality performance at a competitive price.",
-        es: "Mejore su equipo de labranza con este disco de 645x6mm diseñado para maquinaria LEMKEN. Fabricado por SMART PART en acero al boro de alta calidad, ofrece una resistencia al desgaste excepcional. Con diseño de 5 agujeros, es un reemplazo directo para los números de pieza originales 34910029-SP, 34910030 y 34910031.",
-        fr: "Améliorez votre matériel de travail du sol avec ce disque de 645x6mm conçu pour les machines LEMKEN. Fabriqué par SMART PART en acier au bore de haute qualité, il offre une résistance à l'usure exceptionnelle. Avec une conception à 5 trous, c'est un remplacement direct pour les numéros de pièces d'origine 34910029-SP, 34910030 et 34910031.",
-        ar: "قم بترقية معدات الحراثة الخاصة بك مع قرص 645×6 ملم المصمم خصيصاً لآلات LEMKEN. تم تصنيعه بواسطة SMART PART من فولاذ البورون عالي الجودة، ويوفر مقاومة استثنائية للتآكل. يتميز بتصميم 5 ثقوب، وهو بديل مباشر لأرقام القطع الأصلية 34910029-SP و34910030 و34910031.",
-        ru: "Модернизируйте свою почвообрабатывающую технику с этим диском 645x6 мм, разработанным специально для техники LEMKEN. Произведенный компанией SMART PART из высококачественной борированной стали, он обеспечивает исключительную износостойкость. Благодаря 5-отверстному креплению он является прямой заменой оригинальным артикулам 34910029-SP, 34910030 и 34910031.",
-        pt: "Atualize seu equipamento de preparo do solo com este disco de 645x6mm projetado para máquinas LEMKEN. Fabricado pela SMART PART em aço boro de alta qualidade, oferece resistência excepcional ao desgaste. Com design de 5 furos, é uma substituição direta para os números de peça originais 34910029-SP, 34910030 e 34910031."
+        en: "Upgrade your tillage equipment with this premium 645x6mm wavy disc blade, engineered as a direct fitment for LEMKEN agricultural machinery. Manufactured from high-grade boron steel, this heavy-duty disc offers exceptional wear resistance and structural integrity in the most demanding soil conditions. Featuring a 5-hole flange design for stable and secure mounting, it serves as a reliable aftermarket replacement for OEM part numbers 34910029-SP, 34910030, and 34910031. Deliver original quality performance and extend the lifespan of your harrow at a competitive price.",
+        es: "Mejore su equipo de labranza con este disco ondulado de 645x6mm, diseñado para adaptarse directamente a la maquinaria agrícola LEMKEN. Fabricado en acero al boro de alta calidad, ofrece una resistencia al desgaste excepcional. Con diseño de 5 agujeros, es un reemplazo confiable para los números de pieza originales 34910029-SP, 34910030 y 34910031.",
+        fr: "Améliorez votre matériel de travail du sol avec ce disque ondulé de 645x6mm, conçu pour s'adapter directement aux machines agricoles LEMKEN. Fabriqué en acier au bore de haute qualité, il offre une résistance à l'usure exceptionnelle. Avec une conception à 5 trous, c'est un remplacement fiable pour les numéros de pièces d'origine 34910029-SP, 34910030 et 34910031.",
+        ar: "قم بترقية معدات الحراثة الخاصة بك مع هذا القرص المموج 645×6 ملم، المصمم ليتناسب مباشرة مع آلات LEMKEN الزراعية. مصنوع من فولاذ البورون عالي الجودة، ويوفر مقاومة استثنائية للتآكل. يتميز بتصميم 5 ثقوب، وهو بديل موثوق لأرقام القطع الأصلية 34910029-SP و34910030 و34910031.",
+        ru: "Модернизируйте свою почвообрабатывающую технику с этим волнистым диском 645x6 мм, разработанным для прямой установки на сельхозтехнику LEMKEN. Изготовленный из высококачественной борированной стали, он обеспечивает исключительную износостойкость. Благодаря 5-отверстному креплению он является надежной заменой оригинальным артикулам 34910029-SP, 34910030 и 34910031.",
+        pt: "Atualize seu equipamento de preparo do solo com este disco ondulado de 645x6mm, projetado para encaixe direto em máquinas agrícolas LEMKEN. Fabricado em aço boro de alta qualidade, oferece resistência excepcional ao desgaste. Com design de 5 furos, é uma substituição confiável para os números de peça originais 34910029-SP, 34910030 e 34910031."
     },
     features: {
         en: [
-            "Direct replacement for LEMKEN OEM part numbers: 34910029-SP, 34910030, 34910031",
-            "Manufactured from high-grade boron steel for superior wear resistance",
-            "6mm thickness ensures high impact strength and extended service life",
-            "5-hole flange design for stable and secure mounting",
+            "Direct aftermarket replacement for LEMKEN OEM part numbers: 34910029-SP, 34910030, 34910031",
+            "Manufactured from high-grade boron steel for superior wear resistance and longevity",
+            "6mm thickness ensures high impact strength and resistance to bending",
+            "5-hole flange design for stable, secure, and easy mounting",
             "645mm (25.4 inch) outer diameter for optimal soil penetration",
-            "Precision-engineered 'Daisy' (wavy) shape for effective soil mixing",
-            "Original SMART PART aftermarket quality guarantee",
-            "Weight: 13.8 kg per disc for optimal ground pressure"
+            "Precision-engineered wavy shape for effective soil mixing and residue management",
+            "Weight: 13.8 kg per disc for optimal ground pressure and stability",
+            "Strict quality control for reliable field performance"
         ],
         es: [
             "Reemplazo directo para números OEM de LEMKEN: 34910029-SP, 34910030, 34910031",
             "Fabricado en acero al boro de alta calidad para una resistencia superior",
-            "Grosor de 6mm para alta resistencia al impacto y vida útil prolongada",
-            "Diseño de brida de 5 agujeros para un montaje estable",
+            "Grosor de 6mm para alta resistencia al impacto y prevención de doblado",
+            "Diseño de brida de 5 agujeros para un montaje estable y seguro",
             "Diámetro exterior de 645mm para una penetración óptima",
-            "Forma 'margarita' (ondulada) diseñada con precisión para mezclar el suelo",
-            "Calidad original de posventa SMART PART",
-            "Peso: 13.8 kg por disco para una presión óptima"
+            "Forma ondulada diseñada con precisión para mezclar el suelo",
+            "Peso: 13.8 kg por disco para una presión óptima",
+            "Estricto control de calidad para un rendimiento fiable en el campo"
         ],
         fr: [
             "Remplacement direct pour les numéros OEM LEMKEN : 34910029-SP, 34910030, 34910031",
             "Fabriqué en acier au bore de haute qualité pour une résistance supérieure",
-            "Épaisseur de 6 mm pour une résistance aux chocs et une durée de vie prolongées",
+            "Épaisseur de 6 mm pour une résistance aux chocs et une prévention contre la flexion",
             "Conception à bride 5 trous pour un montage stable et sécurisé",
             "Diamètre extérieur de 645 mm pour une pénétration optimale",
-            "Forme 'marguerite' (ondulée) conçue avec précision pour le mélange du sol",
-            "Qualité aftermarket originale SMART PART",
-            "Poids : 13,8 kg par disque pour une pression au sol optimale"
+            "Forme ondulée conçue avec précision pour le mélange du sol",
+            "Poids : 13,8 kg par disque pour une pression au sol optimale",
+            "Contrôle qualité strict pour des performances fiables sur le terrain"
         ],
         ar: [
             "بديل مباشر لأرقام قطع LEMKEN الأصلية: 34910029-SP، 34910030، 34910031",
             "مصنوع من فولاذ البورون عالي الجودة لمقاومة تآكل فائقة",
-            "سمك 6 ملم يضمن قوة صدمة عالية وعمر خدمة أطول",
-            "تصميم شفة 5 ثقوب لتركيب مستقر وآمن",
+            "سمك 6 ملم يضمن قوة صدمة عالية ومقاومة للانحناء",
+            "تصميم شفة 5 ثقوب لتركيب مستقر وآمن وسهل",
             "قطر خارجي 645 ملم لاختراق التربة الأمثل",
-            "شكل 'الأقحوان' (مموج) المصمم بدقة لخلط التربة بفعالية",
-            "جودة ما بعد البيع الأصلية من SMART PART",
-            "الوزن: 13.8 كجم لكل قرص لضغط أرضي مثالي"
+            "شكل مموج مصمم بدقة لخلط التربة وإدارة المخلفات بفعالية",
+            "الوزن: 13.8 كجم لكل قرص لضغط أرضي مثالي واستقرار",
+            "رقابة صارمة على الجودة لأداء موثوق في الميدان"
         ],
         ru: [
             "Прямая замена оригинальным артикулам LEMKEN: 34910029-SP, 34910030, 34910031",
             "Изготовлен из высококачественной борированной стали для превосходной износостойкости",
-            "Толщина 6 мм обеспечивает высокую ударопрочность и увеличенный срок службы",
+            "Толщина 6 мм обеспечивает высокую ударопрочность и устойчивость к деформации",
             "Конструкция с 5 отверстиями для стабильного и надежного крепления",
             "Наружный диаметр 645 мм для оптимального проникновения в почву",
-            "Точная форма 'Ромашка' (волнистая) для эффективного перемешивания почвы",
-            "Оригинальное качество послепродажного обслуживания SMART PART",
-            "Вес: 13,8 кг на диск для оптимального давления на грунт"
+            "Точная волнистая форма для эффективного перемешивания почвы",
+            "Вес: 13,8 кг на диск для оптимального давления на грунт",
+            "Строгий контроль качества для надежной работы в поле"
         ],
         pt: [
             "Substituição direta para números de peça OEM LEMKEN: 34910029-SP, 34910030, 34910031",
             "Fabricado em aço boro de alta qualidade para resistência superior ao desgaste",
-            "Espessura de 6mm garante alta resistência ao impacto e vida útil prolongada",
+            "Espessura de 6mm garante alta resistência ao impacto e prevenção de dobras",
             "Design de flange de 5 furos para montagem estável e segura",
             "Diâmetro externo de 645mm para penetração ideal no solo",
-            "Forma 'margarida' (ondulada) projetada com precisão para mistura eficaz do solo",
-            "Qualidade original de pós-venda SMART PART",
-            "Peso: 13,8 kg por disco para pressão ideal no solo"
+            "Forma ondulada projetada com precisão para mistura eficaz do solo",
+            "Peso: 13,8 kg por disco para pressão ideal no solo",
+            "Controle de qualidade rigoroso para desempenho confiável no campo"
         ]
     },
     specs: {
         en: {
-            "Product Type": "Disc Blade (Daisy / Wavy)",
-            "Brand": "SMART PART",
-            "Machine Compatibility": "LEMKEN",
+            "Product Type": "Wavy Disc Blade",
+            "Machine Compatibility": "LEMKEN Harrows",
             "OEM Reference Numbers": "34910029-SP, 34910030, 34910031",
             "Diameter": "645 mm (25.4 inch)",
             "Thickness": "6 mm",
@@ -11047,9 +11046,8 @@ const Products = [
             "Weight": "13.8 kg"
         },
         es: {
-            "Tipo de Producto": "Disco de Grada (Margarita)",
-            "Marca": "SMART PART",
-            "Compatibilidad": "LEMKEN",
+            "Tipo de Producto": "Disco Ondulado",
+            "Compatibilidad": "Gradas LEMKEN",
             "Números OEM": "34910029-SP, 34910030, 34910031",
             "Diámetro": "645 mm",
             "Grosor": "6 mm",
@@ -11058,9 +11056,8 @@ const Products = [
             "Peso": "13.8 kg"
         },
         fr: {
-            "Type de Produit": "Disque de Pulvérisateur (Marguerite)",
-            "Marque": "SMART PART",
-            "Compatibilité": "LEMKEN",
+            "Type de Produit": "Disque Ondulé",
+            "Compatibilité": "Pulvérisateurs LEMKEN",
             "Numéros OEM": "34910029-SP, 34910030, 34910031",
             "Diamètre": "645 mm",
             "Épaisseur": "6 mm",
@@ -11069,9 +11066,8 @@ const Products = [
             "Poids": "13.8 kg"
         },
         ar: {
-            "نوع المنتج": "قرص محراث (أقحوان)",
-            "العلامة التجارية": "SMART PART",
-            "التوافق": "LEMKEN",
+            "نوع المنتج": "قرص مموج",
+            "التوافق": "محاريث LEMKEN",
             "أرقام OEM": "34910029-SP، 34910030، 34910031",
             "القطر": "645 ملم",
             "السمك": "6 ملم",
@@ -11080,9 +11076,8 @@ const Products = [
             "الوزن": "13.8 كجم"
         },
         ru: {
-            "Тип товара": "Диск бороны (Ромашка)",
-            "Бренд": "SMART PART",
-            "Совместимость": "LEMKEN",
+            "Тип товара": "Волнистый диск",
+            "Совместимость": "Бороны LEMKEN",
             "Оригинальные номера": "34910029-SP, 34910030, 34910031",
             "Диаметр": "645 мм",
             "Толщина": "6 мм",
@@ -11091,9 +11086,8 @@ const Products = [
             "Вес": "13.8 кг"
         },
         pt: {
-            "Tipo de Produto": "Disco de Grade (Margarida)",
-            "Marca": "SMART PART",
-            "Compatibilidade": "LEMKEN",
+            "Tipo de Produto": "Disco Ondulado",
+            "Compatibilidade": "Grades LEMKEN",
             "Números OEM": "34910029-SP, 34910030, 34910031",
             "Diâmetro": "645 mm",
             "Espessura": "6 mm",
@@ -11109,7 +11103,7 @@ const Products = [
         moq: "10 units",
         shipping: "FOB Qingdao / CIF available",
         application: "Soil preparation, tillage for LEMKEN disc harrows",
-        customization: "Bulk packaging options available. Please confirm your model year for perfect fitment."
+        customization: "Bulk packaging options available. Please verify your machine model and hub type before ordering."
     }
 },
 ];
