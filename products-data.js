@@ -11270,6 +11270,158 @@ const Products = [
         customization: "Bulk packaging options available. Please confirm your machine model and hub type before ordering."
     }
 },
+// ============================================================
+//  🔧 配件 → BDT-7 660mm 重型圆盘耙片 (Disc Blade)
+// ============================================================
+{
+    id: "PT-016", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/bdt-7-disc-blade-660.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "660x6mm Disc Blade for BDT-7 Harrow - 46mm Round Hole Boron Steel Blade",
+        es: "Disco de Grada de 660x6mm para Grada BDT-7 - Disco de Acero al Boro con Agujero Redondo de 46mm",
+        fr: "Disque de Pulvérisateur 660x6mm pour Herse BDT-7 - Disque en Acier au Bore à Trou Rond de 46mm",
+        ar: "قرص محراث 660×6 ملم لمحراث BDT-7 - قرص من الفولاذ البوروني بفتحة مستديرة 46 ملم",
+        ru: "Диск бороны 660x6 мм для бороны БДТ-7 - Диск из борированной стали с круглым отверстием 46 мм",
+        pt: "Disco de Grade 660x6mm para Grade BDT-7 - Disco de Aço Boro com Furo Redondo de 46mm"
+    },
+    desc: {
+        en: "Maximize your tillage efficiency with this premium 660x6mm disc blade, specifically engineered for BDT-7 heavy-duty disc harrows. Manufactured from high-grade boron steel, this disc offers exceptional wear resistance and a long service life, making it ideal for efficiently working various soil types. It features a precision 46mm round center hole for secure mounting. It serves as a reliable aftermarket replacement for OEM part numbers 660466-N-SP, 2011968, GM6-1905-26MR46, and PA300026, delivering original quality performance at a competitive price.",
+        es: "Maximice su eficiencia de labranza con este disco de 660x6mm, diseñado específicamente para gradas pesadas BDT-7. Fabricado en acero al boro de alta calidad, ofrece una resistencia al desgaste excepcional. Cuenta con un agujero central redondo de 46mm para un montaje seguro. Es un reemplazo confiable para los números OEM 660466-N-SP, 2011968, GM6-1905-26MR46 y PA300026.",
+        fr: "Maximisez votre efficacité de travail du sol avec ce disque de 660x6mm, conçu spécifiquement pour les pulvérisateurs lourds BDT-7. Fabriqué en acier au bore de haute qualité, il offre une résistance à l'usure exceptionnelle. Il dispose d'un trou central rond de 46 mm pour un montage sécurisé. C'est un remplacement fiable pour les numéros OEM 660466-N-SP, 2011968, GM6-1905-26MR46 et PA300026.",
+        ar: "قم بزيادة كفاءة الحراثة إلى أقصى حد مع قرص 660×6 ملم، المصمم خصيصاً للمحاريث القرصية الثقيلة BDT-7. مصنوع من فولاذ البورون عالي الجودة، ويوفر مقاومة استثنائية للتآكل. يتميز بفتحة مركزية مستديرة 46 ملم لتركيب آمن. وهو بديل موثوق لأرقام OEM 660466-N-SP و2011968 وGM6-1905-26MR46 وPA300026.",
+        ru: "Максимизируйте эффективность обработки почвы с этим диском 660x6 мм, специально разработанным для тяжелых дисковых борон БДТ-7. Изготовленный из высококачественной борированной стали, он обеспечивает исключительную износостойкость и долгий срок службы. Оснащен центральным круглым отверстием 46 мм для надежного крепления. Является надежной заменой оригинальным артикулам 660466-N-SP, 2011968, GM6-1905-26MR46 и PA300026.",
+        pt: "Maximize sua eficiência de preparo do solo com este disco de 660x6mm, projetado especificamente para grades pesadas BDT-7. Fabricado em aço boro de alta qualidade, oferece resistência excepcional ao desgaste. Possui um furo central redondo de 46mm para montagem segura. É uma substituição confiável para os números OEM 660466-N-SP, 2011968, GM6-1905-26MR46 e PA300026."
+    },
+    features: {
+        en: [
+            "Direct aftermarket replacement for BDT-7 OEM part numbers: 660466-N-SP, 2011968, GM6-1905-26MR46, PA300026",
+            "Manufactured from high-grade boron steel for superior wear resistance and extended lifespan",
+            "6mm thickness provides enhanced strength and durability for heavy-duty applications",
+            "Optimal 660mm (26 inch) diameter for efficient tillage across various soil types",
+            "46mm round center hole for secure and stable mounting",
+            "Compatible with BDT-7 heavy-duty disc harrows",
+            "Precision-engineered for consistent soil penetration and mixing"
+        ],
+        es: [
+            "Reemplazo directo para números OEM de BDT-7: 660466-N-SP, 2011968, GM6-1905-26MR46, PA300026",
+            "Fabricado en acero al boro de alta calidad para una resistencia superior",
+            "Grosor de 6mm para mayor fuerza y durabilidad en aplicaciones pesadas",
+            "Diámetro óptimo de 660mm para labranza eficiente en varios suelos",
+            "Agujero central redondo de 46mm para un montaje seguro y estable",
+            "Compatible con gradas pesadas BDT-7",
+            "Diseñado con precisión para una penetración y mezcla consistentes"
+        ],
+        fr: [
+            "Remplacement direct pour les numéros OEM BDT-7 : 660466-N-SP, 2011968, GM6-1905-26MR46, PA300026",
+            "Fabriqué en acier au bore de haute qualité pour une résistance supérieure",
+            "Épaisseur de 6 mm pour une force et une durabilité accrues",
+            "Diamètre optimal de 660 mm pour un travail du sol efficace",
+            "Trou central rond de 46 mm pour un montage sécurisé et stable",
+            "Compatible avec les pulvérisateurs lourds BDT-7",
+            "Conçu avec précision pour une pénétration et un mélange constants"
+        ],
+        ar: [
+            "بديل مباشر لأرقام قطع BDT-7 الأصلية: 660466-N-SP، 2011968، GM6-1905-26MR46، PA300026",
+            "مصنوع من فولاذ البورون عالي الجودة لمقاومة تآكل فائقة وعمر أطول",
+            "سمك 6 ملم يوفر قوة ومتانة معززة للتطبيقات الشاقة",
+            "قطر مثالي 660 ملم لحراثة فعالة عبر أنواع التربة المختلفة",
+            "فتحة مركزية مستديرة 46 ملم لتركيب آمن ومستقر",
+            "متوافق مع المحاريث القرصية الثقيلة BDT-7",
+            "مصمم بدقة لاختراق وخلط متسق للتربة"
+        ],
+        ru: [
+            "Прямая замена оригинальным артикулам БДТ-7: 660466-N-SP, 2011968, GM6-1905-26MR46, PA300026",
+            "Изготовлен из высококачественной борированной стали для превосходной износостойкости и долговечности",
+            "Толщина 6 мм обеспечивает повышенную прочность для тяжелых условий работы",
+            "Оптимальный диаметр 660 мм для эффективной обработки различных типов почв",
+            "Круглое центральное отверстие 46 мм для надежного и стабильного крепления",
+            "Совместим с тяжелыми дисковыми боронами БДТ-7",
+            "Точная конструкция для стабильного проникновения и перемешивания почвы"
+        ],
+        pt: [
+            "Substituição direta para números de peça OEM BDT-7: 660466-N-SP, 2011968, GM6-1905-26MR46, PA300026",
+            "Fabricado em aço boro de alta qualidade para resistência superior ao desgaste e vida útil prolongada",
+            "Espessura de 6mm proporciona força e durabilidade aprimoradas para aplicações pesadas",
+            "Diâmetro ideal de 660mm para preparo eficiente em vários tipos de solo",
+            "Furo central redondo de 46mm para montagem segura e estável",
+            "Compatível com grades pesadas BDT-7",
+            "Projetado com precisão para penetração e mistura consistentes do solo"
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Disc Harrow Accessory / Disc Blade",
+            "Machine Compatibility": "BDT-7 Heavy-Duty Disc Harrow",
+            "OEM Reference Numbers": "660466-N-SP / 2011968 / GM6-1905-26MR46 / PA300026",
+            "Diameter": "660 mm (26 inch)",
+            "Thickness": "6 mm",
+            "Mounting Hole": "Round, 46 mm",
+            "Material": "Boron Steel",
+            "Application": "Various soil types tillage"
+        },
+        es: {
+            "Tipo de Producto": "Accesorio de Grada / Disco",
+            "Compatibilidad": "Grada Pesada BDT-7",
+            "Números OEM": "660466-N-SP / 2011968 / GM6-1905-26MR46 / PA300026",
+            "Diámetro": "660 mm",
+            "Grosor": "6 mm",
+            "Agujero de Montaje": "Redondo, 46 mm",
+            "Material": "Acero al Boro",
+            "Aplicación": "Labranza de varios tipos de suelo"
+        },
+        fr: {
+            "Type de Produit": "Accessoire de Pulvérisateur / Disque",
+            "Compatibilité": "Pulvérisateur Lourd BDT-7",
+            "Numéros OEM": "660466-N-SP / 2011968 / GM6-1905-26MR46 / PA300026",
+            "Diamètre": "660 mm",
+            "Épaisseur": "6 mm",
+            "Trou de Montage": "Rond, 46 mm",
+            "Matériau": "Acier au Bore",
+            "Application": "Travail du sol de divers types"
+        },
+        ar: {
+            "نوع المنتج": "ملحق محراث / قرص",
+            "التوافق": "محراث قرصي ثقيل BDT-7",
+            "أرقام OEM": "660466-N-SP / 2011968 / GM6-1905-26MR46 / PA300026",
+            "القطر": "660 ملم",
+            "السمك": "6 ملم",
+            "فتحة التركيب": "مستديرة، 46 ملم",
+            "المادة": "فولاذ البورون",
+            "التطبيق": "حراثة أنواع التربة المختلفة"
+        },
+        ru: {
+            "Тип товара": "Принадлежность бороны / Диск",
+            "Совместимость": "Тяжелая дисковая борона БДТ-7",
+            "Оригинальные номера": "660466-N-SP / 2011968 / GM6-1905-26MR46 / PA300026",
+            "Диаметр": "660 мм",
+            "Толщина": "6 мм",
+            "Крепежное отверстие": "Круглое, 46 мм",
+            "Материал": "Борированная сталь",
+            "Применение": "Обработка различных типов почв"
+        },
+        pt: {
+            "Tipo de Produto": "Acessório de Grade / Disco",
+            "Compatibilidade": "Grade Pesada BDT-7",
+            "Números OEM": "660466-N-SP / 2011968 / GM6-1905-26MR46 / PA300026",
+            "Diâmetro": "660 mm",
+            "Espessura": "6 mm",
+            "Furo de Montagem": "Redondo, 46 mm",
+            "Material": "Aço Boro",
+            "Aplicação": "Preparo de vários tipos de solo"
+        }
+    },
+    inquiry: {
+        minOrder: "10 units",
+        leadTime: "15-20 days",
+        warranty: "12 months",
+        moq: "10 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Heavy-duty soil preparation, tillage for BDT-7 disc harrows",
+        customization: "Bulk packaging options available. Please confirm your machine model and hole diameter before ordering."
+    }
+},
 ];
 
 // ============================================================
