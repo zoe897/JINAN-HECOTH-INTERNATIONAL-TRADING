@@ -11696,6 +11696,159 @@ const Products = [
         customization: "Customized pipe fittings and hose lengths available."
     }
 },
+// ============================================================
+//  🔧 配件 → 拖拉机农机传动轴 / 万向节 (PTO Drive Shaft)
+// ============================================================
+{
+    id: "PT-018", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/pto-drive-shaft-cardan.jpg", // 请替换为你的真实图片路径（建议用你发的实物图）
+    name: {
+        en: "Heavy-Duty PTO Drive Shaft (T1-T10 Series) - Agricultural Cardan Shaft for Tractor Implements",
+        es: "Eje Cardán de Transmisión PTO para Tractores (Serie T1-T10) - Eje Agrícola de Alta Resistencia",
+        fr: "Arbre de Transmission à Cardan PTO Renforcé (Série T1-T10) - Arbre Agricole pour Tracteur",
+        ar: "عمود نقل الحركة (PTO) للخدمة الشاقة (سلسلة T1-T10) - عمود كردان زراعي للجرارات",
+        ru: "Карданный вал отбора мощности (PTO) (Серия T1-T10) - Сельскохозяйственный вал для тракторов",
+        pt: "Eixo Cardan de Transmissão PTO Pesado (Série T1-T10) - Eixo Agrícola para Trator"
+    },
+    desc: {
+        en: "Connect your tractor's Power Take-Off (PTO) to various agricultural implements with our premium T1-T10 Series Agricultural Cardan Shafts. Engineered for maximum durability and power transmission efficiency, these drive shafts feature high-quality universal joints and precision-machined splined yokes (including lemon, triangle, and star profiles) to ensure a perfect fit. Available in multiple cross sizes (from 22*54 to 41*118) to handle operating torques ranging from 12 kW to 106 kW at 540 rpm. Built to withstand harsh field conditions, ensuring your rotary tillers, balers, and mowers run smoothly and safely.",
+        es: "Conecte la Toma de Fuerza (PTO) de su tractor a varios implementos agrícolas con nuestros ejes cardán de la Serie T1-T10. Diseñados para máxima durabilidad, cuentan con cruces de alta calidad y horquillas estriadas de precisión (perfiles de limón, triángulo y estrella). Disponibles en múltiples tamaños para soportar pares de 12 kW a 106 kW a 540 rpm.",
+        fr: "Connectez la prise de force (PTO) de votre tracteur à divers outils agricoles avec nos arbres à cardan agricoles de la série T1-T10. Conçus pour une durabilité maximale, ils disposent de croisillons de haute qualité et de chapes cannelées de précision (profils citron, triangle et étoile). Disponibles en plusieurs tailles pour supporter des couples de 12 kW à 106 kW à 540 tr/min.",
+        ar: "قم بتوصيل مأخذ الطاقة (PTO) في جرارك بمختلف الأدوات الزراعية باستخدام أعمدة الكردان الزراعية من سلسلة T1-T10. مصممة لأقصى قدر من المتانة، وتتميز بمفاصل عالمية عالية الجودة ومحاور مشققة دقيقة. متوفرة بأحجام متعددة لتحمل عزم دوران يتراوح من 12 كيلوواط إلى 106 كيلوواط عند 540 دورة في الدقيقة.",
+        ru: "Соедините вал отбора мощности (PTO) вашего трактора с различными сельскохозяйственными орудиями с помощью наших карданных валов серии T1-T10. Разработанные для максимальной долговечности, они оснащены высококачественными крестовинами и шлицевыми вилками (профили лимон, треугольник, звезда). Доступны различные размеры для передачи крутящего момента от 12 кВт до 106 кВт при 540 об/мин.",
+        pt: "Conecte a Tomada de Força (PTO) do seu trator a vários implementos agrícolas com nossos eixos cardan agrícolas da Série T1-T10. Projetados para durabilidade máxima, possuem juntas universais de alta qualidade e garfos estriados de precisão (perfis limão, triângulo e estrela). Disponíveis em vários tamanhos para suportar torques de 12 kW a 106 kW a 540 rpm."
+    },
+    features: {
+        en: [
+            "Complete Series Available: T1, T2, T3, T4, T5, T6, T7, T7N, T8, T38, T9, T10 to fit various tractor horsepower.",
+            "Multiple Cross Sizes: Ranging from 22*54mm (T1) up to 41*118mm (T10) for heavy-duty applications.",
+            "Versatile Splined Yokes: Available in various profiles (lemon, triangle, star, etc.) to perfectly match your implement's gearbox.",
+            "High Torque Capacity: Withstands operating torque up to 1905 Nm at 540 rpm (T10 series).",
+            "Precision Engineering: Manufactured with high-grade steel for maximum wear resistance and long service life.",
+            "Safety & Reliability: Designed to transmit power smoothly while absorbing shocks and misalignment.",
+            "Easy Replacement: Standard dimension interfaces (2, 3, 4, 5, 6, 7, 8) for quick installation."
+        ],
+        es: [
+            "Serie completa disponible: T1 a T10 para adaptarse a varios caballos de fuerza.",
+            "Múltiples tamaños de cruz: Desde 22*54mm (T1) hasta 41*118mm (T10).",
+            "Horquillas estriadas versátiles: Perfiles de limón, triángulo, estrella, etc.",
+            "Alta capacidad de par: Soporta hasta 1905 Nm a 540 rpm (serie T10).",
+            "Ingeniería de precisión: Acero de alta calidad para máxima resistencia al desgaste.",
+            "Seguridad y fiabilidad: Transmisión suave de potencia y absorción de impactos.",
+            "Reemplazo fácil: Interfaces de dimensiones estándar para una instalación rápida."
+        ],
+        fr: [
+            "Série complète disponible : T1 à T10 pour s'adapter à divers chevaux.",
+            "Plusieurs tailles de croisillons : De 22*54mm (T1) à 41*118mm (T10).",
+            "Chapes cannelées polyvalentes : Profils citron, triangle, étoile, etc.",
+            "Haute capacité de couple : Résiste jusqu'à 1905 Nm à 540 tr/min (série T10).",
+            "Ingénierie de précision : Acier de haute qualité pour une résistance maximale à l'usure.",
+            "Sécurité et fiabilité : Transmission de puissance fluide et absorption des chocs.",
+            "Remplacement facile : Interfaces aux dimensions standard pour une installation rapide."
+        ],
+        ar: [
+            "السلسلة الكاملة متوفرة: T1 إلى T10 لتناسب قوى الجرارات المختلفة.",
+            "أحجام مفاصل متعددة: من 22*54 ملم (T1) إلى 41*118 ملم (T10).",
+            "محاور مشققة متعددة الاستخدامات: ملفات تعريف الليمون والمثلث والنجمة.",
+            "سعة عزم دوران عالية: تتحمل حتى 1905 نيوتن متر عند 540 دورة في الدقيقة.",
+            "هندسة دقيقة: فولاذ عالي الجودة لأقصى مقاومة للتآكل.",
+            "الأمان والموثوقية: نقل سلس للطاقة وامتصاص الصدمات.",
+            "استبدال سهل: واجهات بأبعاد قياسية لتركيب سريع."
+        ],
+        ru: [
+            "Доступна полная серия: от T1 до T10 для различной мощности тракторов.",
+            "Различные размеры крестовин: от 22*54 мм (T1) до 41*118 мм (T10).",
+            "Универсальные шлицевые вилки: профили лимон, треугольник, звезда и др.",
+            "Высокий крутящий момент: выдерживает до 1905 Нм при 540 об/мин (серия T10).",
+            "Точная инженерия: высококачественная сталь для максимальной износостойкости.",
+            "Безопасность и надежность: плавная передача мощности и поглощение ударов.",
+            "Простая замена: стандартные размеры для быстрой установки."
+        ],
+        pt: [
+            "Série completa disponível: T1 a T10 para adaptar-se a vários cavalos de potência.",
+            "Vários tamanhos de cruzeta: De 22*54mm (T1) a 41*118mm (T10).",
+            "Garfos estriados versáteis: Perfis limão, triângulo, estrela, etc.",
+            "Alta capacidade de torque: Suporta até 1905 Nm a 540 rpm (série T10).",
+            "Engenharia de precisão: Aço de alta qualidade para máxima resistência ao desgaste.",
+            "Segurança e confiabilidade: Transmissão suave de potência e absorção de choques.",
+            "Substituição fácil: Interfaces de dimensões padrão para instalação rápida."
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "PTO Drive Shaft (Agricultural Cardan Shaft)",
+            "Available Series": "T1, T2, T3, T4, T5, T6, T7, T7N, T8, T38, T9, T10",
+            "Cross Sizes Range": "22*54mm to 41*118mm",
+            "Splined Yoke Options": "Lemon, Triangle, Star, and custom profiles",
+            "Operating Torque (540rpm)": "12 kW to 106 kW (16 HP to 145 HP)",
+            "Operating Torque (1000rpm)": "18 kW to 170 kW (25 HP to 230 HP)",
+            "Max Torque (Nm)": "210 Nm (T1) to 1905 Nm (T10)",
+            "Max Power (MP)": "320 Nm to 3500 Nm",
+            "Application": "Rotary tillers, balers, mowers, spreaders, and other PTO-driven implements"
+        },
+        es: {
+            "Tipo de Producto": "Eje Cardán Agrícola (PTO)",
+            "Series Disponibles": "T1 a T10",
+            "Tamaños de Cruz": "22*54mm a 41*118mm",
+            "Opciones de Horquilla": "Limón, Triángulo, Estrella",
+            "Par de Operación (540rpm)": "12 kW a 106 kW",
+            "Par de Operación (1000rpm)": "18 kW a 170 kW",
+            "Par Máximo (Nm)": "210 Nm a 1905 Nm",
+            "Aplicación": "Fresadoras, empacadoras, segadoras y otros implementos PTO"
+        },
+        fr: {
+            "Type de Produit": "Arbre à Cardan Agricole (PTO)",
+            "Séries Disponibles": "T1 à T10",
+            "Tailles de Croisillons": "22*54mm à 41*118mm",
+            "Options de Chape": "Citron, Triangle, Étoile",
+            "Couple de Fonctionnement (540tr/min)": "12 kW à 106 kW",
+            "Couple de Fonctionnement (1000tr/min)": "18 kW à 170 kW",
+            "Couple Max (Nm)": "210 Nm à 1905 Nm",
+            "Application": "Fraiseuses, presse-ballles, faucheuses et autres outils PTO"
+        },
+        ar: {
+            "نوع المنتج": "عمود كردان زراعي (PTO)",
+            "السلاسل المتوفرة": "T1 إلى T10",
+            "أحجام المفاصل": "22*54 ملم إلى 41*118 ملم",
+            "خيارات المحور المشقوق": "ليمون، مثلث، نجمة",
+            "عزم التشغيل (540 دورة)": "12 كيلوواط إلى 106 كيلوواط",
+            "عزم التشغيل (1000 دورة)": "18 كيلوواط إلى 170 كيلوواط",
+            "أقصى عزم (نيوتن متر)": "210 إلى 1905 نيوتن متر",
+            "التطبيق": "آلات الحراثة، المكابس، الجزازات، والمعدات الأخرى"
+        },
+        ru: {
+            "Тип продукта": "Карданный вал (PTO)",
+            "Доступные серии": "T1 - T10",
+            "Размеры крестовин": "22*54мм - 41*118мм",
+            "Типы вилок": "Лимон, Треугольник, Звезда",
+            "Крутящий момент (540 об/мин)": "12 кВт - 106 кВт",
+            "Крутящий момент (1000 об/мин)": "18 кВт - 170 кВт",
+            "Макс. момент (Нм)": "210 Нм - 1905 Нм",
+            "Применение": "Фрезы, пресс-подборщики, косилки и др. орудия"
+        },
+        pt: {
+            "Tipo de Produto": "Eixo Cardan Agrícola (PTO)",
+            "Séries Disponíveis": "T1 a T10",
+            "Tamanhos de Cruzeta": "22*54mm a 41*118mm",
+            "Opções de Garfo": "Limão, Triângulo, Estrela",
+            "Torque de Operação (540rpm)": "12 kW a 106 kW",
+            "Torque de Operação (1000rpm)": "18 kW a 170 kW",
+            "Torque Máximo (Nm)": "210 Nm a 1905 Nm",
+            "Aplicação": "Fresadoras, enfardadeiras, ceifeiras e outros implementos"
+        }
+    },
+    inquiry: {
+        minOrder: "10 units",
+        leadTime: "15-25 days",
+        warranty: "12 months",
+        moq: "5 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Agricultural machinery power transmission",
+        customization: "Please provide your tractor's PTO power (HP) and the implement's spline type (e.g., 6-spline, 8-spline) for precise matching. Custom lengths are available."
+    }
+},
 ];
 // ============================================================
 //  导出数据供其他页面使用
