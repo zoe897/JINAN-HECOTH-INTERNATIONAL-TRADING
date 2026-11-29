@@ -11271,6 +11271,147 @@ const Products = [
     }
 },
 // ============================================================
+//  🔧 配件 → Amazone/Lemken 轮毂总成 (Hub Assembly)
+// ============================================================
+{
+    id: "PT-017", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/amazone-lemken-hub-assembly.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "Disc Harrow Hub Assembly for Amazone & Lemken - OEM 78201997-SP / 78107325",
+        es: "Conjunto de Cubo para Grada de Discos Amazone y Lemken - OEM 78201997-SP / 78107325",
+        fr: "Ensemble de Moyeu de Pulvérisateur pour Amazone & Lemken - OEM 78201997-SP / 78107325",
+        ar: "مجموعة محور (Hub) للمحاريث القرصية Amazone و Lemken - OEM 78201997-SP / 78107325",
+        ru: "Ступица диска для борон Amazone и Lemken - OEM 78201997-SP / 78107325",
+        pt: "Conjunto de Cubo para Grade de Discos Amazone e Lemken - OEM 78201997-SP / 78107325"
+    },
+    desc: {
+        en: "Ensure smooth and stable rotation for your tillage equipment with this high-quality Hub Assembly, manufactured by JINAN HECOTH. Engineered as a reliable replacement for Amazone and Lemken disc harrows and cultivators, this hub is made from high-strength steel to withstand rigorous field conditions. It guarantees a long service life and precise fitment. Directly replaces OEM part numbers 78201997-SP and 78107325, offering original performance and durability at an aftermarket price.",
+        es: "Asegure una rotación suave y estable para su equipo con este conjunto de cubo de alta calidad, fabricado por JINAN HECOTH. Diseñado como un reemplazo confiable para gradas y cultivadores Amazone y Lemken, está hecho de acero de alta resistencia. Reemplaza directamente los números OEM 78201997-SP y 78107325.",
+        fr: "Assurez une rotation fluide et stable de votre matériel avec cet ensemble de moyeu de haute qualité, fabriqué par JINAN HECOTH. Conçu comme un remplacement fiable pour les pulvérisateurs et cultivateurs Amazone et Lemken, il est fabriqué en acier à haute résistance. Remplace directement les numéros OEM 78201997-SP et 78107325.",
+        ar: "اضمن دورانًا سلسًا ومستقرًا لمعداتك مع مجموعة المحور عالية الجودة هذه، المصنعة من قبل JINAN HECOTH. مصممة كبديل موثوق للمحاريث القرصية والمحاريث Amazone و Lemken، وهي مصنوعة من الفولاذ عالي القوة. تستبدل مباشرة أرقام OEM 78201997-SP و78107325.",
+        ru: "Обеспечьте плавное и стабильное вращение вашей техники с этой высококачественной ступицей, произведенной JINAN HECOTH. Разработанная как надежная замена для дисковых борон и культиваторов Amazone и Lemken, она изготовлена из высокопрочной стали. Прямая замена оригинальным артикулам 78201997-SP и 78107325.",
+        pt: "Garanta uma rotação suave e estável para seu equipamento com este conjunto de cubo de alta qualidade, fabricado pela JINAN HECOTH. Projetado como uma substituição confiável para grades e cultivadores Amazone e Lemken, é feito de aço de alta resistência. Substitui diretamente os números OEM 78201997-SP e 78107325."
+    },
+    features: {
+        en: [
+            "Direct aftermarket replacement for OEM part numbers: 78201997-SP / 78107325",
+            "Compatible with Amazone and Lemken disc harrows and cultivators",
+            "Manufactured from high-strength steel for maximum durability",
+            "Ensures smooth and stable rotation of the disc blade",
+            "Precision engineering for a perfect fit and long service life",
+            "Weight: 4.31 kg for optimal structural integrity",
+            "Designed by JINAN HECOTH to meet rigorous agricultural standards"
+        ],
+        es: [
+            "Reemplazo directo para números OEM: 78201997-SP / 78107325",
+            "Compatible con gradas y cultivadores Amazone y Lemken",
+            "Fabricado en acero de alta resistencia para máxima durabilidad",
+            "Asegura una rotación suave y estable del disco",
+            "Ingeniería de precisión para un ajuste perfecto y larga vida útil",
+            "Peso: 4.31 kg para una integridad estructural óptima",
+            "Diseñado por JINAN HECOTH para cumplir con estrictos estándares agrícolas"
+        ],
+        fr: [
+            "Remplacement direct pour les numéros OEM : 78201997-SP / 78107325",
+            "Compatible avec les pulvérisateurs et cultivateurs Amazone et Lemken",
+            "Fabriqué en acier à haute résistance pour une durabilité maximale",
+            "Assure une rotation fluide et stable de la lame du disque",
+            "Ingénierie de précision pour un ajustement parfait et une longue durée de vie",
+            "Poids : 4,31 kg pour une intégrité structurelle optimale",
+            "Conçu par JINAN HECOTH pour répondre aux normes agricoles rigoureuses"
+        ],
+        ar: [
+            "بديل مباشر لأرقام OEM: 78201997-SP / 78107325",
+            "متوافق مع المحاريث القرصية والمحاريث Amazone و Lemken",
+            "مصنوع من الفولاذ عالي القوة لأقصى قدر من المتانة",
+            "يضمن دورانًا سلسًا ومستقرًا لشفرة القرص",
+            "هندسة دقيقة لملاءمة مثالية وعمر خدمة طويل",
+            "الوزن: 4.31 كجم لسلامة هيكلية مثالية",
+            "مصمم من قبل JINAN HECOTH لتلبية المعايير الزراعية الصارمة"
+        ],
+        ru: [
+            "Прямая замена оригинальным артикулам: 78201997-SP / 78107325",
+            "Совместимость с дисковыми боронами и культиваторами Amazone и Lemken",
+            "Изготовлена из высокопрочной стали для максимальной долговечности",
+            "Обеспечивает плавное и стабильное вращение диска",
+            "Точная инженерия для идеальной посадки и долгого срока службы",
+            "Вес: 4,31 кг для оптимальной структурной целостности",
+            "Разработана JINAN HECOTH в соответствии со строгими сельскохозяйственными стандартами"
+        ],
+        pt: [
+            "Substituição direta para números OEM: 78201997-SP / 78107325",
+            "Compatível com grades e cultivadores Amazone e Lemken",
+            "Fabricado em aço de alta resistência para durabilidade máxima",
+            "Garante rotação suave e estável da lâmina do disco",
+            "Engenharia de precisão para um ajuste perfeito e longa vida útil",
+            "Peso: 4,31 kg para integridade estrutural ideal",
+            "Projetado pela JINAN HECOTH para atender aos rigorosos padrões agrícolas"
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Hub Assembly",
+            "Manufacturer": "JINAN HECOTH",
+            "Machine Compatibility": "Amazone & Lemken Disc Harrows and Cultivators",
+            "OEM Reference Numbers": "78201997-SP / 78107325",
+            "Material": "High-Strength Steel",
+            "Weight": "4.31 kg"
+        },
+        es: {
+            "Tipo de Producto": "Conjunto de Cubo",
+            "Fabricante": "JINAN HECOTH",
+            "Compatibilidad": "Gradas y Cultivadores Amazone y Lemken",
+            "Números OEM": "78201997-SP / 78107325",
+            "Material": "Acero de Alta Resistencia",
+            "Peso": "4.31 kg"
+        },
+        fr: {
+            "Type de Produit": "Ensemble de Moyeu",
+            "Fabricant": "JINAN HECOTH",
+            "Compatibilité": "Pulvérisateurs et Cultivateurs Amazone & Lemken",
+            "Numéros OEM": "78201997-SP / 78107325",
+            "Matériau": "Acier à Haute Résistance",
+            "Poids": "4.31 kg"
+        },
+        ar: {
+            "نوع المنتج": "مجموعة محور",
+            "الشركة المصنعة": "JINAN HECOTH",
+            "التوافق": "المحاريث القرصية والمحاريث Amazone و Lemken",
+            "أرقام OEM": "78201997-SP / 78107325",
+            "المادة": "فولاذ عالي القوة",
+            "الوزن": "4.31 كجم"
+        },
+        ru: {
+            "Тип товара": "Ступица в сборе",
+            "Производитель": "JINAN HECOTH",
+            "Совместимость": "Дисковые бороны и культиваторы Amazone и Lemken",
+            "Оригинальные номера": "78201997-SP / 78107325",
+            "Материал": "Высокопрочная сталь",
+            "Вес": "4.31 кг"
+        },
+        pt: {
+            "Tipo de Produto": "Conjunto de Cubo",
+            "Fabricante": "JINAN HECOTH",
+            "Compatibilidade": "Grades e Cultivadores Amazone e Lemken",
+            "Números OEM": "78201997-SP / 78107325",
+            "Material": "Aço de Alta Resistência",
+            "Peso": "4,31 kg"
+        }
+    },
+    inquiry: {
+        minOrder: "10 units",
+        leadTime: "15-20 days",
+        warranty: "12 months",
+        moq: "10 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Replacement hub for Amazone and Lemken disc harrows and cultivators",
+        customization: "Bulk packaging options available. Please verify your machine model and OEM number before ordering."
+    }
+},
+=======
+// ============================================================
 //  🔧 配件 → BDT-7 660mm 重型圆盘耙片 (Disc Blade)
 // ============================================================
 {
@@ -11422,6 +11563,7 @@ const Products = [
         customization: "Bulk packaging options available. Please confirm your machine model and hole diameter before ordering."
     }
 },
+>>>>>>> fb7b50373e612e5f89491ce08f22d0f86a070c43
 ];
 
 // ============================================================
