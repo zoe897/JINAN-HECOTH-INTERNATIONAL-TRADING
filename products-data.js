@@ -11563,7 +11563,280 @@ const Products = [
         customization: "Bulk packaging options available. Please confirm your machine model and hole diameter before ordering."
     }
 },
->>>>>>> fb7b50373e612e5f89491ce08f22d0f86a070c43
+// ============================================================
+//  🔧 配件 → Amazone/Lemken 轮毂总成 (Hub Assembly)
+// ============================================================
+{
+    id: "PT-017", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/amazone-lemken-hub-assembly.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "Disc Harrow Hub Assembly for Amazone & Lemken - OEM 78201997-SP / 78107325",
+        es: "Conjunto de Cubo para Grada de Discos Amazone y Lemken - OEM 78201997-SP / 78107325",
+        fr: "Ensemble de Moyeu de Pulvérisateur pour Amazone & Lemken - OEM 78201997-SP / 78107325",
+        ar: "مجموعة محور (Hub) للمحاريث القرصية Amazone و Lemken - OEM 78201997-SP / 78107325",
+        ru: "Ступица диска для борон Amazone и Lemken - OEM 78201997-SP / 78107325",
+        pt: "Conjunto de Cubo para Grade de Discos Amazone e Lemken - OEM 78201997-SP / 78107325"
+    },
+    desc: {
+        en: "Ensure smooth and stable rotation for your tillage equipment with this high-quality Hub Assembly, manufactured by JINAN HECOTH. Engineered as a reliable replacement for Amazone and Lemken disc harrows and cultivators, this hub is made from high-strength steel to withstand rigorous field conditions. It guarantees a long service life and precise fitment. Directly replaces OEM part numbers 78201997-SP and 78107325, offering original performance and durability at an aftermarket price.",
+        es: "Asegure una rotación suave y estable para su equipo con este conjunto de cubo de alta calidad, fabricado por JINAN HECOTH. Diseñado como un reemplazo confiable para gradas y cultivadores Amazone y Lemken, está hecho de acero de alta resistencia. Reemplaza directamente los números OEM 78201997-SP y 78107325.",
+        fr: "Assurez une rotation fluide et stable de votre matériel avec cet ensemble de moyeu de haute qualité, fabriqué par JINAN HECOTH. Conçu comme un remplacement fiable pour les pulvérisateurs et cultivateurs Amazone et Lemken, il est fabriqué en acier à haute résistance. Remplace directement les numéros OEM 78201997-SP et 78107325.",
+        ar: "اضمن دورانًا سلسًا ومستقرًا لمعداتك مع مجموعة المحور عالية الجودة هذه، المصنعة من قبل JINAN HECOTH. مصممة كبديل موثوق للمحاريث القرصية والمحاريث Amazone و Lemken، وهي مصنوعة من الفولاذ عالي القوة. تستبدل مباشرة أرقام OEM 78201997-SP و78107325.",
+        ru: "Обеспечьте плавное и стабильное вращение вашей техники с этой высококачественной ступицей, произведенной JINAN HECOTH. Разработанная как надежная замена для дисковых борон и культиваторов Amazone и Lemken, она изготовлена из высокопрочной стали. Прямая замена оригинальным артикулам 78201997-SP и 78107325.",
+        pt: "Garanta uma rotação suave e estável para seu equipamento com este conjunto de cubo de alta qualidade, fabricado pela JINAN HECOTH. Projetado como uma substituição confiável para grades e cultivadores Amazone e Lemken, é feito de aço de alta resistência. Substitui diretamente os números OEM 78201997-SP e 78107325."
+    },
+    features: {
+        en: [
+            "Direct aftermarket replacement for OEM part numbers: 78201997-SP / 78107325",
+            "Compatible with Amazone and Lemken disc harrows and cultivators",
+            "Manufactured from high-strength steel for maximum durability",
+            "Ensures smooth and stable rotation of the disc blade",
+            "Precision engineering for a perfect fit and long service life",
+            "Weight: 4.31 kg for optimal structural integrity",
+            "Designed by JINAN HECOTH to meet rigorous agricultural standards"
+        ],
+        es: [
+            "Reemplazo directo para números OEM: 78201997-SP / 78107325",
+            "Compatible con gradas y cultivadores Amazone y Lemken",
+            "Fabricado en acero de alta resistencia para máxima durabilidad",
+            "Asegura una rotación suave y estable del disco",
+            "Ingeniería de precisión para un ajuste perfecto y larga vida útil",
+            "Peso: 4.31 kg para una integridad estructural óptima",
+            "Diseñado por JINAN HECOTH para cumplir con estrictos estándares agrícolas"
+        ],
+        fr: [
+            "Remplacement direct pour les numéros OEM : 78201997-SP / 78107325",
+            "Compatible avec les pulvérisateurs et cultivateurs Amazone et Lemken",
+            "Fabriqué en acier à haute résistance pour une durabilité maximale",
+            "Assure une rotation fluide et stable de la lame du disque",
+            "Ingénierie de précision pour un ajustement parfait et une longue durée de vie",
+            "Poids : 4,31 kg pour une intégrité structurelle optimale",
+            "Conçu par JINAN HECOTH pour répondre aux normes agricoles rigoureuses"
+        ],
+        ar: [
+            "بديل مباشر لأرقام OEM: 78201997-SP / 78107325",
+            "متوافق مع المحاريث القرصية والمحاريث Amazone و Lemken",
+            "مصنوع من الفولاذ عالي القوة لأقصى قدر من المتانة",
+            "يضمن دورانًا سلسًا ومستقرًا لشفرة القرص",
+            "هندسة دقيقة لملاءمة مثالية وعمر خدمة طويل",
+            "الوزن: 4.31 كجم لسلامة هيكلية مثالية",
+            "مصمم من قبل JINAN HECOTH لتلبية المعايير الزراعية الصارمة"
+        ],
+        ru: [
+            "Прямая замена оригинальным артикулам: 78201997-SP / 78107325",
+            "Совместимость с дисковыми боронами и культиваторами Amazone и Lemken",
+            "Изготовлена из высокопрочной стали для максимальной долговечности",
+            "Обеспечивает плавное и стабильное вращение диска",
+            "Точная инженерия для идеальной посадки и долгого срока службы",
+            "Вес: 4,31 кг для оптимальной структурной целостности",
+            "Разработана JINAN HECOTH в соответствии со строгими сельскохозяйственными стандартами"
+        ],
+        pt: [
+            "Substituição direta para números OEM: 78201997-SP / 78107325",
+            "Compatível com grades e cultivadores Amazone e Lemken",
+            "Fabricado em aço de alta resistência para durabilidade máxima",
+            "Garante rotação suave e estável da lâmina do disco",
+            "Engenharia de precisão para um ajuste perfeito e longa vida útil",
+            "Peso: 4,31 kg para integridade estrutural ideal",
+            "Projetado pela JINAN HECOTH para atender aos rigorosos padrões agrícolas"
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Hub Assembly",
+            "Manufacturer": "JINAN HECOTH",
+            "Machine Compatibility": "Amazone & Lemken Disc Harrows and Cultivators",
+            "OEM Reference Numbers": "78201997-SP / 78107325",
+            "Material": "High-Strength Steel",
+            "Weight": "4.31 kg"
+        },
+        es: {
+            "Tipo de Producto": "Conjunto de Cubo",
+            "Fabricante": "JINAN HECOTH",
+            "Compatibilidad": "Gradas y Cultivadores Amazone y Lemken",
+            "Números OEM": "78201997-SP / 78107325",
+            "Material": "Acero de Alta Resistencia",
+            "Peso": "4.31 kg"
+        },
+        fr: {
+            "Type de Produit": "Ensemble de Moyeu",
+            "Fabricant": "JINAN HECOTH",
+            "Compatibilité": "Pulvérisateurs et Cultivateurs Amazone & Lemken",
+            "Numéros OEM": "78201997-SP / 78107325",
+            "Matériau": "Acier à Haute Résistance",
+            "Poids": "4.31 kg"
+        },
+        ar: {
+            "نوع المنتج": "مجموعة محور",
+            "الشركة المصنعة": "JINAN HECOTH",
+            "التوافق": "المحاريث القرصية والمحاريث Amazone و Lemken",
+            "أرقام OEM": "78201997-SP / 78107325",
+            "المادة": "فولاذ عالي القوة",
+            "الوزن": "4.31 كجم"
+        },
+        ru: {
+            "Тип товара": "Ступица в сборе",
+            "Производитель": "JINAN HECOTH",
+            "Совместимость": "Дисковые бороны и культиваторы Amazone и Lemken",
+            "Оригинальные номера": "78201997-SP / 78107325",
+            "Материал": "Высокопрочная сталь",
+            "Вес": "4.31 кг"
+        },
+        pt: {
+            "Tipo de Produto": "Conjunto de Cubo",
+            "Fabricante": "JINAN HECOTH",
+            "Compatibilidade": "Grades e Cultivadores Amazone e Lemken",
+            "Números OEM": "78201997-SP / 78107325",
+            "Material": "Aço de Alta Resistência",
+            "Peso": "4,31 kg"
+        }
+    },
+    inquiry: {
+        minOrder: "10 units",
+        leadTime: "15-20 days",
+        warranty: "12 months",
+        moq: "10 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Replacement hub for Amazone and Lemken disc harrows and cultivators",
+        customization: "Bulk packaging options available. Please verify your machine model and OEM number before ordering."
+    }
+},
+// ============================================================
+//  🚜 灌溉设备 → 195 风冷柴油机水泵组 (IR-005)
+// ============================================================
+{
+    id: "IR-005", 
+    category: "irrigation", // 请根据你的分类调整
+    subCategory: null,
+    image: "/image/irrigation-pump-195-aircooled.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "195 Air-Cooled Diesel Engine Water Pump - Portable River Water Irrigation for Small Farms",
+        es: "Bomba de Agua con Motor Diésel Refrigerado por Aire 195 - Riego Portátil de Agua de Río para Pequeñas Granjas",
+        fr: "Pompe à Eau à Moteur Diesel Refroidi par Air 195 - Irrigation Portative d'Eau de Rivière pour Petites Fermes",
+        ar: "مضخة مياه بمحرك ديزل مبرد بالهواء 195 - ري محمول لمياه الأنهار للمزارع الصغيرة",
+        ru: "Водяной насос с воздушным охлаждением 195 - Портативный полив из реки для небольших ферм",
+        pt: "Bomba de Água com Motor Diesel Refrigerado a Ar 195 - Irrigação Portátil de Água de Rio para Pequenas Fazendas"
+    },
+    desc: {
+        en: "Designed specifically for small-scale farms and cost-conscious buyers, this 195 Air-Cooled Diesel Engine Water Pump is the ultimate solution for drawing water from rivers and wells. Lightweight, highly portable, and incredibly easy to maintain, it is perfect for the African climate—no need to worry about freezing or adding coolant. While air-cooled engines are ideal for intermittent, short-burst operations, they provide highly cost-effective and reliable performance for small fields and daily irrigation tasks.",
+        es: "Diseñada para granjas pequeñas, esta bomba de agua diésel 195 refrigerada por aire es la solución definitiva para extraer agua de ríos. Ligera, portátil y muy fácil de mantener, es perfecta para el clima africano. Ideal para operaciones intermitentes y altamente rentable para campos pequeños.",
+        fr: "Conçue pour les petites fermes, cette pompe à eau diesel 195 refroidie par air est la solution ultime pour puiser l'eau des rivières. Légère, portable et très facile à entretenir, elle est parfaite pour le climat africain. Idéale pour les opérations intermittentes et très rentable pour les petits champs.",
+        ar: "صُممت خصيصًا للمزارع الصغيرة، مضخة المياه بمحرك الديزل 195 المبرد بالهواء هي الحل الأمثل لسحب المياه من الأنهار والآبار. خفيفة الوزن وسهلة الصيانة للغاية، وهي مثالية للمناخ الأفريقي. توفر أداءً موثوقًا وفعالاً من حيث التكلفة للحقول الصغيرة.",
+        ru: "Этот водяной насос с дизельным двигателем воздушного охлаждения 195, разработанный для небольших ферм, является идеальным решением для забора воды из рек. Легкий, портативный и очень простой в обслуживании, он идеально подходит для африканского климата. Обеспечивает экономичную и надежную работу для небольших полей.",
+        pt: "Projetada para pequenas fazendas, esta bomba de água a diesel 195 refrigerada a ar é a solução definitiva para extrair água de rios. Leve, portátil e incrivelmente fácil de manter, é perfeita para o clima africano. Ideal para operações intermitentes e altamente econômica para pequenos campos."
+    },
+    features: {
+        en: [
+            "195 Air-Cooled Diesel Engine: Lightweight and highly portable, perfect for small plots of land.",
+            "Cost-Effective Solution: Affordable price point without compromising on daily pumping needs.",
+            "No Coolant Required: Perfect for hot climates and water-scarce areas; no risk of freezing or coolant leaks.",
+            "Ideal for River Water: Powerful suction designed to efficiently draw water from rivers, streams, and shallow wells.",
+            "Easy Maintenance: Simple structure makes it easy to repair and maintain locally.",
+            "Intermittent Operation Ready: Heats up quickly and delivers strong short-burst power for daily irrigation tasks."
+        ],
+        es: [
+            "Motor Diésel Refrigerado por Aire 195: Ligero y portátil, perfecto para pequeños terrenos.",
+            "Solución Rentable: Precio asequible sin comprometer las necesidades diarias de bombeo.",
+            "No Requiere Refrigerante: Perfecto para climas cálidos; sin riesgo de congelación o fugas.",
+            "Ideal para Agua de Río: Succión potente diseñada para extraer agua de ríos y pozos poco profundos.",
+            "Fácil Mantenimiento: Estructura simple que facilita la reparación local.",
+            "Listo para Operación Intermitente: Se calienta rápidamente y ofrece una fuerte potencia para tareas diarias."
+        ],
+        fr: [
+            "Moteur Diesel Refroidi par Air 195 : Léger et portable, parfait pour les petites parcelles.",
+            "Solution Rentable : Prix abordable sans compromettre les besoins quotidiens de pompage.",
+            "Aucun Liquide de Refroidissement Requis : Parfait pour les climats chauds ; pas de risque de fuite.",
+            "Idéal pour l'Eau de Rivière : Aspiration puissante pour puiser l'eau des rivières et des puits.",
+            "Entretien Facile : Structure simple pour une réparation locale facile.",
+            "Prêt pour l'Opération Intermittente : Chauffe rapidement et offre une puissance puissante pour les tâches quotidiennes."
+        ],
+        ar: [
+            "محرك ديزل مبرد بالهواء 195: خفيف الوزن ومحمول للغاية، مثالي للمساحات الصغيرة.",
+            "حل فعال من حيث التكلفة: سعر مناسب دون المساس باحتياجات الضخ اليومية.",
+            "لا يتطلب مبردًا: مثالي للمناخات الحارة والمناطق التي تعاني من ندرة المياه.",
+            "مثالي لمياه الأنهار: شفط قوي مصمم لسحب المياه من الأنهار والآبار الضحلة.",
+            "سهولة الصيانة: هيكل بسيط يسهل إصلاحه محليًا.",
+            "جاهز للتشغيل المتقطع: يسخن بسرعة ويوفر طاقة قوية لمهام الري اليومية."
+        ],
+        ru: [
+            "Дизельный двигатель воздушного охлаждения 195: Легкий и портативный, идеально подходит для небольших участков.",
+            "Экономичное решение: Доступная цена без ущерба для ежедневных потребностей в перекачке.",
+            "Не требует охлаждающей жидкости: Идеально подходит для жаркого климата.",
+            "Идеально для речной воды: Мощное всасывание для забора воды из рек и неглубоких колодцев.",
+            "Простое обслуживание: Простая конструкция облегчает местный ремонт.",
+            "Готов к прерывистой работе: Быстро нагревается и выдает мощную кратковременную мощность."
+        ],
+        pt: [
+            "Motor Diesel Refrigerado a Ar 195: Leve e altamente portátil, perfeito para pequenos terrenos.",
+            "Solução Econômica: Preço acessível sem comprometer as necessidades diárias de bombeamento.",
+            "Não Requer Refrigerante: Perfeito para climas quentes; sem risco de congelamento ou vazamentos.",
+            "Ideal para Água de Rio: Sucção potente projetada para extrair água de rios e poços rasos.",
+            "Fácil Manutenção: Estrutura simples facilita o reparo local.",
+            "Pronto para Operação Intermitente: Aquece rapidamente e oferece potência forte para tarefas diárias."
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Portable Water Pump",
+            "Engine Type": "195 Air-Cooled Diesel Engine",
+            "Best Use Case": "Intermittent pumping from rivers and shallow wells",
+            "Target Market": "Small-scale farms, cost-sensitive buyers",
+            "Advantage": "Lightweight, no coolant needed, low maintenance",
+            "Operation Style": "Short-duration, high-efficiency tasks"
+        },
+        es: {
+            "Tipo de Producto": "Bomba de Agua Portátil",
+            "Tipo de Motor": "Motor Diésel Refrigerado por Aire 195",
+            "Mejor Uso": "Bombeo intermitente de ríos y pozos",
+            "Mercado Objetivo": "Pequeñas granjas, compradores sensibles al precio",
+            "Ventaja": "Ligera, sin refrigerante, bajo mantenimiento",
+            "Estilo de Operación": "Tareas de corta duración y alta eficiencia"
+        },
+        fr: {
+            "Type de Produit": "Pompe à Eau Portative",
+            "Type de Moteur": "Moteur Diesel Refroidi par Air 195",
+            "Meilleure Utilisation": "Pompage intermittent des rivières et puits",
+            "Marché Cible": "Petites fermes, acheteurs sensibles au prix",
+            "Avantage": "Léger, sans liquide de refroidissement, faible entretien",
+            "Style d'Opération": "Tâches de courte durée et à haute efficacité"
+        },
+        ar: {
+            "نوع المنتج": "مضخة مياه محمولة",
+            "نوع المحرك": "محرك ديزل مبرد بالهواء 195",
+            "أفضل استخدام": "الضخ المتقطع من الأنهار والآبار",
+            "السوق المستهدف": "المزارع الصغيرة، المشترون الحساسون للسعر",
+            "الميزة": "خفيفة الوزن، لا تحتاج إلى مبرد، صيانة منخفضة",
+            "نمط التشغيل": "مهام قصيرة المدة وعالية الكفاءة"
+        },
+        ru: {
+            "Тип продукта": "Портативный водяной насос",
+            "Тип двигателя": "Дизельный двигатель воздушного охлаждения 195",
+            "Лучшее применение": "Прерывистая перекачка из рек и неглубоких колодцев",
+            "Целевой рынок": "Небольшие фермы, покупатели, чувствительные к цене",
+            "Преимущество": "Легкий, не требует охлаждающей жидкости, простое обслуживание",
+            "Стиль работы": "Кратковременные высокоэффективные задачи"
+        },
+        pt: {
+            "Tipo de Produto": "Bomba de Água Portátil",
+            "Tipo de Motor": "Motor Diesel Refrigerado a Ar 195",
+            "Melhor Uso": "Bombeamento intermitente de rios e poços",
+            "Mercado Alvo": "Pequenas fazendas, compradores sensíveis ao preço",
+            "Vantagem": "Leve, sem refrigerante, baixa manutenção",
+            "Estilo de Operação": "Tarefas de curta duração e alta eficiência"
+        }
+    },
+    inquiry: {
+        minOrder: "1 unit",
+        leadTime: "15-25 days",
+        warranty: "12 months",
+        moq: "1 unit",
+        shipping: "FOB Qingdao / CIF available",
+        application: "River water pumping, small field irrigation, water transfer",
+        customization: "Customized pipe fittings and hose lengths available."
+    }
+},
 ];
 
 // ============================================================
