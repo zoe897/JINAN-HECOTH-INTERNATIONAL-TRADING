@@ -10785,12 +10785,12 @@ const Products = [
     }
 },
  // ============================================================
-//  🚜 农机配件 → 耕整地配件 → 油浴轴承组合 (Oil Bath Bearing Assembly)
+//  🔧 配件 → 235mm油浴轴承组合 (PT-013)
 // ============================================================
 {
-    id: "OB-235", // 建议设置一个易于识别的ID
-    category: "farm-parts", // 根据你的分类调整
-    subCategory: "tillage-parts", // 建议新增或归入耕整地配件
+    id: "PT-013",
+    category: "parts",
+    subCategory: null,
     image: "/image/oil-bath-bearing-assembly.jpg", // 请替换为你的真实图片路径
     name: {
         en: "235mm Heavy-Duty Oil Bath Bearing Assembly for Disc Harrows - Duo-Cone Sealed",
@@ -10801,16 +10801,16 @@ const Products = [
         pt: "Conjunto de Rolamento de Banho de Óleo Pesado 235mm para Grades - Vedação Duo-Cone"
     },
     desc: {
-        en: "Put an end to your bearing woes with our 235mm Heavy-Duty Oil Bath Bearing Assembly. Specifically designed to retrofit European-style disc harrows, this assembly features dual Duo-Cone mechanical seals—ensuring 'nothing goes in, nothing goes out.' Equipped with taper roller bearings to absorb both axial and radial loads, it provides superior durability in the harshest field conditions. Matched with round axles, it offers a low-maintenance, long-life solution backed by a 1-year warranty.",
-        es: "Ponga fin a sus problemas de rodamientos con nuestro conjunto de 235mm. Diseñado para adaptarse a gradas de estilo europeo, cuenta con sellos mecánicos Duo-Cone (nada entra, nada sale) y rodamientos de rodillos cónicos para cargas axiales y radiales. Ofrece durabilidad superior y bajo mantenimiento, con 1 año de garantía.",
-        fr: "Mettez fin à vos problèmes de roulements avec notre ensemble de 235 mm. Conçu pour s'adapter aux pulvérisateurs de style européen, il dispose de doubles joints mécaniques Duo-Cone et de roulements à rouleaux coniques pour les charges axiales et radiales. Durabilité supérieure et faible maintenance, garanti 1 an.",
-        ar: "ضع حداً لمشاكل المحامل الخاصة بك مع مجموعتنا مقاس 235 ملم. مصممة خصيصاً لتتناسب مع المحاريث القرصية الأوروبية، وتتميز بأختام ميكانيكية مزدوجة Duo-Cone ومحامل أسطوانية مخروطية لتحمل الأحمال المحورية والشعاعية. متانة فائقة وصيانة منخفضة، مع ضمان لمدة عام واحد.",
-        ru: "Покончите с проблемами подшипников с нашим узлом 235 мм. Разработанный для модернизации дисковых борон европейского стиля, он оснащен двойными механическими уплотнениями Duo-Cone и коническими роликоподшипниками для осевых и радиальных нагрузок. Высокая долговечность и низкие затраты на обслуживание, гарантия 1 год.",
-        pt: "Acabe com os problemas de rolamentos com nosso conjunto de 235mm. Projetado para adaptar-se a grades de estilo europeu, possui vedações mecânicas duplas Duo-Cone (nada entra, nada sai) e rolamentos de rolos cônicos para cargas axiais e radiais. Durabilidade superior e baixa manutenção, com 1 ano de garantia."
+        en: "Put an end to your bearing woes with the PT-013 235mm Heavy-Duty Oil Bath Bearing Assembly. Specifically designed to retrofit to European-style disc harrows, it features dual Duo-Cone mechanical seals—ensuring 'nothing goes in, nothing goes out.' Equipped with taper roller bearings to absorb both axial and radial loads, it provides superior durability in the harshest field conditions. Matched with round axles and offering a low-maintenance, long-life solution backed by a 1-year warranty.",
+        es: "Ponga fin a sus problemas de rodamientos con el conjunto PT-013 de 235mm. Diseñado para adaptarse a gradas de estilo europeo, cuenta con sellos mecánicos Duo-Cone (nada entra, nada sale) y rodamientos de rodillos cónicos para cargas axiales y radiales. Compatible con ejes redondos y de bajo mantenimiento, con 1 año de garantía.",
+        fr: "Mettez fin à vos problèmes de roulements avec l'ensemble PT-013 de 235 mm. Conçu pour s'adapter aux pulvérisateurs de style européen, il dispose de doubles joints mécaniques Duo-Cone (rien n'entre, rien ne sort) et de roulements à rouleaux coniques pour les charges axiales et radiales. Compatible avec les essieux ronds et à faible maintenance, garanti 1 an.",
+        ar: "ضع حداً لمشاكل المحامل الخاصة بك مع مجموعة PT-013 مقاس 235 ملم. مصممة خصيصاً لتتناسب مع المحاريث القرصية الأوروبية، وتتميز بأختام ميكانيكية مزدوجة Duo-Cone (لا شيء يدخل، لا شيء يخرج) ومحامل أسطوانية مخروطية لتحمل الأحمال المحورية والشعاعية. متوافقة مع المحاور المستديرة، صيانة منخفضة، مع ضمان لمدة عام واحد.",
+        ru: "Покончите с проблемами подшипников с узлом PT-013 235 мм. Разработанный для модернизации дисковых борон европейского стиля, он оснащен двойными механическими уплотнениями Duo-Cone (ничего не проникает внутрь, ничего не выходит) и коническими роликоподшипниками для осевых и радиальных нагрузок. Совместим с круглыми осями, низкое обслуживание, гарантия 1 год.",
+        pt: "Acabe com os problemas de rolamentos com o conjunto PT-013 de 235mm. Projetado para adaptar-se a grades de estilo europeu, possui vedações mecânicas duplas Duo-Cone (nada entra, nada sai) e rolamentos de rolos cônicos para cargas axiais e radiais. Compatível com eixos redondos e de baixa manutenção, com 1 ano de garantia."
     },
     features: {
         en: [
-            "235mm size specifically designed to retrofit to European-style disc harrows",
+            "235mm size specifically designed to retrofit European-style disc harrows",
             "Sealed with 2x Duo-Cone mechanical seals - 'Nothing goes in, nothing goes out'",
             "Taper roller bearings to absorb heavy loads in two ways: axial & radial",
             "Matched with round axles for perfect fitment (Protection cover optional)",
@@ -10872,7 +10872,7 @@ const Products = [
     },
     specs: {
         en: {
-            "Model / Size": "235mm Assembly",
+            "Model": "235mm Assembly",
             "Application": "European-style Disc Harrows",
             "Seal Type": "2x Duo-Cone Mechanical Seals",
             "Bearing Type": "Taper Roller Bearings",
@@ -10883,7 +10883,7 @@ const Products = [
             "Warranty": "1 Year"
         },
         es: {
-            "Modelo / Tamaño": "Conjunto de 235mm",
+            "Modelo": "Conjunto de 235mm",
             "Aplicación": "Gradas de estilo europeo",
             "Tipo de Sello": "2 Sellos Mecánicos Duo-Cone",
             "Tipo de Rodamiento": "Rodamientos de Rodillos Cónicos",
@@ -10894,7 +10894,7 @@ const Products = [
             "Garantía": "1 Año"
         },
         fr: {
-            "Modèle / Taille": "Ensemble 235mm",
+            "Modèle": "Ensemble 235mm",
             "Application": "Pulvérisateurs de style européen",
             "Type de Joint": "2 Joints Mécaniques Duo-Cone",
             "Type de Roulement": "Roulements à Rouleaux Coniques",
@@ -10905,7 +10905,7 @@ const Products = [
             "Garantie": "1 An"
         },
         ar: {
-            "الموديل / المقاس": "مجموعة 235 ملم",
+            "الموديل": "مجموعة 235 ملم",
             "التطبيق": "المحاريث القرصية الأوروبية",
             "نوع الختم": "2 أختام ميكانيكية Duo-Cone",
             "نوع المحمل": "محامل أسطوانية مخروطية",
@@ -10916,7 +10916,7 @@ const Products = [
             "الضمان": "سنة واحدة"
         },
         ru: {
-            "Модель / Размер": "Узел 235 мм",
+            "Модель": "Узел 235 мм",
             "Применение": "Дисковые бороны европейского типа",
             "Тип уплотнения": "2 механических уплотнения Duo-Cone",
             "Тип подшипника": "Конические роликоподшипники",
@@ -10927,7 +10927,7 @@ const Products = [
             "Гарантия": "1 год"
         },
         pt: {
-            "Modelo / Tamanho": "Conjunto de 235mm",
+            "Modelo": "Conjunto de 235mm",
             "Aplicação": "Grades de estilo europeu",
             "Tipo de Vedação": "2 Vedações Mecânicas Duo-Cone",
             "Tipo de Rolamento": "Rolamentos de Rolos Cônicos",
@@ -10939,12 +10939,13 @@ const Products = [
         }
     },
     inquiry: {
-        minOrder: "10 units", // 配件起订量通常比整机高
+        minOrder: "10 units",
         leadTime: "15-30 days",
         warranty: "12 months",
-        moq: "10 units",
+        moq: "5 units", // 配件 MOQ 通常比整机灵活，建议设为 5
         shipping: "FOB Qingdao / CIF available",
-        application: "Replacement parts for heavy-duty disc harrows, tillage equipment maintenance"
+        application: "Replacement parts for heavy-duty disc harrows, tillage equipment maintenance",
+        customization: "Protection cover optional, custom packaging available for bulk orders"
     }
 },
 ];
