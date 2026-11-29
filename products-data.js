@@ -11106,6 +11106,170 @@ const Products = [
         customization: "Bulk packaging options available. Please verify your machine model and hub type before ordering."
     }
 },
+// ============================================================
+//  🔧 配件 → FARMET SOFTER 510mm 通用耙片 (Disc Blade)
+// ============================================================
+{
+    id: "PT-015", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/farmet-softer-disc-blade-510.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "510x6mm Disc Blade for FARMET SOFTER - 4-Hole Boron Steel Harrow Disc",
+        es: "Disco de Grada de 510x6mm para FARMET SOFTER - Disco de Acero al Boro de 4 Agujeros",
+        fr: "Disque de Pulvérisateur 510x6mm pour FARMET SOFTER - Disque en Acier au Bore à 4 Trous",
+        ar: "قرص محراث 510×6 ملم لـ FARMET SOFTER - قرص من الفولاذ البوروني بـ 4 ثقوب",
+        ru: "Диск бороны 510x6 мм для FARMET SOFTER - 4-отверстный диск из борированной стали",
+        pt: "Disco de Grade 510x6mm para FARMET SOFTER - Disco de Aço Boro com 4 Furos"
+    },
+    desc: {
+        en: "Ensure reliable soil cultivation with this premium 510x6mm disc blade, designed as a universal fitment for FARMET SOFTER agricultural machinery. Manufactured by JINAN HECOTH, this heavy-duty disc is crafted from high-grade boron steel, offering exceptional wear resistance and structural integrity in the most demanding field conditions. Featuring a 4-hole mounting design, it provides stable and secure fastening. It serves as a reliable aftermarket replacement for OEM part numbers 9002598-SP, 3007653, 910964, and M65400214R FUL, delivering original quality performance at a competitive price.",
+        es: "Asegure una labranza fiable con este disco de 510x6mm, diseñado para adaptarse a maquinaria FARMET SOFTER. Fabricado por JINAN HECOTH en acero al boro de alta calidad, ofrece una resistencia al desgaste excepcional. Con diseño de 4 agujeros, es un reemplazo confiable para los números OEM 9002598-SP, 3007653, 910964 y M65400214R FUL.",
+        fr: "Assurez un travail du sol fiable avec ce disque de 510x6mm, conçu pour s'adapter aux machines FARMET SOFTER. Fabriqué par JINAN HECOTH en acier au bore de haute qualité, il offre une résistance à l'usure exceptionnelle. Avec une conception à 4 trous, c'est un remplacement fiable pour les numéros OEM 9002598-SP, 3007653, 910964 et M65400214R FUL.",
+        ar: "اضمن حراثة موثوقة للتربة مع قرص 510×6 ملم، المصمم ليتناسب مع آلات FARMET SOFTER. مصنوع من قبل JINAN HECOTH من فولاذ البورون عالي الجودة، ويوفر مقاومة استثنائية للتآكل. يتميز بتصميم 4 ثقوب، وهو بديل موثوق لأرقام OEM 9002598-SP و3007653 و910964 وM65400214R FUL.",
+        ru: "Обеспечьте надежную обработку почвы с этим диском 510x6 мм, разработанным для техники FARMET SOFTER. Произведенный компанией JINAN HECOTH из высококачественной борированной стали, он обеспечивает исключительную износостойкость. Благодаря 4-отверстному креплению он является надежной заменой оригинальным артикулам 9002598-SP, 3007653, 910964 и M65400214R FUL.",
+        pt: "Garanta um preparo do solo confiável com este disco de 510x6mm, projetado para adaptar-se a máquinas FARMET SOFTER. Fabricado pela JINAN HECOTH em aço boro de alta qualidade, oferece resistência excepcional ao desgaste. Com design de 4 furos, é uma substituição confiável para os números OEM 9002598-SP, 3007653, 910964 e M65400214R FUL."
+    },
+    features: {
+        en: [
+            "Direct aftermarket replacement for FARMET SOFTER OEM part numbers: 9002598-SP, 3007653, 910964, M65400214R FUL",
+            "Manufactured from high-grade boron steel for superior wear resistance and longevity",
+            "6mm thickness ensures high impact strength and durability",
+            "510mm (20.1 inch) ideal diameter for efficient field operations",
+            "4-hole mounting design for stable and secure fastening",
+            "Reliable structural integrity for consistent soil cultivation",
+            "Weight: 8.72 kg per disc for optimal ground pressure",
+            "Manufactured by JINAN HECOTH with strict quality control"
+        ],
+        es: [
+            "Reemplazo directo para números OEM de FARMET SOFTER: 9002598-SP, 3007653, 910964, M65400214R FUL",
+            "Fabricado en acero al boro de alta calidad para una resistencia superior",
+            "Grosor de 6mm para alta resistencia al impacto y durabilidad",
+            "Diámetro ideal de 510mm para operaciones de campo eficientes",
+            "Diseño de montaje de 4 agujeros para una fijación estable",
+            "Integridad estructural confiable para una labranza constante",
+            "Peso: 8.72 kg por disco para una presión óptima",
+            "Fabricado por JINAN HECOTH con estricto control de calidad"
+        ],
+        fr: [
+            "Remplacement direct pour les numéros OEM FARMET SOFTER : 9002598-SP, 3007653, 910964, M65400214R FUL",
+            "Fabriqué en acier au bore de haute qualité pour une résistance supérieure",
+            "Épaisseur de 6 mm pour une résistance aux chocs et une durabilité élevées",
+            "Diamètre idéal de 510 mm pour des opérations sur le terrain efficaces",
+            "Conception de montage à 4 trous pour une fixation stable et sécurisée",
+            "Intégrité structurelle fiable pour un travail du sol constant",
+            "Poids : 8,72 kg par disque pour une pression au sol optimale",
+            "Fabriqué par JINAN HECOTH avec un contrôle qualité strict"
+        ],
+        ar: [
+            "بديل مباشر لأرقام قطع FARMET SOFTER الأصلية: 9002598-SP، 3007653، 910964، M65400214R FUL",
+            "مصنوع من فولاذ البورون عالي الجودة لمقاومة تآكل فائقة",
+            "سمك 6 ملم يضمن قوة صدمة عالية ومتانة",
+            "قطر مثالي 510 ملم لعمليات ميدانية فعالة",
+            "تصميم تركيب بـ 4 ثقوب لتثبيت مستقر وآمن",
+            "سلامة هيكلية موثوقة لحراثة تربة متسقة",
+            "الوزن: 8.72 كجم لكل قرص لضغط أرضي مثالي",
+            "مصنوع من قبل JINAN HECOTH مع رقابة صارمة على الجودة"
+        ],
+        ru: [
+            "Прямая замена оригинальным артикулам FARMET SOFTER: 9002598-SP, 3007653, 910964, M65400214R FUL",
+            "Изготовлен из высококачественной борированной стали для превосходной износостойкости",
+            "Толщина 6 мм обеспечивает высокую ударопрочность и долговечность",
+            "Идеальный диаметр 510 мм для эффективной работы в поле",
+            "Конструкция с 4 отверстиями для стабильного и надежного крепления",
+            "Надежная структурная целостность для стабильной обработки почвы",
+            "Вес: 8,72 кг на диск для оптимального давления на грунт",
+            "Произведено JINAN HECOTH со строгим контролем качества"
+        ],
+        pt: [
+            "Substituição direta para números de peça OEM FARMET SOFTER: 9002598-SP, 3007653, 910964, M65400214R FUL",
+            "Fabricado em aço boro de alta qualidade para resistência superior ao desgaste",
+            "Espessura de 6mm garante alta resistência ao impacto e durabilidade",
+            "Diâmetro ideal de 510mm para operações de campo eficientes",
+            "Design de montagem de 4 furos para fixação estável e segura",
+            "Integridade estrutural confiável para cultivo consistente do solo",
+            "Peso: 8,72 kg por disco para pressão ideal no solo",
+            "Fabricado pela JINAN HECOTH com rigoroso controle de qualidade"
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Harrow Disc Blade",
+            "Manufacturer": "JINAN HECOTH",
+            "Machine Compatibility": "FARMET SOFTER",
+            "OEM Reference Numbers": "9002598-SP / 3007653 / 910964 / M65400214R FUL",
+            "Diameter": "510 mm (20.1 inch)",
+            "Thickness": "6 mm",
+            "Mounting": "4-Hole",
+            "Material": "Boron Steel",
+            "Weight": "8.72 kg"
+        },
+        es: {
+            "Tipo de Producto": "Disco de Grada",
+            "Fabricante": "JINAN HECOTH",
+            "Compatibilidad": "FARMET SOFTER",
+            "Números OEM": "9002598-SP / 3007653 / 910964 / M65400214R FUL",
+            "Diámetro": "510 mm",
+            "Grosor": "6 mm",
+            "Montaje": "4 Agujeros",
+            "Material": "Acero al Boro",
+            "Peso": "8.72 kg"
+        },
+        fr: {
+            "Type de Produit": "Disque de Pulvérisateur",
+            "Fabricant": "JINAN HECOTH",
+            "Compatibilité": "FARMET SOFTER",
+            "Numéros OEM": "9002598-SP / 3007653 / 910964 / M65400214R FUL",
+            "Diamètre": "510 mm",
+            "Épaisseur": "6 mm",
+            "Montage": "4 Trous",
+            "Matériau": "Acier au Bore",
+            "Poids": "8.72 kg"
+        },
+        ar: {
+            "نوع المنتج": "قرص محراث",
+            "الشركة المصنعة": "JINAN HECOTH",
+            "التوافق": "FARMET SOFTER",
+            "أرقام OEM": "9002598-SP / 3007653 / 910964 / M65400214R FUL",
+            "القطر": "510 ملم",
+            "السمك": "6 ملم",
+            "التركيب": "4 ثقوب",
+            "المادة": "فولاذ البورون",
+            "الوزن": "8.72 كجم"
+        },
+        ru: {
+            "Тип товара": "Диск бороны",
+            "Производитель": "JINAN HECOTH",
+            "Совместимость": "FARMET SOFTER",
+            "Оригинальные номера": "9002598-SP / 3007653 / 910964 / M65400214R FUL",
+            "Диаметр": "510 мм",
+            "Толщина": "6 мм",
+            "Крепление": "4 отверстия",
+            "Материал": "Борированная сталь",
+            "Вес": "8.72 кг"
+        },
+        pt: {
+            "Tipo de Produto": "Disco de Grade",
+            "Fabricante": "JINAN HECOTH",
+            "Compatibilidade": "FARMET SOFTER",
+            "Números OEM": "9002598-SP / 3007653 / 910964 / M65400214R FUL",
+            "Diâmetro": "510 mm",
+            "Espessura": "6 mm",
+            "Montagem": "4 Furos",
+            "Material": "Aço Boro",
+            "Peso": "8,72 kg"
+        }
+    },
+    inquiry: {
+        minOrder: "10 units",
+        leadTime: "15-20 days",
+        warranty: "12 months",
+        moq: "10 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Soil preparation, tillage for FARMET SOFTER disc harrows",
+        customization: "Bulk packaging options available. Please confirm your machine model and hub type before ordering."
+    }
+},
 ];
 
 // ============================================================
