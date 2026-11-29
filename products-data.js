@@ -10955,7 +10955,7 @@ const Products = [
     id: "PT-014", 
     category: "parts",
     subCategory: null,
-    image: "/image/lemken-wavy-disc-blade.jpg", // 请替换为你的真实图片路径
+    image: "/image/lemken-disc-blade.jpg", // 请替换为你的真实图片路径
     name: {
         en: "645x6mm Wavy Disc Blade for LEMKEN Harrows - 5-Hole Boron Steel Blade",
         es: "Disco Ondulado de 645x6mm para Gradas LEMKEN - Disco de Acero al Boro de 5 Agujeros",
