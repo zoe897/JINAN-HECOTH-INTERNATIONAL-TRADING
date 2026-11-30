@@ -11848,6 +11848,151 @@ const Products = [
         application: "Agricultural machinery power transmission",
         customization: "Please provide your tractor's PTO power (HP) and the implement's spline type (e.g., 6-spline, 8-spline) for precise matching. Custom lengths are available."
     }
+},// ============================================================
+//  🔧 配件 → 耙齿 / 贝尔矛 (Cultivator Tines & Points)
+// ============================================================
+{
+    id: "PT-019", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/cultivator-tines-bellota.jpg", // 请替换为你的真实图片路径（建议拼图展示几种热门型号）
+    name: {
+        en: "Premium Cultivator Tines & Sweep Points - Bellota Style Forged Tines (HTDZ Series)",
+        es: "Púas y Puntas de Cultivador Premium - Púas Forjadas Estilo Bellota (Serie HTDZ)",
+        fr: "Dents et Pointes de Cultivateur Premium - Dents Forgées Style Bellota (Série HTDZ)",
+        ar: "أسنان ونقاط محاريث متميزة - أسنان مزورة بنمط بيلوتا (سلسلة HTDZ)",
+        ru: "Высококачественные лапы и наконечники культиватора - Кованые лапы Bellota (Серия HTDZ)",
+        pt: "Hastes e Pontas de Cultivador Premium - Hastes Forjadas Estilo Bellota (Série HTDZ)"
+    },
+    desc: {
+        en: "Upgrade your tillage equipment with our comprehensive HTDZ series of high-wear cultivator tines and sweep points (commonly known as Bellota points). Manufactured from forged high-carbon steel and subjected to strict heat treatment, these tines offer exceptional wear resistance, structural toughness, and a precise fit. Available in a wide variety of configurations—including Z-type, straight, curved, and V-shaped—as well as various tip designs (straight, conical, diamond). Whether you need exact OEM replacements or custom sizes for your cultivators and subsoilers, our extensive catalog ensures you find the perfect match for your soil conditions.",
+        es: "Mejore su equipo de labranza con nuestra serie HTDZ de púas y puntas de cultivador de alto desgaste (conocidas como puntas Bellota). Fabricadas en acero al carbono forjado con estricto tratamiento térmico, ofrecen una resistencia excepcional. Disponibles en varios diseños: tipo Z, rectas, curvas y en V.",
+        fr: "Améliorez votre matériel avec notre série HTDZ de dents et pointes de cultivateur (communément appelées pointes Bellota). Fabriquées en acier au carbone forgé et soumises à un traitement thermique strict, elles offrent une résistance à l'usure exceptionnelle. Disponibles en modèles Z, droits, courbés et en V.",
+        ar: "قم بترقية معدات الحراثة الخاصة بك مع سلسلة HTDZ الشاملة من أسنان ونقاط المحاريث عالية التآكل (المعروفة باسم نقاط بيلوتا). مصنوعة من الفولاذ الكربوني المزور وخاضعة لمعالجة حرارية صارمة، وتوفر مقاومة استثنائية للتآكل. متوفرة بتكوينات متعددة: نوع Z، مستقيم، منحني، وعلى شكل V.",
+        ru: "Модернизируйте свою технику с помощью нашей обширной серии HTDZ высокоизносостойких лап и наконечников культиватора (известных как наконечники Bellota). Изготовленные из кованой высокоуглеродистой стали и прошедшие строгую термообработку, они обеспечивают исключительную износостойкость. Доступны Z-образные, прямые, изогнутые и V-образные модели.",
+        pt: "Atualize seu equipamento com nossa série HTDZ de hastes e pontas de cultivador de alto desgaste (conhecidas como pontas Bellota). Fabricadas em aço carbono forjado e submetidas a rigoroso tratamento térmico, oferecem resistência excepcional. Disponíveis em modelos Z, retos, curvos e em V."
+    },
+    features: {
+        en: [
+            "Comprehensive HTDZ Series: Over 30 standard models (HTDZ001 to HTDZ030) to fit various brands of cultivators and tillers.",
+            "Superior Material: Forged from high-carbon steel for maximum strength and impact resistance.",
+            "Extended Service Life: Strict heat treatment ensures optimal hardness and wear resistance in abrasive soils.",
+            "Multiple Shapes Available: Z-type, Straight (直耙齿), Curved (弯耙齿), and V-type to meet different tillage requirements.",
+            "Varied Tip Designs: Straight, Conical, Diamond, and specialized '打捆针' (Baler Needle) shapes.",
+            "Precision Fit: Strict dimensional tolerances (Φ, L, F, D) ensure easy installation and secure locking.",
+            "OEM & Aftermarket Compatibility: Perfect replacement for standard European and global cultivator implements."
+        ],
+        es: [
+            "Serie HTDZ completa: Más de 30 modelos estándar (HTDZ001 a HTDZ030).",
+            "Material superior: Acero al carbono forjado para máxima resistencia al impacto.",
+            "Vida útil prolongada: Tratamiento térmico estricto para una dureza óptima.",
+            "Múltiples formas: Tipo Z, Recta, Curva y Tipo V.",
+            "Diseños de punta variados: Recta, Cónica, Diamante.",
+            "Ajuste de precisión: Tolerancias dimensionales estrictas.",
+            "Compatibilidad OEM: Reemplazo perfecto para implementos globales."
+        ],
+        fr: [
+            "Série HTDZ complète : Plus de 30 modèles standard (HTDZ001 à HTDZ030).",
+            "Matériau supérieur : Acier au carbone forgé pour une résistance maximale aux chocs.",
+            "Durée de vie prolongée : Traitement thermique strict pour une dureté optimale.",
+            "Formes multiples : Type Z, Droite, Courbée et Type V.",
+            "Conceptions de pointe variées : Droite, Conique, Diamant.",
+            "Ajustement de précision : Tolérances dimensionnelles strictes.",
+            "Compatibilité OEM : Remplacement parfait pour les outils mondiaux."
+        ],
+        ar: [
+            "سلسلة HTDZ الشاملة: أكثر من 30 نموذجًا قياسيًا (HTDZ001 إلى HTDZ030).",
+            "مادة فائقة: فولاذ كربوني مزور لأقصى قدر من القوة ومقاومة الصدمات.",
+            "عمر خدمة أطول: معالجة حرارية صارمة تضمن الصلابة المثلى.",
+            "أشكال متعددة متاحة: نوع Z، مستقيم، منحني، ونوع V.",
+            "تصاميم طرف متنوعة: مستقيم، مخروطي، ماسي.",
+            "ملاءمة دقيقة: تفاوتات أبعاد صارمة.",
+            "توافق OEM: بديل مثالي للمعدات العالمية."
+        ],
+        ru: [
+            "Обширная серия HTDZ: Более 30 стандартных моделей (от HTDZ001 до HTDZ030).",
+            "Превосходный материал: Кованая высокоуглеродистая сталь для максимальной прочности.",
+            "Увеличенный срок службы: Строгая термообработка обеспечивает оптимальную твердость.",
+            "Различные формы: Z-образные, прямые, изогнутые и V-образные.",
+            "Разнообразные конструкции наконечников: прямые, конические, ромбовидные.",
+            "Точная посадка: Строгие допуски размеров.",
+            "Совместимость с OEM: Идеальная замена для глобальных орудий."
+        ],
+        pt: [
+            "Série HTDZ abrangente: Mais de 30 modelos padrão (HTDZ001 a HTDZ030).",
+            "Material superior: Aço carbono forjado para resistência máxima ao impacto.",
+            "Vida útil prolongada: Tratamento térmico rigoroso para dureza ideal.",
+            "Várias formas disponíveis: Tipo Z, Reta, Curva e Tipo V.",
+            "Designs de ponta variados: Reta, Cônica, Diamante.",
+            "Ajuste de precisão: Tolerâncias dimensionais rigorosas.",
+            "Compatibilidade OEM: Substituição perfeita para implementos globais."
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Cultivator Tines / Sweep Points / Bellota Points",
+            "Material": "Forged High-Carbon Steel",
+            "Available Models": "HTDZ001 to HTDZ030",
+            "Shape Types": "Z-type, Straight, Curved, V-type",
+            "Tip Types": "Straight, Conical, Diamond, Baler Needle",
+            "Dimensions Key": "Φ (Thickness/Shaft Dia), L (Length), F (Width), D (Mounting Hole)",
+            "Application": "Cultivators, chisel plows, subsoilers, tillage equipment"
+        },
+        es: {
+            "Tipo de Producto": "Púas / Puntas de Cultivador",
+            "Material": "Acero al Carbono Forjado",
+            "Modelos Disponibles": "HTDZ001 a HTDZ030",
+            "Tipos de Forma": "Tipo Z, Recta, Curva, Tipo V",
+            "Tipos de Punta": "Recta, Cónica, Diamante",
+            "Dimensiones Clave": "Φ (Espesor), L (Longitud), F (Ancho), D (Agujero)",
+            "Aplicación": "Cultivadores, cinceles, subsoladores"
+        },
+        fr: {
+            "Type de Produit": "Dents / Pointes de Cultivateur",
+            "Matériau": "Acier au Carbone Forgé",
+            "Modèles Disponibles": "HTDZ001 à HTDZ030",
+            "Types de Forme": "Type Z, Droite, Courbée, Type V",
+            "Types de Pointe": "Droite, Conique, Diamant",
+            "Dimensions Clés": "Φ (Épaisseur), L (Longueur), F (Largeur), D (Trou)",
+            "Application": "Cultivateurs, socs, sous-soleuses"
+        },
+        ar: {
+            "نوع المنتج": "أسنان / نقاط محاريث",
+            "المادة": "فولاذ كربوني مزور",
+            "الموديلات المتوفرة": "HTDZ001 إلى HTDZ030",
+            "أنواع الشكل": "نوع Z، مستقيم، منحني، نوع V",
+            "أنواع الطرف": "مستقيم، مخروطي، ماسي",
+            "الأبعاد الرئيسية": "Φ (السمك)، L (الطول)، F (العرض)، D (فتحة التركيب)",
+            "التطبيق": "المحاريث، المحاريث الحفارة، آلات الحراثة"
+        },
+        ru: {
+            "Тип продукта": "Лапы / Наконечники культиватора",
+            "Материал": "Кованая высокоуглеродистая сталь",
+            "Доступные модели": "HTDZ001 - HTDZ030",
+            "Типы форм": "Z-образные, прямые, изогнутые, V-образные",
+            "Типы наконечников": "Прямые, конические, ромбовидные",
+            "Ключевые размеры": "Φ (Толщина), L (Длина), F (Ширина), D (Отверстие)",
+            "Применение": "Культиваторы, чизельные плуги, глубокорыхлители"
+        },
+        pt: {
+            "Tipo de Produto": "Hastes / Pontas de Cultivador",
+            "Material": "Aço Carbono Forjado",
+            "Modelos Disponíveis": "HTDZ001 a HTDZ030",
+            "Tipos de Forma": "Tipo Z, Reta, Curva, Tipo V",
+            "Tipos de Ponta": "Reta, Cônica, Diamante",
+            "Dimensões Chave": "Φ (Espessura), L (Comprimento), F (Largura), D (Furo)",
+            "Aplicação": "Cultivadores, escarificadores, subsoladores"
+        }
+    },
+    inquiry: {
+        minOrder: "50 units",
+        leadTime: "15-25 days",
+        warranty: "6 months (wear parts)",
+        moq: "50 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Soil preparation, weeding, subsoiling",
+        customization: "We offer over 30 standard HTDZ models. Please provide the model number (e.g., HTDZ001) or the exact dimensions (Φ, L, F, D) from your old tine for accurate quotation."
+    }
 },
 ];
 // ============================================================
