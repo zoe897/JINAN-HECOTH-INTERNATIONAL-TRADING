@@ -2,56 +2,76 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    
    <!-- ================= 核心页面 ================= -->
-   <url>
-      <loc>https://www.hecoth.com/</loc>
-      <priority>1.0</priority>
-   </url>
-   <url>
-      <loc>https://www.hecoth.com/products.html</loc>
-      <priority>0.9</priority>
-   </url>
-   <url>
-      <loc>https://www.hecoth.com/solutions.html</loc>
-      <priority>0.7</priority>
-   </url>
-   <url>
-      <loc>https://www.hecoth.com/about.html</loc>
-      <priority>0.7</priority>
-   </url>
-   <url>
-      <loc>https://www.hecoth.com/news.html</loc>
-      <priority>0.8</priority>
-   </url>
-   <url>
-      <loc>https://www.hecoth.com/contact.html</loc>
-      <priority>0.6</priority>
-   </url>
+   <url><loc>https://www.hecoth.com/</loc><priority>1.0</priority></url>
+   <url><loc>https://www.hecoth.com/products.html</loc><priority>0.9</priority></url>
+   <url><loc>https://www.hecoth.com/solutions.html</loc><priority>0.7</priority></url>
+   <url><loc>https://www.hecoth.com/about.html</loc><priority>0.7</priority></url>
+   <url><loc>https://www.hecoth.com/news.html</loc><priority>0.8</priority></url>
+   <url><loc>https://www.hecoth.com/contact.html</loc><priority>0.6</priority></url>
 
    <!-- ================= 1. 拖拉机 (Tractors) ================= -->
-   <url><loc>https://www.hecoth.com/product.html?id=TR-001</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=TR-002</loc><priority>0.8</priority></url>
+   <url><loc>https://www.hecoth.com/product.html?id=TR-001</loc><priority>0.8</priority></url> <!-- TTS 35-40HP -->
+   <url><loc>https://www.hecoth.com/product.html?id=TR-002</loc><priority>0.8</priority></url> <!-- TTE 50-80HP -->
+   <url><loc>https://www.hecoth.com/product.html?id=TR-003</loc><priority>0.8</priority></url> <!-- TTB 90-120HP -->
+   <url><loc>https://www.hecoth.com/product.html?id=TR-004</loc><priority>0.8</priority></url> <!-- TTE 70-80HP -->
+   <url><loc>https://www.hecoth.com/product.html?id=TR-005</loc><priority>0.8</priority></url> <!-- TTS 45-50HP 果园 -->
+   <url><loc>https://www.hecoth.com/product.html?id=TR-006</loc><priority>0.8</priority></url> <!-- TTE 50-60HP -->
 
    <!-- ================= 2. 农机具 (Farm Machinery) ================= -->
    <!-- 耕整地机械 -->
-   <url><loc>https://www.hecoth.com/product.html?id=TL-001</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=TL-002</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=TL-003</loc><priority>0.8</priority></url>
-   <!-- 捡石机 -->
-   <url><loc>https://www.hecoth.com/product.html?id=TL-015</loc><priority>0.8</priority></url>
-   <!-- 播种机械 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PL-001</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=PL-002</loc><priority>0.8</priority></url>
-   <!-- 中耕管理 -->
-   <url><loc>https://www.hecoth.com/product.html?id=CU-001</loc><priority>0.8</priority></url>
-   <!-- 割草机械 -->
-   <url><loc>https://www.hecoth.com/product.html?id=MW-001</loc><priority>0.8</priority></url>
-   <!-- 施肥机械 -->
-   <url><loc>https://www.hecoth.com/product.html?id=FT-001</loc><priority>0.8</priority></url>
+   <url><loc>https://www.hecoth.com/product.html?id=TL-001</loc><priority>0.8</priority></url> <!-- 1LY Disc Plough -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-002</loc><priority>0.8</priority></url> <!-- 1BZ Disc Harrow -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-003</loc><priority>0.8</priority></url> <!-- 3S Subsoiler -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-004</loc><priority>0.8</priority></url> <!-- 1LYT Disc Plough -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-005</loc><priority>0.8</priority></url> <!-- 1LYQ Light Disc Plough -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-006</loc><priority>0.8</priority></url> <!-- 1LYX Heavy Disc Plough -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-007</loc><priority>0.8</priority></url> <!-- 1BQX Light Disc Harrow -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-008</loc><priority>0.8</priority></url> <!-- 1BQDX Opposed Harrow -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-009</loc><priority>0.8</priority></url> <!-- 1BJX Middle Disc Harrow -->
+   <url><loc>https://www.hecoth.com/product.html?id=TL-015</loc><priority>0.8</priority></url> <!-- 4JS Stone Picker -->
+   
+   <!-- 播种/种植/收获机械 (逻辑已理顺) -->
+   <url><loc>https://www.hecoth.com/product.html?id=PL-001</loc><priority>0.8</priority></url> <!-- Precision Corn Seeder -->
+   <url><loc>https://www.hecoth.com/product.html?id=PL-002</loc><priority>0.8</priority></url> <!-- CRD Fertilizer Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=PL-003</loc><priority>0.8</priority></url> <!-- 2CM Potato Planter 土豆播种机 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PL-004</loc><priority>0.8</priority></url> <!-- Handheld Push Seeder 手动播种机 -->
+   <url><loc>https://www.hecoth.com/product.html?id=HV-001</loc><priority>0.8</priority></url> <!-- 4U Potato Harvester 土豆收获机 -->
+   
+   <!-- 中耕/除草/打捆/其他 -->
+   <url><loc>https://www.hecoth.com/product.html?id=CU-001</loc><priority>0.8</priority></url> <!-- 3ZT Cultivator -->
+   <url><loc>https://www.hecoth.com/product.html?id=MW-001</loc><priority>0.8</priority></url> <!-- Disc Mower -->
+   <url><loc>https://www.hecoth.com/product.html?id=YK-5552</loc><priority>0.8</priority></url> <!-- 打捆机 -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-001</loc><priority>0.8</priority></url> <!-- Gasoline Mini Tiller -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-020</loc><priority>0.8</priority></url> <!-- Chain Harrow -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-021</loc><priority>0.8</priority></url> <!-- AGL Rake Mower -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-022</loc><priority>0.8</priority></url> <!-- 1ZX Disc Ridger -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-023</loc><priority>0.8</priority></url> <!-- 3QL Ridging Plough -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-024</loc><priority>0.8</priority></url> <!-- 3ZS Spring Tine Cultivator -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-025</loc><priority>0.8</priority></url> <!-- 12PW Laser Land Leveler -->
+   <url><loc>https://www.hecoth.com/product.html?id=OT-010</loc><priority>0.8</priority></url> <!-- 1WX Post Hole Digger -->
+
+   <!-- 施肥/运输机械 -->
+   <url><loc>https://www.hecoth.com/product.html?id=FT-001</loc><priority>0.8</priority></url> <!-- Tractor Mounted Fert Spreader (大型) -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-002</loc><priority>0.8</priority></url> <!-- Trailed Fertilizer Mixer -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-003</loc><priority>0.8</priority></url> <!-- Mounted Fertilizer Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-004</loc><priority>0.8</priority></url> <!-- Self-Propelled 3-Wheel Transporter -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-005</loc><priority>0.8</priority></url> <!-- Trailed Transporter 3-9m³ -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-006</loc><priority>0.8</priority></url> <!-- 12m³ Transporter -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-007</loc><priority>0.8</priority></url> <!-- 20m³ Transporter -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-008</loc><priority>0.8</priority></url> <!-- Twin Vertical Auger Manure Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-009</loc><priority>0.8</priority></url> <!-- Horizontal Auger Manure Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-010</loc><priority>0.8</priority></url> <!-- Twin Disc Fertilizer Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-011</loc><priority>0.8</priority></url> <!-- Liquid Manure Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-012</loc><priority>0.8</priority></url> <!-- Trenching Fertilizer Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-013</loc><priority>0.8</priority></url> <!-- Self-Propelled 3-Wheel Manure Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-014</loc><priority>0.8</priority></url> <!-- Self-Propelled 5-Wheel Manure Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-015</loc><priority>0.8</priority></url> <!-- Tracked Manure Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-017</loc><priority>0.8</priority></url> <!-- Hand Push Fertilizer Spreader -->
+   <url><loc>https://www.hecoth.com/product.html?id=FM-018</loc><priority>0.8</priority></url> <!-- FR-F001 Electric Fertilizer Spreader -->
+   
    <!-- 其他农机具 -->
-   <url><loc>https://www.hecoth.com/product.html?id=OT-001</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=OT-002</loc><priority>0.8</priority></url>
-   <!-- 打捆机 -->
-   <url><loc>https://www.hecoth.com/product.html?id=YK-5552</loc><priority>0.8</priority></url>
+   <url><loc>https://www.hecoth.com/product.html?id=OT-001</loc><priority>0.8</priority></url> <!-- 7C Farm Trailer -->
+   <url><loc>https://www.hecoth.com/product.html?id=OT-002</loc><priority>0.8</priority></url> <!-- 1GN Rotary Tiller -->
 
    <!-- ================= 3. 工程机械 (Construction Machinery) ================= -->
    <url><loc>https://www.hecoth.com/product.html?id=CM-001</loc><priority>0.8</priority></url>
@@ -63,26 +83,35 @@
    <url><loc>https://www.hecoth.com/product.html?id=CM-008</loc><priority>0.8</priority></url>
 
    <!-- ================= 4. 灌溉设备 (Irrigation) ================= -->
-   <url><loc>https://www.hecoth.com/product.html?id=IR-001</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=IR-002</loc><priority>0.8</priority></url>
-   <!-- 两款水泵 -->
-   <url><loc>https://www.hecoth.com/product.html?id=IR-004</loc><priority>0.8</priority></url>
-   <url><loc>https://www.hecoth.com/product.html?id=IR-005</loc><priority>0.8</priority></url>
+   <url><loc>https://www.hecoth.com/product.html?id=IR-001</loc><priority>0.8</priority></url> <!-- Traveling Hose Reel -->
+   <url><loc>https://www.hecoth.com/product.html?id=IR-002</loc><priority>0.8</priority></url> <!-- Lithium Battery Sprayer -->
+   <url><loc>https://www.hecoth.com/product.html?id=IR-004</loc><priority>0.8</priority></url> <!-- 水冷柴油机泵组 -->
+   <url><loc>https://www.hecoth.com/product.html?id=IR-005</loc><priority>0.8</priority></url> <!-- 风冷柴油机泵组 (非洲) -->
+   <url><loc>https://www.hecoth.com/product.html?id=IR-003</loc><priority>0.8</priority></url> <!-- 电动喷雾器 -->
 
    <!-- ================= 5. 配件 (Spare Parts) ================= -->
-   <!-- 多路阀 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-011</loc><priority>0.8</priority></url>
-   <!-- 油浴轴承组合 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-013</loc><priority>0.8</priority></url>
-   <!-- LEMKEN 645mm 耙片 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-014</loc><priority>0.8</priority></url>
-   <!-- FARMET 510mm 耙片 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-015</loc><priority>0.8</priority></url>
-   <!-- BDT-7 660mm 耙片 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-016</loc><priority>0.8</priority></url>
-   <!-- Amazone/Lemken 轮毂总成 -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-017</loc><priority>0.8</priority></url>
-   <!-- 传动轴 PTO Shaft -->
-   <url><loc>https://www.hecoth.com/product.html?id=PT-018</loc><priority>0.8</priority></url>
+   <!-- 多路阀/液压件 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-011</loc><priority>0.8</priority></url> <!-- DCV60 多路阀 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-001</loc><priority>0.8</priority></url> <!-- DCV20 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-002</loc><priority>0.8</priority></url> <!-- DCV40 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-003</loc><priority>0.8</priority></url> <!-- DCV45 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-009</loc><priority>0.8</priority></url> <!-- OPUA Gear Pump -->
+
+   <!-- 散热器 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-004</loc><priority>0.8</priority></url> <!-- KY-40 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-005</loc><priority>0.8</priority></url> <!-- KY-60 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-006</loc><priority>0.8</priority></url> <!-- KY-150 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-007</loc><priority>0.8</priority></url> <!-- KY-200 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-008</loc><priority>0.8</priority></url> <!-- KY-600/700 -->
+
+   <!-- 易损件/轴承/耙片/传动轴 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-013</loc><priority>0.8</priority></url> <!-- 油浴轴承组合 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-014</loc><priority>0.8</priority></url> <!-- LEMKEN 645mm 耙片 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-015</loc><priority>0.8</priority></url> <!-- FARMET 510mm 耙片 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-016</loc><priority>0.8</priority></url> <!-- BDT-7 660mm 耙片 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-017</loc><priority>0.8</priority></url> <!-- Amazone/Lemken 轮毂总成 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-018</loc><priority>0.8</priority></url> <!-- 传动轴 PTO Shaft -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-019</loc><priority>0.8</priority></url> <!-- 耙齿 / 贝尔矛 -->
+   <url><loc>https://www.hecoth.com/product.html?id=PT-010</loc><priority>0.8</priority></url> <!-- Disc Blades 通用耙片 -->
 
 </urlset>
