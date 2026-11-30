@@ -11994,6 +11994,170 @@ const Products = [
         customization: "We offer over 30 standard HTDZ models. Please provide the model number (e.g., HTDZ001) or the exact dimensions (Φ, L, F, D) from your old tine for accurate quotation."
     }
 },
+// ============================================================
+//  🌾 农机具 → 微耕机 (Gasoline Mini Tiller)
+// ============================================================
+{
+    id: "FM-001", 
+    category: "farm-machinery",
+    subCategory: "tillage", // 或者你可以新建一个 "garden-tools" 分类
+    image: "/image/gasoline-mini-tiller-series.jpg", // 请替换为你的真实图片路径（建议用拼图）
+    name: {
+        en: "Gasoline Mini Tiller Series - Chain Drive Rotary Tiller for Garden & Farm",
+        es: "Serie de Motocultores a Gasolina - Fresadora Rotativa de Transmisión por Cadena para Jardín y Granja",
+        fr: "Série de Motoculteurs à Essence - Fraise Rotative à Entraînement par Chaîne pour Jardin et Ferme",
+        ar: "سلسلة آلات الحراثة الصغيرة بالبنزين - محراث دوار بناقل حركة سلسلي للحدائق والمزارع",
+        ru: "Серия бензиновых мотоблоков - Ротационная фреза с цепным приводом для сада и фермы",
+        pt: "Série de Motocultivadores a Gasolina - Enxada Rotativa com Transmissão por Corrente para Jardim e Fazenda"
+    },
+    desc: {
+        en: "Take the hard work out of gardening and small-scale farming with our versatile Gasoline Mini Tiller Series. Featuring a robust chain drive transmission and powerful 150F/170F gasoline engines, these tillers are designed for durability and high performance. With an adjustable handle and a tilling width of up to 920mm, they easily break up hard soil, preparing perfect seedbeds for your crops. Choose from 5 distinct models (Standard, Sloping Column, Aluminum Gearbox, Bee King, and Heavy-Duty) to match your specific soil conditions and budget.",
+        es: "Facilite el trabajo en su jardín con nuestra Serie de Motocultores a Gasolina. Con transmisión por cadena y motores de 150F/170F, están diseñados para alto rendimiento. Ancho de labranza de hasta 920mm, ideal para preparar camas de siembra perfectas. Elija entre 5 modelos distintos según sus necesidades.",
+        fr: "Facilitez le travail de votre jardin avec notre Série de Motoculteurs à Essence. Dotés d'une transmission par chaîne et de moteurs 150F/170F, ils sont conçus pour la performance. Largeur de travail jusqu'à 920mm, idéal pour préparer des lits de semences parfaits. Choisissez parmi 5 modèles distincts selon vos besoins.",
+        ar: "سهل العمل الشاق في البستنة مع سلسلة آلات الحراثة الصغيرة بالبنزين. تتميز بناقل حركة سلسلي قوي ومحركات بنزين 150F/170F، وهي مصممة للأداء العالي. عرض حراثة يصل إلى 920 ملم، مثالي لإعداد أحواض البذور المثالية. اختر من بين 5 موديلات مختلفة لتناسب احتياجاتك.",
+        ru: "Облегчите тяжелую работу в саду с нашей серией бензиновых мотоблоков. Оснащенные надежным цепным приводом и мощными двигателями 150F/170F, они обеспечивают высокую производительность. Ширина обработки до 920 мм идеальна для подготовки идеальных грядок. Выберите одну из 5 моделей в соответствии с вашими потребностями.",
+        pt: "Facilite o trabalho duro na jardinagem com nossa Série de Motocultivadores a Gasolina. Com transmissão por corrente e motores 150F/170F, são projetados para alto desempenho. Largura de cultivo de até 920mm, ideal para preparar canteiros perfeitos. Escolha entre 5 modelos distintos de acordo com suas necessidades."
+    },
+    features: {
+        en: [
+            "Robust Chain Drive System: Ensures reliable power transmission and durability in tough soil.",
+            "Powerful Engine Options: Equipped with 150F (4.1kW) or 170F (5.3kW) gasoline engines for efficient tilling.",
+            "Adjustable Tilling Width: Standard models offer 920mm width; compact model offers 480mm for narrow spaces.",
+            "Deep Tilling Capability: Achieves a tilling depth of ≥100mm, perfect for breaking hard soil.",
+            "5 Customizable Models: Choose from Gasoline Standard, Sloping Column, Aluminum Gearbox, Bee King, or Premium models based on your terrain.",
+            "User-Friendly Design: Hand start mechanism with adjustable horizontal and vertical handles for operator comfort.",
+            "Heavy-Duty Tires: Solid tires (350-6) or Pneumatic tires (400-8) for excellent traction on various terrains."
+        ],
+        es: [
+            "Sistema de transmisión por cadena robusto para suelos duros.",
+            "Opciones de motor: 150F (4.1kW) o 170F (5.3kW) a gasolina.",
+            "Ancho de labranza ajustable: 920mm estándar, 480mm para espacios estrechos.",
+            "Profundidad de labranza ≥100mm.",
+            "5 modelos personalizables: Estándar, Columna Inclinada, Caja de Aluminio, Bee King, Premium.",
+            "Arranque manual con manillar ajustable horizontal y verticalmente.",
+            "Neumáticos sólidos (350-6) o neumáticos (400-8) para various terrenos."
+        ],
+        fr: [
+            "Système d'entraînement par chaîne robuste pour les sols durs.",
+            "Options de moteur : 150F (4.1kW) ou 170F (5.3kW) à essence.",
+            "Largeur de travail réglable : 920mm standard, 480mm pour les espaces étroits.",
+            "Profondeur de travail ≥100mm.",
+            "5 modèles personnalisables : Standard, Colonne Inclinée, Boîte en Aluminium, Bee King, Premium.",
+            "Démarrage manuel avec guidon réglable horizontalement et verticalement.",
+            "Pneus pleins (350-6) ou pneumatiques (400-8) pour divers terrains."
+        ],
+        ar: [
+            "نظام نقل حركة سلسلي قوي للتربة الصلبة.",
+            "خيارات المحرك: 150F (4.1 كيلوواط) أو 170F (5.3 كيلوواط) بنزين.",
+            "عرض حراثة قابل للتعديل: 920 ملم قياسي، 480 ملم للمساحات الضيقة.",
+            "عمق الحراثة ≥100 ملم.",
+            "5 موديلات قابلة للتخصيص: قياسي، عمود مائل، علبة تروس ألومنيوم، بي كينج، بريميوم.",
+            "بدء يدوي مع مقبض قابل للتعديل أفقيًا وعموديًا.",
+            "إطارات صلبة (350-6) أو هوائية (400-8) لمختلف التضاريس."
+        ],
+        ru: [
+            "Надежная цепная трансмиссия для твердых почв.",
+            "Варианты двигателей: бензиновые 150F (4,1 кВт) или 170F (5,3 кВт).",
+            "Регулируемая ширина обработки: 920 мм стандарт, 480 мм для узких мест.",
+            "Глубина обработки ≥100 мм.",
+            "5 настраиваемых моделей: Стандарт, Наклонная стойка, Алюминиевый редуктор, Bee King, Премиум.",
+            "Ручной запуск с регулируемой горизонтально и вертикально рукояткой.",
+            "Литые (350-6) или пневматические (400-8) шины для различных условий."
+        ],
+        pt: [
+            "Sistema de transmissão por corrente robusto para solos duros.",
+            "Opções de motor: 150F (4.1kW) ou 170F (5.3kW) a gasolina.",
+            "Largura de cultivo ajustável: 920mm padrão, 480mm para espaços estreitos.",
+            "Profundidade de cultivo ≥100mm.",
+            "5 modelos personalizáveis: Padrão, Coluna Inclinada, Caixa de Alumínio, Bee King, Premium.",
+            "Partida manual com guidão ajustável horizontal e verticalmente.",
+            "Pneus sólidos (350-6) ou pneumáticos (400-8) para vários terrenos."
+        ]
+    },
+    specs: {
+        en: {
+            "Product Series": "Gasoline Mini Tiller (Chain Drive)",
+            "Available Models": "170 Standard, 177 Standard, 170 Sloping Column, 170 Aluminum Gearbox, 170 Bee King",
+            "Engine Type": "150F Gasoline (4.1kW) / 170F Gasoline (5.3kW)",
+            "Structure": "Front-mounted",
+            "Tilling Width": "920mm (Standard Models) / 480mm (Bee King)",
+            "Tilling Depth": "≥100mm",
+            "Transmission Mode": "Chain Drive / Belt Drive (depending on model)",
+            "Starting Mode": "Hand Start",
+            "Weight Range": "50kg - 80kg",
+            "Tire Options": "350-6 Solid Tire / 400-8 Pneumatic Tire"
+        },
+        es: {
+            "Serie de Producto": "Motocultor a Gasolina (Transmisión por Cadena)",
+            "Modelos Disponibles": "170 Estándar, 177 Estándar, 170 Columna Inclinada, 170 Caja de Aluminio, 170 Bee King",
+            "Tipo de Motor": "Gasolina 150F (4.1kW) / 170F (5.3kW)",
+            "Estructura": "Montaje frontal",
+            "Ancho de Labranza": "920mm (Estándar) / 480mm (Bee King)",
+            "Profundidad de Labranza": "≥100mm",
+            "Transmisión": "Por cadena / Por correa",
+            "Arranque": "Manual",
+            "Peso": "50kg - 80kg",
+            "Neumáticos": "Sólidos 350-6 / Neumáticos 400-8"
+        },
+        fr: {
+            "Série de Produit": "Motoculteur à Essence (Entraînement par Chaîne)",
+            "Modèles Disponibles": "170 Standard, 177 Standard, 170 Colonne Inclinée, 170 Boîte Alu, 170 Bee King",
+            "Type de Moteur": "Essence 150F (4.1kW) / 170F (5.3kW)",
+            "Structure": "Montage avant",
+            "Largeur de Travail": "920mm (Standard) / 480mm (Bee King)",
+            "Profondeur de Travail": "≥100mm",
+            "Transmission": "Par chaîne / Par courroie",
+            "Démarrage": "Manuel",
+            "Poids": "50kg - 80kg",
+            "Pneus": "Pleins 350-6 / Pneumatiques 400-8"
+        },
+        ar: {
+            "سلسلة المنتج": "آلة حراثة صغيرة بالبنزين (ناقل حركة سلسلي)",
+            "الموديلات المتاحة": "170 قياسي، 177 قياسي، 170 عمود مائل، 170 علبة ألومنيوم، 170 بي كينج",
+            "نوع المحرك": "بنزين 150F (4.1 كيلوواط) / 170F (5.3 كيلوواط)",
+            "الهيكل": "مثبت في الأمام",
+            "عرض الحراثة": "920 ملم (قياسي) / 480 ملم (بي كينج)",
+            "عمق الحراثة": "≥100 ملم",
+            "ناقل الحركة": "سلسلة / حزام",
+            "بدء التشغيل": "يدوي",
+            "الوزن": "50 كجم - 80 كجم",
+            "الإطارات": "صلبة 350-6 / هوائية 400-8"
+        },
+        ru: {
+            "Серия продукта": "Бензиновый мотоблок (Цепной привод)",
+            "Доступные модели": "170 Стандарт, 177 Стандарт, 170 Наклонная, 170 Алюминий, 170 Bee King",
+            "Тип двигателя": "Бензиновый 150F (4,1 кВт) / 170F (5,3 кВт)",
+            "Конструкция": "Переднее расположение",
+            "Ширина обработки": "920 мм (стандарт) / 480 мм (Bee King)",
+            "Глубина обработки": "≥100 мм",
+            "Трансмиссия": "Цепная / Ременная",
+            "Запуск": "Ручной",
+            "Вес": "50 кг - 80 кг",
+            "Шины": "Литые 350-6 / Пневматические 400-8"
+        },
+        pt: {
+            "Série do Produto": "Motocultivador a Gasolina (Transmissão por Corrente)",
+            "Modelos Disponíveis": "170 Padrão, 177 Padrão, 170 Coluna Inclinada, 170 Caixa de Alumínio, 170 Bee King",
+            "Tipo de Motor": "Gasolina 150F (4.1kW) / 170F (5.3kW)",
+            "Estrutura": "Montagem frontal",
+            "Largura de Cultivo": "920mm (Padrão) / 480mm (Bee King)",
+            "Profundidade de Cultivo": "≥100mm",
+            "Transmissão": "Por corrente / Por correia",
+            "Partida": "Manual",
+            "Peso": "50kg - 80kg",
+            "Pneus": "Sólidos 350-6 / Pneumáticos 400-8"
+        }
+    },
+    inquiry: {
+        minOrder: "5 units",
+        leadTime: "15-25 days",
+        warranty: "12 months",
+        moq: "5 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Garden tilling, greenhouse soil preparation, small farm cultivation, orchard weeding",
+        customization: "Please specify which of the 5 models you require (e.g., 170 Standard or 170 Bee King) and your preferred tire type (Solid or Pneumatic) when inquiring."
+    }
+},
 ];
 // ============================================================
 //  导出数据供其他页面使用
