@@ -341,12 +341,13 @@
                         <li><strong>Required working depth</strong> (plus any local soil or transport notes)</li>
                     </ol>
 
-                    <div class="bg-green-50 p-6 rounded-lg my-8 border-l-4 border-[#2E7D32]">
+                     <div class="bg-green-50 p-6 rounded-lg my-8 border-l-4 border-[#2E7D32]">
                       <h3 class="mt-0 text-[#2E7D32]">Explore Our Related Products:</h3>
                       <ul class="mb-0 space-y-2">
-                      <li><strong>Disc Harrows:</strong> <a href="https://www.hecoth.com/product.html?id=TL-002" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">1BZ Hydraulic Disc Harrow (Medium/Heavy)</a></li>
-                      <li><strong>Disc Harrows:</strong> <a href="https://www.hecoth.com/product.html?id=TL-007" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">1BQX Series Mounted Light-Duty Disc Harrow</a></li>
-                      <li><strong>Matching Tractors:</strong> <a href="https://www.hecoth.com/product.html?id=TR-001" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">TTS Series (35-40HP)</a> | <a href="https://www.hecoth.com/product.html?id=TR-002" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">TTE Series (50-80HP)</a></li>
+                      <!-- 注意这里的 data-external="true" -->
+                      <li><strong>Disc Harrows:</strong> <a href="https://www.hecoth.com/product.html?id=TL-002" target="_blank" rel="noopener noreferrer" data-external="true" class="text-[#2E7D32] font-bold hover:underline">1BZ Hydraulic Disc Harrow (Medium/Heavy)</a></li>
+                      <li><strong>Disc Harrows:</strong> <a href="https://www.hecoth.com/product.html?id=TL-007" target="_blank" rel="noopener noreferrer" data-external="true" class="text-[#2E7D32] font-bold hover:underline">1BQX Series Mounted Light-Duty Disc Harrow</a></li>
+                      <li><strong>Matching Tractors:</strong> <a href="https://www.hecoth.com/product.html?id=TR-001" target="_blank" rel="noopener noreferrer" data-external="true" class="text-[#2E7D32] font-bold hover:underline">TTS Series (35-40HP)</a> | <a href="https://www.hecoth.com/product.html?id=TR-002" target="_blank" rel="noopener noreferrer" data-external="true" class="text-[#2E7D32] font-bold hover:underline">TTE Series (50-80HP)</a></li>
                       </ul>
                    </div>
                 `,
@@ -855,9 +856,11 @@
         document.getElementById('mobileMenu').classList.toggle('hidden');
     });
 
-    document.addEventListener('click', function(e) {
+            document.addEventListener('click', function(e) {
         const link = e.target.closest('a[href*="?id="]');
-        if (link) {
+        
+        // 🔥 修复：如果有 data-external="true" 或者是完整的 http 开头的外部/独立路径，直接放行，不拦截
+        if (link && link.getAttribute('data-external') !== 'true' && !link.href.startsWith('http')) {
             e.preventDefault();
             const href = link.getAttribute('href');
             history.pushState(null, '', href);
