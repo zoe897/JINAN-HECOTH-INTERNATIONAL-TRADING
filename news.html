@@ -129,6 +129,8 @@
             contact_sales: "Need sourcing support?",
             contact_sales_desc: "Tell us your target market, quantity, and technical requirements. We respond with recommended models and an export plan.",
             contact_sales_btn: "Contact Sales"
+            harrow_guide_title: "How to Choose a Disc Harrow: Cat I vs. Cat II & Power Guide",
+            harrow_guide_summary: "A complete technical guide for B2B buyers on selecting the right disc harrow. Learn about hitch categories, tractor horsepower, and why disc harrows don't require a PTO."
         },
         es: {
             nav_home: "Inicio", nav_products: "Productos", nav_solutions: "Soluciones", nav_about: "Nosotros", nav_news: "Noticias", nav_contact: "Contacto",
@@ -226,6 +228,137 @@
     //  新闻数据
     // ============================================================
     const newsData = [
+                {
+            id: 11,
+            icon: "fa-tractor", // 图标可以自定义
+            color: "#2E7D32",
+            date: "2026-12-02",
+            tags: ["Disc Harrow", "Buying Guide", "Hitch Category", "Tillage Equipment"],
+            title: {
+                en: "How to Choose a Disc Harrow: Hitch Category (Cat I vs. Cat II), Horsepower, Working Width & Depth",
+                // 其它语言暂用英文占位，你有空可以翻译
+                es: "Cómo Elegir una Grada de Discos: Categoría de Enganche, Potencia y Ancho",
+                fr: "Comment Choisir une Herse à Disques : Catégorie d'Attelage, Puissance et Largeur",
+                ar: "كيفية اختيار مشط القرص: فئة التوصيل والقوة وعرض العمل",
+                ru: "Как выбрать дисковую борону: категория навески, мощность и ширина",
+                pt: "Como Escolher uma Grade de Discos: Categoria de Engate, Potência e Largura"
+            },
+            summary: {
+                en: "A complete technical guide for B2B buyers on selecting the right disc harrow. Learn about Category I vs Category II hitches, tractor horsepower matching, and why disc harrows don't require a PTO.",
+                es: "Una guía técnica completa para compradores B2B sobre cómo seleccionar la grada de discos adecuada.",
+                fr: "Un guide technique complet pour les acheteurs B2B sur la sélection de la herse à disques appropriée.",
+                ar: "دليل تقني كامل للمشترين من الشركات حول اختيار مشط الأقراص المناسب.",
+                ru: "Полное техническое руководство для B2B-покупателей по выбору подходящей дисковой бороны.",
+                pt: "Um guia técnico completo para compradores B2B sobre como selecionar a grade de discos certa."
+            },
+            content: {
+                // 由于文章较长，这里放入你需要的英文正文 HTML
+                en: `
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">To choose the right disc harrow for a tractor, start with four core details: <strong>three-point hitch category</strong> (Category I vs. Category II), <strong>tractor horsepower</strong>, <strong>desired working width</strong>, and <strong>required working depth</strong>. Most disc harrows do not use a PTO: light and medium harrows are typically three-point mounted without PTO, while heavy harrows are commonly hydraulic trailed units.</p>
+
+                    <h2>1. Light, Medium, and Heavy Disc Harrows: How They Differ</h2>
+                    <p>In practical field selection, disc harrows are generally grouped into three categories based on weight, frame strength, working depth, and hitch design:</p>
+                    
+                    <h3>Light Disc Harrows (Three-Point Mounted, No PTO)</h3>
+                    <ul>
+                        <li>Suited for light soil preparation, shallow cultivation, weed/residue mixing, and smaller tractors.</li>
+                        <li>Attached via three-point linkage and rely on tractor lift, disc angle, and implement weight rather than PTO drive.</li>
+                    </ul>
+
+                    <h3>Medium Disc Harrows (Three-Point Mounted, No PTO)</h3>
+                    <ul>
+                        <li>Suited for standard secondary tillage, seedbed preparation, and moderate residue/soil conditions.</li>
+                        <li>Attached via three-point linkage without PTO; buyers should verify hitch category compatibility and match working width to available tractor power.</li>
+                    </ul>
+
+                    <h3>Heavy Disc Harrows (Hydraulic Trailed, Hydraulic Cylinder Operated, No PTO)</h3>
+                    <ul>
+                        <li>Designed for tougher soil conditions, deeper working passes, wider coverage, and higher field loads.</li>
+                        <li>Typically pulled as trailed implements using hydraulic cylinders (requiring compatible tractor hydraulic remote valves/flow) for lifting, angling, or transport wheel operation, while still not requiring a PTO.</li>
+                    </ul>
+
+                    <h2>2. Four Key Factors Buyers Should Check Before Selecting a Model</h2>
+                    
+                    <h3>A. Hitch Category: Category I vs. Category II</h3>
+                    <p>For three-point mounted light and medium disc harrows, hitch compatibility depends on whether the tractor uses a <strong>Category I</strong> or a <strong>Category II</strong> three-point hitch. Pin diameters and lower-link spacing differ between categories, so confirming hitch category early prevents fitment mismatches in the field. For heavy trailed disc harrows, check the drawbar/towing connection and hydraulic cylinder/valve requirements instead of PTO speed.</p>
+
+                    <h3>B. Tractor Horsepower</h3>
+                    <p>Tractor horsepower determines whether the tractor can pull the harrow steadily at a practical operating speed without overheating or lugging down. Heavy clay, compacted ground, dry soil, or deeper settings require more power margin than light, previously worked soil.</p>
+
+                    <h3>C. Desired Working Width</h3>
+                    <p>Working width sets how much ground is covered per pass and affects overall implement weight, turning space, and transport width. Wider harrows raise field efficiency on open acreage, while narrower widths are easier to maneuver and transport on smaller or more segmented plots.</p>
+
+                    <h3>D. Required Working Depth</h3>
+                    <p>Working depth reflects how aggressively the discs need to penetrate and mix soil or crop residue. Shallow surface conditioning demands a very different frame and disc weight class than deeper tillage passes, so buyers should state their target working depth alongside working width.</p>
+
+                    <h2>3. Quick Selection Matrix for Buyers and Distributors</h2>
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full bg-white border border-gray-200 text-sm">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="py-3 px-4 border-b text-left">Disc Harrow Class</th>
+                                    <th class="py-3 px-4 border-b text-left">Typical Hitch / Control Type</th>
+                                    <th class="py-3 px-4 border-b text-left">PTO Required?</th>
+                                    <th class="py-3 px-4 border-b text-left">Primary Buyer Inputs Needed</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">Light Disc Harrow</td>
+                                    <td class="py-3 px-4 border-b">Three-point mounted (Cat I / Cat II)</td>
+                                    <td class="py-3 px-4 border-b text-red-600 font-bold">No</td>
+                                    <td class="py-3 px-4 border-b">Hitch category, tractor HP, width, depth</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">Medium Disc Harrow</td>
+                                    <td class="py-3 px-4 border-b">Three-point mounted (Cat I / Cat II)</td>
+                                    <td class="py-3 px-4 border-b text-red-600 font-bold">No</td>
+                                    <td class="py-3 px-4 border-b">Hitch category, tractor HP, width, depth</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3 px-4 border-b">Heavy Disc Harrow</td>
+                                    <td class="py-3 px-4 border-b">Hydraulic trailed (uses cylinder)</td>
+                                    <td class="py-3 px-4 border-b text-red-600 font-bold">No</td>
+                                    <td class="py-3 px-4 border-b">Tractor HP, width, depth, hydraulic remotes</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h2>4. Common Selection Mistakes to Avoid</h2>
+                    <ol>
+                        <li><strong>Checking PTO RPM for a standard disc harrow:</strong> Disc harrows generally do not run off the PTO; focus on hitch category or hydraulic cylinder setup.</li>
+                        <li><strong>Ignoring Cat I vs. Cat II pin size and spacing differences:</strong> A model that looks close in horsepower can still cause hitch pin headaches.</li>
+                        <li><strong>Looking only at working width without depth and soil conditions:</strong> A wide harrow set for shallow work behaves very differently in tough soil.</li>
+                        <li><strong>Assuming unconfirmed catalog figures without final sign-off:</strong> Always verify exact weight, dimensions, and hitch details on the formal quotation.</li>
+                    </ol>
+
+                    <h2>5. What to Share When Requesting a Recommendation or Quote</h2>
+                    <p>To narrow down suitable disc harrow models quickly, share these four items first:</p>
+                    <ol>
+                        <li><strong>Tractor three-point hitch category</strong> (Category I or Category II) — or confirm hydraulic trailed setup.</li>
+                        <li><strong>Tractor horsepower</strong> (and whether 2WD or 4WD).</li>
+                        <li><strong>Desired working width</strong></li>
+                        <li><strong>Required working depth</strong> (plus any local soil or transport notes)</li>
+                    </ol>
+
+                    <div class="bg-green-50 p-6 rounded-lg my-8 border-l-4 border-[#2E7D32]">
+                        <h3 class="mt-0 text-[#2E7D32]">Explore Our Related Products:</h3>
+                        <ul class="mb-0 space-y-2">
+                            <li><strong>Disc Harrows:</strong> <a href="/product.html?id=TL-002" class="text-[#2E7D32] font-bold hover:underline">1BZ Hydraulic Disc Harrow (Medium/Heavy)</a></li>
+                            <li><strong>Disc Harrows:</strong> <a href="/product.html?id=TL-007" class="text-[#2E7D32] font-bold hover:underline">1BQX Series Mounted Light-Duty Disc Harrow</a></li>
+                            <li><strong>Matching Tractors:</strong> <a href="/product.html?id=TR-001" class="text-[#2E7D32] font-bold hover:underline">TTS Series (35-40HP)</a> | <a href="/product.html?id=TR-002" class="text-[#2E7D32] font-bold hover:underline">TTE Series (50-80HP)</a></li>
+                        </ul>
+                    </div>
+                `,
+                // 其它语言暂用简略版防止报错
+                es: `<p>Para elegir la grada de discos correcta, comience con la categoría de enganche, la potencia del tractor, el ancho y la profundidad.</p>`,
+                fr: `<p>Pour choisir la bonne herse à disques, commencez par la catégorie d'attelage, la puissance du tracteur, la largeur et la profondeur.</p>`,
+                ar: `<p>لاختيار مشط الأقراص المناسب، ابدأ بفئة التوصيل وقوة الجرار والعرض والعمق.</p>`,
+                ru: `<p>Чтобы выбрать правильную дисковую борону, начните с категории навески, мощности трактора, ширины и глубины.</p>`,
+                pt: `<p>Para escolher a grade de discos certa, comece pela categoria de engate, potência do trator, largura e profundidade.</p>`
+            }
+        },
         {
             id: 10,
             icon: "fa-tractor",
@@ -605,6 +738,83 @@
 
         html += `</div>`;
         container.innerHTML = html;
+            function renderNewsDetail(newsId) {
+        const news = newsData.find(n => n.id === parseInt(newsId));
+        const container = document.getElementById('newsContainer');
+        const t = translations[currentLang];
+
+        if (!news) {
+            renderNewsList();
+            return;
+        }
+
+        const title = getLocalizedText(news.title, currentLang);
+        const content = getLocalizedText(news.content, currentLang);
+        const tags = news.tags || [];
+
+        window.scrollTo(0, 0);
+
+        container.innerHTML = `
+            <div>
+                <a href="?page=news" class="inline-flex items-center text-[#2E7D32] font-medium hover:underline mb-6">
+                    <i class="fas fa-arrow-left mr-2"></i> ${t.back_to_news || '← Back to News'}
+                </a>
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 md:p-8">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="news-icon"><i class="fas ${news.icon}"></i></div>
+                        <div>
+                            <p class="text-xs text-gray-500">${news.date}</p>
+                            <h1 class="text-2xl md:text-3xl font-bold">${title}</h1>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-2 mb-6">
+                        ${tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
+                    </div>
+                    <div class="news-detail-content prose prose-green max-w-none">
+                        ${content}
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-gray-200">
+                        <a href="/contact.html" class="btn-primary"><i class="fas fa-paper-plane"></i> ${t.contact_sales_btn || 'Contact Sales'}</a>
+                    </div>
+                </div>
+            </div>
+        `;
+
+        // ============================================================
+        // 🔥 动态注入 JSON-LD 结构化数据（对 SEO 和 AEO 极其重要）
+        // ============================================================
+        // 先清除旧的
+        const oldScript = document.getElementById('dynamic-article-schema');
+        if (oldScript) oldScript.remove();
+
+        const script = document.createElement('script');
+        script.id = 'dynamic-article-schema';
+        script.type = 'application/ld+json';
+        script.textContent = JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": title,
+            "description": getLocalizedText(news.summary, currentLang),
+            "author": {
+                "@type": "Organization",
+                "name": "HECOTH"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "HECOTH",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.hecoth.com/image/logo.png"
+                }
+            },
+            "datePublished": news.date,
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": `https://www.hecoth.com/news.html?id=${news.id}`
+            }
+        });
+        document.head.appendChild(script);
+    },
     }
 
     function renderNewsDetail(newsId) {
