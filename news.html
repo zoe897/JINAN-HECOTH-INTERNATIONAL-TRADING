@@ -224,10 +224,11 @@
         }
     };
 
-    // ============================================================
-    //  新闻数据 (包含你新增的 id: 11)
+        // ============================================================
+    //  新闻数据 (共 9 篇，包含所有历史新闻和新增指南)
     // ============================================================
     const newsData = [
+        // --- 新增的文章 ---
         {
             id: 11,
             icon: "fa-tractor",
@@ -356,22 +357,315 @@
                 pt: `<p>Para escolher a grade de discos certa, comece pela categoria de engate, potência do trator, largura e profundidade.</p>`
             }
         },
-        // 下面是原有的其他新闻数据，保持原样即可...
+        // --- 原有的 CIMA 新闻 ---
         {
             id: 10,
             icon: "fa-tractor",
             color: "#2E7D32",
             date: "2026-10-28",
             tags: ["CIMA 2026", "Tianjin Exhibition", "Smart Agriculture", "New Energy Machinery", "China Supplier"],
-            title: { en: "Hecoth at CIMA 2026: Witnessing China's Agricultural Machinery Upgrade in Tianjin", es: "...", fr: "...", ar: "...", ru: "...", pt: "..." },
-            summary: { en: "From October 26-28...", es: "...", fr: "...", ar: "...", ru: "...", pt: "..." },
+            title: {
+                en: "Hecoth at CIMA 2026: Witnessing China's Agricultural Machinery Upgrade in Tianjin",
+                es: "Hecoth en CIMA 2026: Presenciando la Actualización de Maquinaria Agrícola de China en Tianjin",
+                fr: "Hecoth au CIMA 2026 : Témoin de la Mise à Niveau de la Machinerie Agricole Chinoise à Tianjin",
+                ar: "هيكوت في CIMA 2026: شاهد على تطوير الآلات الزراعية الصينية في تيانجين",
+                ru: "Hecoth на CIMA 2026: Свидетель модернизации сельхозтехники Китая в Тяньцзине",
+                pt: "Hecoth na CIMA 2026: Testemunhando a Atualização de Máquinas Agrícolas da China em Tianjin"
+            },
+            summary: {
+                en: "From October 26-28, Hecoth Machinery attended the CIMA 2026 exhibition in Tianjin. We explored the latest trends in smart machinery, new energy equipment, and global supply chain solutions.",
+                es: "Del 26 al 28 de octubre, Hecoth asistió a la exposición CIMA 2026 en Tianjin. Exploramos las últimas tendencias en maquinaria inteligente.",
+                fr: "Du 26 au 28 octobre, Hecoth a participé à l'exposition CIMA 2026 à Tianjin.",
+                ar: "من 26 إلى 28 أكتوبر، حضرت هيكوت معرض CIMA 2026 في تيانجين.",
+                ru: "С 26 по 28 октября компания Hecoth посетила выставку CIMA 2026 в Тяньцзине.",
+                pt: "De 26 a 28 de outubro, a Hecoth participou da exposição CIMA 2026 em Tianjin."
+            },
             content: {
-                en: `<p><strong>TIANJIN, CHINA — October 28, 2026</strong> — Jinan Hecoth International Trading Co., Ltd. successfully concluded our visit...</p>`,
-                es: `<p>...</p>`, fr: `<p>...</p>`, ar: `<p>...</p>`, ru: `<p>...</p>`, pt: `<p>...</p>`
+                en: `
+                    <p><strong>TIANJIN, CHINA — October 28, 2026</strong> — Jinan Hecoth International Trading Co., Ltd. successfully concluded our visit to the <strong>CIMA 2026 China International Agricultural Machinery Exhibition</strong> held at the National Convention and Exhibition Center in Tianjin.</p>
+                    <div class="grid md:grid-cols-2 gap-4 my-6">
+                        <img src="/image/640.jpg" alt="Hecoth Team at CIMA 2026" class="rounded-lg w-full shadow-md" onerror="this.src='https://placehold.co/600x400/e5e7eb/666?text=CIMA+2026'">
+                        <img src="/image/cima-2.jpg" alt="Smart Agricultural Machinery" class="rounded-lg w-full shadow-md" onerror="this.src='https://placehold.co/600x400/e5e7eb/666?text=Smart+Machinery'">
+                    </div>
+                    <p>As a professional B2B supply chain partner, our team attended the exhibition to connect with leading manufacturers, assess the latest technology trends, and strengthen our sourcing network to provide better machinery solutions for our global clients.</p>
+                    <h2>Key Highlights from CIMA 2026</h2>
+                    <h3 class="font-bold mt-4">1. Smart & High-End Equipment</h3>
+                    <p>We witnessed the systemized breakthrough of domestic smart equipment, including 1600-horsepower hybrid tractors and AI-powered on-board operating systems.</p>
+                    <h3 class="font-bold mt-4">2. New Energy Agricultural Machinery</h3>
+                    <p>Hybrid, pure electric, and hydrogen fuel technologies were showcased side-by-side, transitioning from concept to mass production.</p>
+                    <h3 class="font-bold mt-4">3. Core Components Independence</h3>
+                    <p>Leading Chinese component manufacturers showcased advanced transmission systems, ensuring a stable spare parts supply chain for international buyers.</p>
+                    <h3 class="font-bold mt-4">4. Enhanced Internationalization</h3>
+                    <p>Top global brands participated. The event hosted buyers from over 30 countries, aligning with Hecoth's global strategy.</p>
+                    <p><strong>Whether you are looking for traditional farm machinery or exploring new energy solutions, our team is ready to help.</strong> Contact us today.</p>
+                    <div class="mt-8 p-4 bg-gray-50 rounded-lg border-l-4 border-[#2E7D32]">
+                        <p class="font-semibold text-[#2E7D32]">About Jinan Hecoth International Trading Co., Ltd.</p>
+                        <p class="text-sm text-gray-600 mt-1">Hecoth Machinery is a professional supply chain company specializing in agricultural machinery, construction equipment, tractors, irrigation systems, and spare parts. We serve B2B buyers in 60+ countries.</p>
+                    </div>
+                `,
+                es: `<p><strong>TIANJIN, CHINA — 28 de octubre de 2026</strong> — Jinan Hecoth International Trading Co., Ltd. concluyó con éxito nuestra visita a CIMA 2026.</p><p>Asistimos para conectar con fabricantes y fortalecer nuestra red.</p>`,
+                fr: `<p><strong>TIANJIN, CHINE — 28 octobre 2026</strong> — Jinan Hecoth International Trading Co., Ltd. a terminé notre visite à CIMA 2026.</p><p>Nous avons assisté à des avancées en équipements intelligents.</p>`,
+                ar: `<p><strong>تيانجين، الصين — 28 أكتوبر 2026</strong> — اختتمت شركة جينان هيكوت زيارتنا إلى معرض CIMA 2026.</p><p>حضر فريقنا للتواصل مع المصنعين الرائدين.</p>`,
+                ru: `<p><strong>ТЯНЬЦЗИНЬ, КИТАЙ — 28 октября 2026 г.</strong> — Компания Jinan Hecoth International Trading Co., Ltd. успешно завершила визит на CIMA 2026.</p><p>Наша команда посетила выставку для налаживания контактов.</p>`,
+                pt: `<p><strong>TIANJIN, CHINA — 28 de outubro de 2026</strong> — A Jinan Hecoth International Trading Co., Ltd. concluiu nossa visita à CIMA 2026.</p><p>Nossa equipe compareceu para conectar-se com os principais fabricantes.</p>`
             }
         },
-        // ... 这里请将你原来的 id 8, 7, 1, 2, 3, 4, 5, 6 的数据原封不动地放在这里 ...
-        // 为了节省篇幅，我没有全部重复粘贴。只要确保把你原来的数据接在 id:10 的后面，用逗号隔开即可。
+        // --- 原有的链条耙新闻 ---
+        {
+            id: 8,
+            icon: "fa-chain",
+            color: "#2E7D32",
+            date: "2026-08-07",
+            tags: ["chain harrow", "drag harrow", "tillage"],
+            title: {
+                en: "Chain Drag Harrow: The Complete Technical Guide for Buyers",
+                es: "Grada de Cadenas: La Guía Técnica Completa",
+                fr: "Herse à Chaînes: Le Guide Technique Complet",
+                ar: "مشط السلسلة: الدليل التقني الكامل",
+                ru: "Цепная борона: Полное техническое руководство",
+                pt: "Grade de Correntes: O Guia Técnico Completo"
+            },
+            summary: {
+                en: "A practical guide on what a chain drag harrow does, which farming scenarios it suits best, and the common mistakes to avoid.",
+                es: "Una guía práctica sobre qué hace una grada de cadenas y los errores comunes que debe evitar.",
+                fr: "Un guide pratique sur ce que fait une herse à chaînes et les erreurs courantes à éviter.",
+                ar: "دليل عملي حول ما يفعله مشط السلسلة والأخطاء الشائعة التي يجب تجنبها.",
+                ru: "Практическое руководство о том, что делает цепная борона, и каких ошибок следует избегать.",
+                pt: "Um guia prático sobre o que faz uma grade de correntes e os erros comuns a evitar."
+            },
+            content: {
+                en: `<h2 class="text-2xl font-bold text-[#2E7D32] mb-4">Chain Drag Harrow: The Complete Guide</h2><p>When it comes to versatile soil preparation, few tools match the chain drag harrow.</p><h2 class="text-xl font-bold mt-6 mb-3">What is a Chain Drag Harrow?</h2><p>A chain drag harrow is a simple implement consisting of a rigid towing bar attached to a mat of linked heavy-duty chains.</p><h2 class="text-xl font-bold mt-6 mb-3">Common Mistakes to Avoid</h2><p>Using the wrong speed or misjudging penetration depth can lead to poor results.</p>`,
+                es: `<h2 class="text-2xl font-bold text-[#2E7D32] mb-4">Grada de Cadenas: La Guía Completa</h2><p>Cuando se trata de preparación del suelo, pocas herramientas igualan la grada de cadenas.</p>`,
+                fr: `<h2 class="text-2xl font-bold text-[#2E7D32] mb-4">Herse à Chaînes: Le Guide Complet</h2><p>En matière de préparation du sol, peu d'outils égalent la herse à chaînes.</p>`,
+                ar: `<h2 class="text-2xl font-bold text-[#2E7D32] mb-4">مشط السلسلة: الدليل الكامل</h2><p>عندما يتعلق الأمر بتحضير التربة، القليل من الأدوات تضاهي مشط السلسلة.</p>`,
+                ru: `<h2 class="text-2xl font-bold text-[#2E7D32] mb-4">Цепная борона: Полное руководство</h2><p>Мало какие инструменты могут сравниться с цепной бороной.</p>`,
+                pt: `<h2 class="text-2xl font-bold text-[#2E7D32] mb-4">Grade de Correntes: O Guia Completo</h2><p>Poucas ferramentas se comparam à grade de correntes.</p>`
+            }
+        },
+        // --- 原有的马来西亚商会新闻 ---
+        {
+            id: 7,
+            icon: "fa-handshake",
+            color: "#2E7D32",
+            date: "2026-07-31",
+            tags: ["Malaysia", "Chamber of Commerce", "ASEAN"],
+            title: {
+                en: "Hecoth Attends the Inauguration of Malaysia-Dezhou Chamber of Commerce",
+                es: "Hecoth Asiste a la Inauguración de la Cámara de Comercio Malasia-Dezhou",
+                fr: "Hecoth Assist à l'Inauguration de la Chambre de Commerce Malaisie-Dezhou",
+                ar: "هيكوت تحضر حفل افتتاح غرفة تجارة ماليزيا-ديتشو",
+                ru: "Hecoth посещает открытие Торговой палаты Малайзия-Дэчжоу",
+                pt: "Hecoth Comparece à Inauguração da Câmara de Comércio Malásia-Dezhou"
+            },
+            summary: {
+                en: "Jinan Hecoth International Trading Co., Ltd. was invited to attend the inaugural ceremony of the Malaysia-Dezhou Chamber of Commerce, marking a new chapter in economic cooperation.",
+                es: "Jinan Hecoth fue invitada a asistir a la ceremonia inaugural de la Cámara de Comercio Malasia-Dezhou.",
+                fr: "Jinan Hecoth a été invitée à assister à la cérémonie d'inauguration de la Chambre de Commerce Malaisie-Dezhou.",
+                ar: "تمت دعوة جينان هيكوت لحضور حفل افتتاح غرفة تجارة ماليزيا-ديتشو.",
+                ru: "Компания Jinan Hecoth была приглашена на церемонию открытия Торговой палаты Малайзия-Дэчжоу.",
+                pt: "Jinan Hecoth foi convidada a comparecer à cerimônia de inauguração da Câmara de Comércio Malásia-Dezhou."
+            },
+            content: {
+                en: `<p><strong>KUALA LUMPUR, MALAYSIA — July 31, 2026</strong> — Jinan Hecoth International Trading Co., Ltd. was recently invited as a Chinese enterprise representative to attend the official inauguration ceremony of the Malaysia-Dezhou Chamber of Commerce.</p><div class="my-4 space-y-4"><img src="/image/malaysia01.jpg" alt="Ceremony" class="rounded-lg w-full shadow-md" onerror="this.src='https://placehold.co/600x400/e5e7eb/666?text=Ceremony'"><img src="/image/malaysia02.jpg" alt="Hecoth Reps" class="rounded-lg w-full shadow-md" onerror="this.src='https://placehold.co/600x400/e5e7eb/666?text=Reps'"></div><p>As a professional supply chain company specializing in agricultural machinery, Hecoth Machinery has been committed to promoting high-quality Chinese agricultural products to global markets.</p><img src="/image/malaysia03.jpg" alt="Delegates" class="rounded-lg w-full shadow-md my-4" onerror="this.src='https://placehold.co/600x400/e5e7eb/666?text=Delegates'"><p>The ceremony was held in a warm and festive atmosphere, with government officials and business representatives gathering together.</p><img src="/image/malaysia04.jpg" alt="Group Photo" class="rounded-lg w-full shadow-md my-4" onerror="this.src='https://placehold.co/600x400/e5e7eb/666?text=Group+Photo'"><p>Representatives from Hecoth Machinery stated that Malaysia is an important node country of the "Belt and Road" initiative.</p>`,
+                es: `<p><strong>KUALA LUMPUR, MALASIA — 31 de julio de 2026</strong> — Jinan Hecoth fue invitada a la ceremonia inaugural de la Cámara de Comercio Malasia-Dezhou.</p>`,
+                fr: `<p><strong>KUALA LUMPUR, MALAISIE — 31 juillet 2026</strong> — Jinan Hecoth a été invitée à la cérémonie d'inauguration.</p>`,
+                ar: `<p><strong>كوالالمبور، ماليزيا — 31 يوليو 2026</strong> — تمت دعوة جينان هيكوت لحضور حفل الافتتاح.</p>`,
+                ru: `<p><strong>КУАЛА-ЛУМПУР, МАЛАЙЗИЯ — 31 июля 2026</strong> — Компания Jinan Hecoth была приглашена на церемонию открытия.</p>`,
+                pt: `<p><strong>KUALA LUMPUR, MALÁSIA — 31 de julho de 2026</strong> — Jinan Hecoth foi convidada para a cerimônia de inauguração.</p>`
+            }
+        },
+        // --- 原有的拖拉机采购指南 ---
+        {
+            id: 1,
+            icon: "fa-tractor",
+            color: "#2E7D32",
+            date: "2026-05-18",
+            tags: ["agricultural tractor", "Africa", "procurement"],
+            title: {
+                en: "How to Choose an Agricultural Tractor for Hot & Dusty Regions",
+                es: "Cómo Elegir un Tractor Agrícola para Regiones Cálidas",
+                fr: "Comment Choisir un Tracteur Agricole pour les Régions Chaudes",
+                ar: "كيفية اختيار جرار زراعي للمناطق الحارة",
+                ru: "Как выбрать сельскохозяйственный трактор для жарких регионов",
+                pt: "Como Escolher um Trator Agrícola para Regiões Quentes"
+            },
+            summary: {
+                en: "A practical procurement checklist for selecting tractors for hot, dusty, and remote regions.",
+                es: "Una lista de verificación práctica para seleccionar tractores en regiones cálidas y remotas.",
+                fr: "Une liste de contrôle pratique pour sélectionner des tracteurs dans des régions chaudes.",
+                ar: "قائمة تدقيق عملية لاختيار الجرارات للمناطق الحارة والنائية.",
+                ru: "Практический контрольный список для выбора тракторов для жарких регионов.",
+                pt: "Uma lista de verificação prática para selecionar tratores em regiões quentes."
+            },
+            content: {
+                en: `<p>For many overseas buyers in Africa, the best tractor is the one that keeps working in high temperature, dust, and limited service conditions.</p><h2>1) Cooling & heat management</h2><p>Radiator capacity and fin spacing suitable for dust.</p><h2>2) Air filtration</h2><p>Multi-stage air filter (preferably with pre-cleaner).</p><h2>3) Drivetrain & traction</h2><p>In soft soil, 4WD tractors bring better field uptime.</p>`,
+                es: `<p>Para muchos compradores en África, el mejor tractor es el que sigue funcionando en condiciones de alta temperatura y polvo.</p>`,
+                fr: `<p>Pour de nombreux acheteurs en Afrique, le meilleur tracteur est celui qui continue de fonctionner dans des conditions de chaleur et de poussière.</p>`,
+                ar: `<p>بالنسبة للعديد من المشترين في أفريقيا، أفضل جرار هو الذي يستمر في العمل في ظروف الحرارة والغبار.</p>`,
+                ru: `<p>Для многих покупателей в Африке лучший трактор — это тот, который продолжает работать в условиях высоких температур и пыли.</p>`,
+                pt: `<p>Para muitos compradores na África, o melhor trator é aquele que continua funcionando em condições de alta temperatura e poeira.</p>`
+            }
+        },
+        // --- 原有的玉米播种机采购指南 ---
+        {
+            id: 2,
+            icon: "fa-seedling",
+            color: "#43A047",
+            date: "2026-04-30",
+            tags: ["farm machinery", "maize planter", "South America"],
+            title: {
+                en: "Maize Planter Procurement: 6 Parameters That Impact Germination & Yield",
+                es: "Compra de Sembradora de Maíz: 6 Parámetros Clave",
+                fr: "Achat de Semoir à Maïs: 6 Paramètres Clés",
+                ar: "شراء آلة زراعة الذرة: 6 عوامل رئيسية",
+                ru: "Закупка сеялки для кукурузы: 6 ключевых параметров",
+                pt: "Aquisição de Semeadeira de Milho: 6 Parâmetros Chave"
+            },
+            summary: {
+                en: "Row spacing, seed metering, depth control and maintenance are often overlooked during B2B sourcing.",
+                es: "El espaciado entre hileras y el control de profundidad suelen pasarse por alto en la compra B2B.",
+                fr: "L'espacement des rangs et le contrôle de la profondeur sont souvent négligés lors des achats B2B.",
+                ar: "غالباً ما يتم تجاهل تباعد الصفوف والتحكم في العمق في الشراء بين الشركات.",
+                ru: "Расстояние между рядами и контроль глубины часто упускаются из виду при B2B-закупках.",
+                pt: "O espaçamento entre linhas e o controle de profundidade são frequentemente negligenciados."
+            },
+            content: {
+                en: `<p>For buyers in South America and Africa, maize planting efficiency directly impacts farm profitability.</p><h2>1) Row Spacing</h2><p>Adjustable row spacing allows the planter to adapt to different crop varieties.</p><h2>2) Seed Metering Mechanism</h2><p>Precision seed metering ensures uniform seed spacing and depth.</p><h2>3) Depth Control</h2><p>Consistent planting depth is critical for uniform germination.</p>`,
+                es: `<p>Para los compradores en Sudamérica y África, la eficiencia de la siembra de maíz impacta directamente en la rentabilidad.</p>`,
+                fr: `<p>Pour les acheteurs en Amérique du Sud et en Afrique, l'efficacité de la plantation de maïs a un impact direct sur la rentabilité.</p>`,
+                ar: `<p>بالنسبة للمشترين في أمريكا الجنوبية وأفريقيا، تؤثر كفاءة زراعة الذرة بشكل مباشر على ربحية المزرعة.</p>`,
+                ru: `<p>Для покупателей в Южной Америке и Африке эффективность посева кукурузы напрямую влияет на рентабельность фермы.</p>`,
+                pt: `<p>Para compradores na América do Sul e África, a eficiência do plantio de milho impacta diretamente a rentabilidade da fazenda.</p>`
+            }
+        },
+        // --- 原有的工程机械配件策略 ---
+        {
+            id: 3,
+            icon: "fa-hard-hat",
+            color: "#F9A825",
+            date: "2026-03-22",
+            tags: ["construction machinery", "spare parts", "fleet"],
+            title: {
+                en: "Construction Machinery Uptime: A Spare Parts Strategy for Fleet Buyers",
+                es: "Tiempo de Actividad de Maquinaria de Construcción",
+                fr: "Disponibilité des Engins de Construction",
+                ar: "وقت تشغيل معدات البناء: استراتيجية قطع الغيار",
+                ru: "Время работы строительной техники: стратегия запчастей",
+                pt: "Tempo de Atividade de Máquinas de Construção"
+            },
+            summary: {
+                en: "Fleet uptime depends on filters, wear parts and fast matching support. Build a 3-layer spare parts plan.",
+                es: "El tiempo de actividad de la flota depende de filtros, piezas de desgaste y soporte rápido.",
+                fr: "La disponibilité de la flotte dépend des filtres, des pièces d'usure et d'un support rapide.",
+                ar: "يعتمد وقت تشغيل الأسطول على الفلاتر وقطع التآكل والدعم السريع.",
+                ru: "Время работы парка зависит от фильтров, изнашиваемых деталей и быстрой поддержки.",
+                pt: "O tempo de atividade da frota depende de filtros, peças de desgaste e suporte rápido."
+            },
+            content: {
+                en: `<p>For infrastructure projects, construction machinery uptime is the #1 factor determining project success.</p><h2>Layer 1: Consumables (Filters, Belts, Seals)</h2><p>Ensure you have at least 2-3 sets per machine.</p><h2>Layer 2: Wear Parts</h2><p>Plan replacements based on operating hours and site conditions.</p><h2>Layer 3: Critical Components</h2><p>Have a supply agreement with your supplier for rapid replacement.</p>`,
+                es: `<p>Para proyectos de infraestructura, el tiempo de actividad de la maquinaria de construcción es el factor #1.</p>`,
+                fr: `<p>Pour les projets d'infrastructure, la disponibilité des engins de construction est le facteur #1.</p>`,
+                ar: `<p>بالنسبة لمشاريع البنية التحتية، فإن وقت تشغيل معدات البناء هو العامل رقم 1.</p>`,
+                ru: `<p>Для инфраструктурных проектов время работы строительной техники является фактором №1.</p>`,
+                pt: `<p>Para projetos de infraestrutura, o tempo de atividade das máquinas de construção é o fator #1.</p>`
+            }
+        },
+        // --- 原有的滴灌系统ROI ---
+        {
+            id: 4,
+            icon: "fa-water",
+            color: "#2E7D32",
+            date: "2026-02-12",
+            tags: ["smart drip irrigation", "Africa", "Central Asia"],
+            title: {
+                en: "Smart Drip Irrigation System: Where the ROI Comes From",
+                es: "Sistema de Riego por Goteo Inteligente: ¿De dónde viene el ROI?",
+                fr: "Système d'Irrigation Goutte-à-Goutte Intelligent: D'où Vient le ROI",
+                ar: "نظام الري بالتنقيط الذكي: من أين يأتي العائد",
+                ru: "Умная система капельного полива: откуда берется ROI",
+                pt: "Sistema de Irrigação por Gotejamento Inteligente: De Onde Vem o ROI"
+            },
+            summary: {
+                en: "Water-saving is only one part of the ROI. Filtration and maintenance determine the real performance.",
+                es: "El ahorro de agua es solo una parte del ROI. La filtración y el mantenimiento determinan el rendimiento real.",
+                fr: "L'économie d'eau n'est qu'une partie du ROI. La filtration et la maintenance déterminent la performance réelle.",
+                ar: "توفير الماء هو جزء واحد فقط من العائد على الاستثمار. الترشيح والصيانة تحدد الأداء الحقيقي.",
+                ru: "Экономия воды - только часть ROI. Фильтрация и обслуживание определяют реальную производительность.",
+                pt: "A economia de água é apenas uma parte do ROI. Filtração e manutenção determinam o desempenho real."
+            },
+            content: {
+                en: `<p>For agricultural projects in Africa and Central Asia, smart drip irrigation systems are increasingly adopted. But where does the real ROI come from?</p><h2>1) Filtration System</h2><p>Proper filtration prevents emitter clogging and extends system life.</p><h2>2) Fertigation Integration</h2><p>Combining irrigation with fertilizer application significantly improves crop yield.</p><h2>3) Pressure Control</h2><p>Maintaining consistent pressure ensures uniform water distribution.</p>`,
+                es: `<p>Para proyectos agrícolas en África y Asia Central, los sistemas de riego inteligentes son cada vez más adoptados.</p>`,
+                fr: `<p>Pour les projets agricoles en Afrique et en Asie centrale, les systèmes d'irrigation intelligents sont de plus en plus adoptés.</p>`,
+                ar: `<p>بالنسبة للمشاريع الزراعية في أفريقيا وآسيا الوسطى، يتم اعتماد أنظمة الري الذكية بشكل متزايد.</p>`,
+                ru: `<p>Для сельскохозяйственных проектов в Африке и Центральной Азии все чаще применяются умные системы полива.</p>`,
+                pt: `<p>Para projetos agrícolas na África e Ásia Central, os sistemas de irrigação inteligentes estão sendo cada vez mais adotados.</p>`
+            }
+        },
+        // --- 原有的FOB vs CIF ---
+        {
+            id: 5,
+            icon: "fa-ship",
+            color: "#43A047",
+            date: "2026-01-20",
+            tags: ["export", "procurement", "FOB", "CIF"],
+            title: {
+                en: "FOB vs CIF for Machinery Export: What Procurement Teams Should Know",
+                es: "FOB vs CIF en Exportación de Maquinaria",
+                fr: "FOB vs CIF dans l'Exportation de Machines",
+                ar: "FOB مقابل CIF في تصدير المعدات",
+                ru: "FOB против CIF при экспорте техники",
+                pt: "FOB vs CIF na Exportação de Máquinas"
+            },
+            summary: {
+                en: "FOB and CIF affect risk, cost and control of shipment. A simple decision framework for overseas B2B buyers.",
+                es: "FOB y CIF afectan el riesgo, costo y control del envío.",
+                fr: "FOB et CIF affectent le risque, le coût et le contrôle de l'expédition.",
+                ar: "يؤثر FOB و CIF على المخاطر والتكلفة والتحكم في الشحن.",
+                ru: "FOB и CIF влияют на риск, стоимость и контроль отгрузки.",
+                pt: "FOB e CIF afetam o risco, custo e controle do envio."
+            },
+            content: {
+                en: `<p>For procurement teams across Africa and South America, understanding shipping terms is essential.</p><h2>FOB (Free on Board)</h2><p>You take ownership once the goods are loaded onto the ship.</p><h2>CIF (Cost, Insurance, Freight)</h2><p>The seller arranges shipping and insurance to the destination port.</p><h2>Which one to choose?</h2><ul><li><strong>Choose FOB if:</strong> You have reliable freight forwarders.</li><li><strong>Choose CIF if:</strong> You prefer a simpler process.</li></ul>`,
+                es: `<p>Para los equipos de compras, entender los términos de envío es esencial.</p>`,
+                fr: `<p>Pour les équipes d'approvisionnement, la compréhension des termes d'expédition est essentielle.</p>`,
+                ar: `<p>بالنسبة لفرق الشراء، يعد فهم شروط الشحن أمرًا ضروريًا.</p>`,
+                ru: `<p>Для закупочных команд понимание условий доставки имеет решающее значение.</p>`,
+                pt: `<p>Para equipes de compras, entender os termos de envio é essencial.</p>`
+            }
+        },
+        // --- 原有的B2B关键词 ---
+        {
+            id: 6,
+            icon: "fa-chart-line",
+            color: "#F9A825",
+            date: "2025-12-15",
+            tags: ["SEO", "B2B", "buyer intent"],
+            title: {
+                en: "B2B Buyer Intent Keywords for Africa & Asia: A Practical Content Map",
+                es: "Palabras Clave de Intención de Compra B2B",
+                fr: "Mots-clés d'Intention d'Achat B2B",
+                ar: "كلمات مفتاحية لنية المشتري B2B",
+                ru: "Ключевые слова B2B для Африки и Азии",
+                pt: "Palavras-chave de Intenção de Compra B2B"
+            },
+            summary: {
+                en: "A content map that aligns with distributor and project buyer intent—model keywords, application keywords, and spare parts queries.",
+                es: "Un mapa de contenido alineado con la intención del comprador.",
+                fr: "Une carte de contenu alignée sur l'intention de l'acheteur.",
+                ar: "خريطة محتوى متوافقة مع نية المشتري.",
+                ru: "Карта контента, согласованная с намерениями покупателя.",
+                pt: "Um mapa de conteúdo alinhado com a intenção do comprador."
+            },
+            content: {
+                en: `<p>For exporters targeting Africa and Asia, understanding buyer intent keywords is critical for SEO success.</p><h2>Model Keywords</h2><p>Buyers often search by specific model numbers or series.</p><h2>Application Keywords</h2><p>Keywords like "tractor for maize farming Africa" attract targeted traffic.</p><h2>Spare Parts Queries</h2><p>Many buyers search for specific part numbers or compatibility.</p>`,
+                es: `<p>Para los exportadores, comprender las palabras clave de intención del comprador es fundamental.</p>`,
+                fr: `<p>Pour les exportateurs, la compréhension des mots-clés d'intention d'achat est essentielle.</p>`,
+                ar: `<p>بالنسبة للمصدرين، فإن فهم كلمات المفتاحية لنية المشتري أمر بالغ الأهمية.</p>`,
+                ru: `<p>Для экспортеров понимание ключевых слов намерений покупателя имеет решающее значение.</p>`,
+                pt: `<p>Para exportadores, entender as palavras-chave de intenção do comprador é fundamental.</p>`
+            }
+        }
     ];
 
     // ============================================================
