@@ -12001,6 +12001,164 @@ const Products = [
         customization: "Please specify your required power (kW/KVA), speed (1500 or 1800 RPM), and target emission standard (EPA, E-mark, or CPCB) when ordering."
     }
 },
+// ============================================================
+//  🔧 配件/动力 → 农业机械柴油发动机 (Agricultural Diesel Engines)
+// ============================================================
+{
+    id: "PT-021", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/agricultural-diesel-engine.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "20-150 HP Agricultural Diesel Engines for Tractors & Harvesters - EPA & E-MARK Certified",
+        es: "Motores Diésel Agrícolas de 20-150 HP para Tractores y Cosechadoras - Certificados EPA y E-MARK",
+        fr: "Moteurs Diesel Agricoles de 20 à 150 CV pour Tracteurs et Moissonneuses - Certifiés EPA et E-MARK",
+        ar: "محركات ديزل زراعية 20-150 حصان للجرارات والحصادات - معتمدة من EPA و E-MARK",
+        ru: "Сельскохозяйственные дизельные двигатели 20-150 л.с. для тракторов и комбайнов - Сертификаты EPA и E-MARK",
+        pt: "Motores Diesel Agrícolas de 20-150 HP para Tratores e Colheitadeiras - Certificados EPA e E-MARK"
+    },
+    desc: {
+        en: "Power your agricultural machinery with our comprehensive range of over 30 diesel engine models, delivering 20 HP to 150 HP for small and medium-sized wheel tractors, crawler tractors, and harvesters. To meet diverse global emission requirements, we offer multiple fuel systems including Mechanical Pumps, Electronic Pumps, and Common Rail systems. Our agricultural engines are engineered for heavy-duty performance, featuring 10% more power output than competitors, passed 2000-hour durability tests, and certified with ISO9001, TS16949, EPA, E-MARK, CPCB, and CE.",
+        es: "Impulse su maquinaria agrícola con nuestra gama de más de 30 modelos de motores diésel, que ofrecen de 20 HP a 150 HP para tractores de ruedas, tractores de orugas y cosechadoras. Ofrecemos sistemas de combustible mecánicos, electrónicos y Common Rail para cumplir con los requisitos de emisiones globales. Certificados con ISO9001, EPA, E-MARK y CE.",
+        fr: "Propulsez vos machines agricoles avec notre gamme de plus de 30 modèles de moteurs diesel, offrant de 20 à 150 CV pour tracteurs à roues, tracteurs à chenilles et moissonneuses. Nous proposons des systèmes de carburant mécaniques, électroniques et Common Rail pour répondre aux exigences mondiales en matière d'émissions. Certifiés ISO9001, EPA, E-MARK et CE.",
+        ar: "قم بتشغيل آلاتك الزراعية مع مجموعتنا التي تضم أكثر من 30 طرازًا من محركات الديزل، والتي توفر من 20 إلى 150 حصانًا للجرارات ذات العجلات والجرارات الزاحفة والحصادات. نقدم أنظمة وقود ميكانيكية وإلكترونية ومشتركة لتلبية متطلبات الانبعاثات العالمية. معتمدة من ISO9001 و EPA و E-MARK و CE.",
+        ru: "Обеспечьте энергией свою сельхозтехнику с нашей линейкой из более чем 30 моделей дизельных двигателей мощностью от 20 до 150 л.с. для колесных и гусеничных тракторов, а также комбайнов. Мы предлагаем механические, электронные и топливные системы Common Rail для соответствия мировым нормам выбросов. Сертифицированы по ISO9001, EPA, E-MARK и CE.",
+        pt: "Alimente suas máquinas agrícolas com nossa linha de mais de 30 modelos de motores diesel, oferecendo de 20 HP a 150 HP para tratores de rodas, tratores de esteira e colheitadeiras. Oferecemos sistemas de combustível mecânicos, eletrônicos e Common Rail para atender aos requisitos globais de emissões. Certificados com ISO9001, EPA, E-MARK e CE."
+    },
+    features: {
+        en: [
+            "Broad Power Range: 30+ engine models covering 20 HP to 150 HP for various agricultural applications.",
+            "Versatile Compatibility: Perfect for small to medium wheel tractors, crawler tractors, and combine harvesters.",
+            "Global Emission Options: Available with Mechanical Pump, Electronic Pump, or Common Rail fuel systems to meet your local standards.",
+            "10% More Power Output: Engineered to deliver superior performance compared to competitor engines.",
+            "2000-Hour Durability: All series engines have passed rigorous 2000-hour durability tests for ultimate reliability.",
+            "Low Vibration & Noise: Designed for operator comfort during long working hours.",
+            "Fuel & Oil Efficiency: Low specific fuel and oil consumption reduces operating costs.",
+            "Global Certifications: Compliant with China Non-road emissions and certified with ISO9001-2000, TS-16949, EPA, E-MARK, CPCB, and CE."
+        ],
+        es: [
+            "Rango de Potencia Amplio: Más de 30 modelos que cubren de 20 HP a 150 HP.",
+            "Compatibilidad Versátil: Perfecto para tractores de ruedas, orugas y cosechadoras.",
+            "Opciones de Emisiones Globales: Sistemas de bomba mecánica, electrónica o Common Rail.",
+            "10% Más de Potencia: Diseñado para un rendimiento superior.",
+            "Durabilidad de 2000 Horas: Todos los motores han pasado pruebas de durabilidad rigurosas.",
+            "Baja Vibración y Ruido: Diseñado para la comodidad del operador.",
+            "Eficiencia de Combustible y Aceite: Bajos consumos específicos.",
+            "Certificaciones Globales: ISO9001-2000, TS-16949, EPA, E-MARK, CPCB y CE."
+        ],
+        fr: [
+            "Large Plage de Puissance : Plus de 30 modèles couvrant de 20 à 150 CV.",
+            "Compatibilité Polyvalente : Parfait pour les tracteurs à roues, à chenilles et les moissonneuses.",
+            "Options d'Émissions Globales : Systèmes à pompe mécanique, électronique ou Common Rail.",
+            "10 % de Puissance en Plus : Conçu pour des performances supérieures.",
+            "Durabilité de 2000 Heures : Tous les moteurs ont passé des tests de durabilité rigoureux.",
+            "Faibles Vibrations et Bruit : Conçu pour le confort de l'opérateur.",
+            "Efficacité Carburant et Huile : Faibles consommations spécifiques.",
+            "Certifications Globales : ISO9001-2000, TS-16949, EPA, E-MARK, CPCB et CE."
+        ],
+        ar: [
+            "نطاق طاقة واسع: أكثر من 30 موديلاً تغطي من 20 إلى 150 حصاناً.",
+            "توافق متعدد الاستخدامات: مثالي للجرارات ذات العجلات والزاحفة والحصادات.",
+            "خيارات الانبعاثات العالمية: أنظمة مضخة ميكانيكية أو إلكترونية أو مشتركة.",
+            "قوة إضافية بنسبة 10%: مصمم لأداء فائق.",
+            "متانة 2000 ساعة: اجتازت جميع المحركات اختبارات متانة صارمة.",
+            "اهتزاز وضوضاء منخفضة: مصمم لراحة المشغل.",
+            "كفاءة الوقود والزيت: استهلاك نوعي منخفض.",
+            "شهادات عالمية: ISO9001-2000، TS-16949، EPA، E-MARK، CPCB، CE."
+        ],
+        ru: [
+            "Широкий диапазон мощности: Более 30 моделей от 20 до 150 л.с.",
+            "Универсальная совместимость: Идеально подходит для колесных, гусеничных тракторов и комбайнов.",
+            "Глобальные варианты выбросов: Механические, электронные или топливные системы Common Rail.",
+            "На 10% больше мощности: Разработан для превосходной производительности.",
+            "Долговечность 2000 часов: Все двигатели прошли строгие испытания на долговечность.",
+            "Низкая вибрация и шум: Разработан для комфорта оператора.",
+            "Экономия топлива и масла: Низкий удельный расход.",
+            "Глобальные сертификаты: ISO9001-2000, TS-16949, EPA, E-MARK, CPCB и CE."
+        ],
+        pt: [
+            "Ampla Faixa de Potência: Mais de 30 modelos cobrindo de 20 HP a 150 HP.",
+            "Compatibilidade Versátil: Perfeito para tratores de rodas, esteiras e colheitadeiras.",
+            "Opções de Emissões Globais: Sistemas de bomba mecânica, eletrônica ou Common Rail.",
+            "10% Mais Potência: Projetado para desempenho superior.",
+            "Durabilidade de 2000 Horas: Todos os motores passaram por testes rigorosos.",
+            "Baixa Vibração e Ruído: Projetado para o conforto do operador.",
+            "Eficiência de Combustível e Óleo: Baixos consumos específicos.",
+            "Certificações Globais: ISO9001-2000, TS-16949, EPA, E-MARK, CPCB e CE."
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Agricultural Diesel Engine",
+            "Power Range": "20 HP - 150 HP",
+            "Available Models": "30+ configurations",
+            "Application": "Small & medium wheel tractors, crawler tractors, harvesters",
+            "Fuel System Options": "Mechanical Pump / Electronic Pump / Common Rail",
+            "Durability Test": "Passed 2000 hours",
+            "Power Advantage": "10% higher than competitor brands",
+            "Emissions & Certifications": "China Non-road, ISO9001-2000, TS-16949, EPA, E-MARK, CPCB, CE"
+        },
+        es: {
+            "Tipo de Producto": "Motor Diésel Agrícola",
+            "Rango de Potencia": "20 HP - 150 HP",
+            "Modelos Disponibles": "Más de 30 configuraciones",
+            "Aplicación": "Tractores de ruedas, orugas y cosechadoras",
+            "Opciones de Combustible": "Bomba Mecánica / Electrónica / Common Rail",
+            "Prueba de Durabilidad": "Superó 2000 horas",
+            "Ventaja de Potencia": "10% más que las marcas competidoras",
+            "Certificaciones": "ISO9001-2000, TS-16949, EPA, E-MARK, CPCB, CE"
+        },
+        fr: {
+            "Type de Produit": "Moteur Diesel Agricole",
+            "Plage de Puissance": "20 CV - 150 CV",
+            "Modèles Disponibles": "Plus de 30 configurations",
+            "Application": "Tracteurs à roues, à chenilles et moissonneuses",
+            "Options de Carburant": "Pompe Mécanique / Électronique / Common Rail",
+            "Test de Durabilité": "A passé 2000 heures",
+            "Avantage de Puissance": "10 % de plus que les marques concurrentes",
+            "Certifications": "ISO9001-2000, TS-16949, EPA, E-MARK, CPCB, CE"
+        },
+        ar: {
+            "نوع المنتج": "محرك ديزل زراعي",
+            "نطاق الطاقة": "20 حصان - 150 حصان",
+            "الموديلات المتاحة": "أكثر من 30 تكوينًا",
+            "التطبيق": "جرارات ذات عجلات، جرارات زاحفة، حصادات",
+            "خيارات الوقود": "مضخة ميكانيكية / إلكترونية / مشتركة",
+            "اختبار المتانة": "اجتاز 2000 ساعة",
+            "ميزة الطاقة": "أعلى بنسبة 10% من العلامات التجارية المنافسة",
+            "الشهادات": "ISO9001-2000، TS-16949، EPA، E-MARK، CPCB، CE"
+        },
+        ru: {
+            "Тип продукта": "Сельскохозяйственный дизельный двигатель",
+            "Диапазон мощности": "20 л.с. - 150 л.с.",
+            "Доступные модели": "Более 30 конфигураций",
+            "Применение": "Колесные, гусеничные тракторы и комбайны",
+            "Варианты топливной системы": "Механический насос / Электронный / Common Rail",
+            "Испытание на долговечность": "Пройдено 2000 часов",
+            "Преимущество мощности": "На 10% выше, чем у конкурентов",
+            "Сертификаты": "ISO9001-2000, TS-16949, EPA, E-MARK, CPCB, CE"
+        },
+        pt: {
+            "Tipo de Produto": "Motor Diesel Agrícola",
+            "Faixa de Potência": "20 HP - 150 HP",
+            "Modelos Disponíveis": "Mais de 30 configurações",
+            "Aplicação": "Tratores de rodas, esteiras e colheitadeiras",
+            "Opções de Combustível": "Bomba Mecânica / Eletrônica / Common Rail",
+            "Teste de Durabilidade": "Passou 2000 horas",
+            "Vantagem de Potência": "10% maior que as marcas concorrentes",
+            "Certificações": "ISO9001-2000, TS-16949, EPA, E-MARK, CPCB, CE"
+        }
+    },
+    inquiry: {
+        minOrder: "5 units",
+        leadTime: "20-30 days",
+        warranty: "12 months / 2000 hours",
+        moq: "5 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Small and medium tractors, harvesters, agricultural machinery power",
+        customization: "Please specify your required horsepower (HP), fuel system preference (Mechanical/Electronic/Common Rail), and target emission standard (EPA, E-MARK, etc.) when ordering."
+    }
+},
 ];
 // ============================================================
 //  导出数据供其他页面使用
