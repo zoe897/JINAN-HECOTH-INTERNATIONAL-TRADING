@@ -11831,6 +11831,176 @@ const Products = [
         customization: "Please specify which of the 5 models you require (e.g., 170 Standard or 170 Bee King) and your preferred tire type (Solid or Pneumatic) when inquiring."
     }
 },
+// ============================================================
+//  🔧 配件/动力 → YD 系列发电机用柴油发动机 (Diesel Engines for Generators)
+// ============================================================
+{
+    id: "PT-020", 
+    category: "parts",
+    subCategory: null,
+    image: "/image/diesel-engine-ynd-series.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "YD Series Diesel Engines for Generators (10kW-100kW) - Naturally Aspirated & Turbocharged",
+        es: "Motores Diésel Serie YD para Generadores (10kW-100kW) - Aspiración Natural y Turboalimentados",
+        fr: "Moteurs Diesel Série YD pour Groupes Électrogènes (10kW-100kW) - Atmosphériques et Turbocompressés",
+        ar: "محركات ديزل سلسلة YD للمولدات (10 كيلوواط - 100 كيلوواط) - شفط طبيعي وشاحن توربيني",
+        ru: "Дизельные двигатели серии YD для генераторов (10кВт-100кВт) - Атмосферные и с турбонаддувом",
+        pt: "Motores Diesel Série YD para Geradores (10kW-100kW) - Aspirados Naturalmente e Turboalimentados"
+    },
+    desc: {
+        en: "Power your generator sets with our high-performance YD Series Diesel Engines, available in 3- and 4-cylinder configurations ranging from 10kW to 100kW. Engineered for reliability and efficiency, these engines feature low fuel consumption (oil/fuel ratio <0.2%), low vibration, and a convenient dismountable cylinder liner. Meeting strict emission standards including China Non-road, U.S. EPA, Europe E-mark, and India CPCB, they are the ideal choice for global generator manufacturers and distributors. Available in Naturally Aspirated and Turbocharged with Intercooler options.",
+        es: "Impulse sus generadores con nuestros motores diésel Serie YD de alto rendimiento, disponibles en configuraciones de 3 y 4 cilindros. Diseñados para ofrecer fiabilidad y eficiencia, cuentan con bajo consumo de combustible, baja vibración y cumplen con estrictas normas de emisiones como EPA, E-mark y CPCB.",
+        fr: "Alimentez vos groupes électrogènes avec nos moteurs diesel Série YD haute performance, disponibles en 3 et 4 cylindres. Conçus pour la fiabilité et l'efficacité, ils offrent une faible consommation de carburant, de faibles vibrations et respectent les normes d'émission strictes telles que l'EPA, l'E-mark et le CPCB.",
+        ar: "قم بتزويد مجموعات المولدات الخاصة بك بمحركات الديزل عالية الأداء من سلسلة YD، والمتوفرة بتكوينات 3 و 4 أسطوانات. مصممة للموثوقية والكفاءة، وتتميز باستهلاك منخفض للوقود، واهتزاز منخفض، وتلبي معايير الانبعاثات الصارمة بما في ذلك EPA و E-mark و CPCB.",
+        ru: "Обеспечьте свои генераторные установки высокопроизводительными дизельными двигателями серии YD, доступными в 3- и 4-цилиндровых конфигурациях. Разработанные для надежности и эффективности, они отличаются низким расходом топлива, низкой вибрацией и соответствуют строгим стандартам выбросов, включая EPA, E-mark и CPCB.",
+        pt: "Alimente seus grupos geradores com nossos motores diesel Série YD de alto desempenho, disponíveis em configurações de 3 e 4 cilindros. Projetados para confiabilidade e eficiência, eles apresentam baixo consumo de combustível, baixa vibração e atendem a rigorosos padrões de emissão, incluindo EPA, E-mark e CPCB."
+    },
+    features: {
+        en: [
+            "Power Range: Available from 10kW to 100kW (50Hz/60Hz) to match various generator sizes.",
+            "Multiple Models: Includes YD380D, YD480D, YND485D, YSD490D, Y4100D, Y4105ZLD, YD4EZLD, Y4110ZLD, and YD4GZLD.",
+            "Low Fuel Consumption: Specific oil consumption and fuel consumption ratio is less than 0.2% in bench tests.",
+            "Advanced Cooling System: Improved cooling system reduces heat load and ensures long-term reliability.",
+            "Tested Durability: Passed 720 hours accelerated load test and 2000 hours durability test.",
+            "Easy Maintenance: Finished cylinder liner is dismountable for convenient servicing.",
+            "Global Emission Compliance: Meets China Non-road, U.S. EPA, Europe E-mark, and India CPCB standards.",
+            "Air Intake Methods: Naturally Aspirated (for 10-48kW) and Turbocharged with Intercooler (for 48-100kW) available."
+        ],
+        es: [
+            "Rango de Potencia: Disponible de 10kW a 100kW (50Hz/60Hz).",
+            "Múltiples Modelos: Incluye YD380D, YD480D, Y4100D, Y4105ZLD, YD4EZLD, entre otros.",
+            "Bajo Consumo de Combustible: La relación aceite/combustible es inferior al 0.2%.",
+            "Sistema de Enfriamiento Avanzado: Reduce la carga térmica y asegura confiabilidad.",
+            "Durabilidad Probada: Superó 720 horas de prueba de carga y 2000 horas de durabilidad.",
+            "Fácil Mantenimiento: La camisa del cilindro es desmontable.",
+            "Cumplimiento de Emisiones: Cumple con EPA, E-mark y CPCB.",
+            "Métodos de Admisión: Aspiración Natural y Turboalimentado con Intercooler."
+        ],
+        fr: [
+            "Plage de Puissance : Disponible de 10kW à 100kW (50Hz/60Hz).",
+            "Modèles Multiples : Comprend YD380D, YD480D, Y4100D, Y4105ZLD, YD4EZLD, entre autres.",
+            "Faible Consommation : Le rapport huile/carburant est inférieur à 0,2 %.",
+            "Système de Refroidissement Avancé : Réduit la charge thermique.",
+            "Durabilité Testée : A passé 720 heures de test de charge et 2000 heures de durabilité.",
+            "Entretien Facile : La chemise de cylindre est démontable.",
+            "Conformité aux Émissions : Conforme EPA, E-mark et CPCB.",
+            "Méthodes d'Admission : Atmosphérique et Turbocompressé avec Refroidisseur."
+        ],
+        ar: [
+            "نطاق الطاقة: متوفر من 10 كيلوواط إلى 100 كيلوواط (50 هرتز/60 هرتز).",
+            "موديلات متعددة: تشمل YD380D و YD480D و Y4100D و Y4105ZLD وغيرها.",
+            "استهلاك منخفض للوقود: نسبة الزيت إلى الوقود أقل من 0.2%.",
+            "نظام تبريد متقدم: يقلل من الحمل الحراري ويضمن الموثوقية.",
+            "متانة مختبرة: اجتاز 720 ساعة من اختبار الحمل و 2000 ساعة من اختبار المتانة.",
+            "سهولة الصيانة: جلبة الأسطوانة قابلة للفك.",
+            "الامتثال للانبعاثات: يلبي معايير EPA و E-mark و CPCB.",
+            "طرق سحب الهواء: شفط طبيعي وشاحن توربيني مع مبرد."
+        ],
+        ru: [
+            "Диапазон мощности: от 10 кВт до 100 кВт (50 Гц/60 Гц).",
+            "Множество моделей: включая YD380D, YD480D, Y4100D, Y4105ZLD, YD4EZLD и другие.",
+            "Низкий расход топлива: соотношение масла и топлива менее 0,2%.",
+            "Передовая система охлаждения: снижает тепловую нагрузку.",
+            "Проверенная долговечность: пройдены 720 часов ускоренных испытаний и 2000 часов испытаний на долговечность.",
+            "Простое обслуживание: гильза цилиндра съемная.",
+            "Соответствие нормам выбросов: EPA, E-mark и CPCB.",
+            "Типы впуска: атмосферный и с турбонаддувом и интеркулером."
+        ],
+        pt: [
+            "Faixa de Potência: Disponível de 10kW a 100kW (50Hz/60Hz).",
+            "Múltiplos Modelos: Inclui YD380D, YD480D, Y4100D, Y4105ZLD, YD4EZLD, entre outros.",
+            "Baixo Consumo de Combustível: A relação óleo/combustível é inferior a 0,2%.",
+            "Sistema de Arrefecimento Avançado: Reduz a carga térmica.",
+            "Durabilidade Testada: Passou por 720 horas de teste de carga e 2000 horas de durabilidade.",
+            "Fácil Manutenção: A camisa do cilindro é removível.",
+            "Conformidade de Emissões: Atende EPA, E-mark e CPCB.",
+            "Métodos de Admissão: Aspirado Naturalmente e Turboalimentado com Intercooler."
+        ]
+    },
+    specs: {
+        en: {
+            "Product Type": "Diesel Engine for Generator",
+            "Cylinder Configuration": "3-Cylinder / 4-Cylinder",
+            "Displacement Range": "1.357 L to 4.483 L",
+            "Power Range (1500/1800 RPM)": "10kW - 100kW",
+            "Air Intake Method": "Naturally Aspirated / Turbocharged with Intercooler",
+            "Fuel Pump Type": "M/E (Mechanical / Electronic)",
+            "Min Specific Fuel Consumption": "210 - 260 g/kW·h",
+            "Emission Standards": "China Non-road, U.S. EPA, Europe E-mark, India CPCB",
+            "Recommended Generator Power (50Hz)": "10 KVA to 100 KVA",
+            "Recommended Generator Power (60Hz)": "12 KVA to 110 KVA"
+        },
+        es: {
+            "Tipo de Producto": "Motor Diésel para Generador",
+            "Configuración de Cilindros": "3 Cilindros / 4 Cilindros",
+            "Rango de Desplazamiento": "1.357 L a 4.483 L",
+            "Rango de Potencia (1500/1800 RPM)": "10kW - 100kW",
+            "Método de Admisión": "Aspiración Natural / Turboalimentado con Intercooler",
+            "Tipo de Bomba de Combustible": "M/E",
+            "Consumo Específico Mínimo": "210 - 260 g/kW·h",
+            "Normas de Emisiones": "EPA, E-mark, CPCB",
+            "Potencia Recomendada (50Hz)": "10 KVA a 100 KVA",
+            "Potencia Recomendada (60Hz)": "12 KVA a 110 KVA"
+        },
+        fr: {
+            "Type de Produit": "Moteur Diesel pour Groupe Électrogène",
+            "Configuration des Cylindres": "3 Cylindres / 4 Cylindres",
+            "Plage de Cylindrée": "1.357 L à 4.483 L",
+            "Plage de Puissance (1500/1800 RPM)": "10kW - 100kW",
+            "Méthode d'Admission": "Atmosphérique / Turbocompressé avec Refroidisseur",
+            "Type de Pompe à Carburant": "M/E",
+            "Consommation Spécifique Minimale": "210 - 260 g/kW·h",
+            "Normes d'Émissions": "EPA, E-mark, CPCB",
+            "Puissance Recommandée (50Hz)": "10 KVA à 100 KVA",
+            "Puissance Recommandée (60Hz)": "12 KVA à 110 KVA"
+        },
+        ar: {
+            "نوع المنتج": "محرك ديزل للمولد",
+            "تكوين الأسطوانات": "3 أسطوانات / 4 أسطوانات",
+            "نطاق الإزاحة": "1.357 لتر إلى 4.483 لتر",
+            "نطاق الطاقة (1500/1800 دورة)": "10 كيلوواط - 100 كيلوواط",
+            "طريقة سحب الهواء": "شفط طبيعي / شاحن توربيني مع مبرد",
+            "نوع مضخة الوقود": "M/E",
+            "الحد الأدنى للاستهلاك النوعي": "210 - 260 جم/كيلوواط·ساعة",
+            "معايير الانبعاثات": "EPA، E-mark، CPCB",
+            "طاقة المولد الموصى بها (50 هرتز)": "10 كيلو فولت أمبير إلى 100 كيلو فولت أمبير",
+            "طاقة المولد الموصى بها (60 هرتز)": "12 كيلو فولت أمبير إلى 110 كيلو فولت أمبير"
+        },
+        ru: {
+            "Тип продукта": "Дизельный двигатель для генератора",
+            "Конфигурация цилиндров": "3-цилиндровый / 4-цилиндровый",
+            "Диапазон рабочего объема": "от 1,357 л до 4,483 л",
+            "Диапазон мощности (1500/1800 об/мин)": "10кВт - 100кВт",
+            "Тип впуска": "Атмосферный / Турбонаддув с интеркулером",
+            "Тип топливного насоса": "M/E",
+            "Минимальный удельный расход": "210 - 260 г/кВт·ч",
+            "Нормы выбросов": "EPA, E-mark, CPCB",
+            "Рекомендуемая мощность (50 Гц)": "от 10 кВА до 100 кВА",
+            "Рекомендуемая мощность (60 Гц)": "от 12 кВА до 110 кВА"
+        },
+        pt: {
+            "Tipo de Produto": "Motor Diesel para Gerador",
+            "Configuração de Cilindros": "3 Cilindros / 4 Cilindros",
+            "Faixa de Deslocamento": "1.357 L a 4.483 L",
+            "Faixa de Potência (1500/1800 RPM)": "10kW - 100kW",
+            "Método de Admissão": "Aspirado Naturalmente / Turboalimentado com Intercooler",
+            "Tipo de Bomba de Combustível": "M/E",
+            "Consumo Específico Mínimo": "210 - 260 g/kW·h",
+            "Normas de Emissões": "EPA, E-mark, CPCB",
+            "Potência Recomendada (50Hz)": "10 KVA a 100 KVA",
+            "Potência Recomendada (60Hz)": "12 KVA a 110 KVA"
+        }
+    },
+    inquiry: {
+        minOrder: "5 units",
+        leadTime: "20-30 days",
+        warranty: "12 months / 2000 hours",
+        moq: "5 units",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Generator set manufacturing, prime power and standby power, construction sites, mining, agricultural irrigation backup power",
+        customization: "Please specify your required power (kW/KVA), speed (1500 or 1800 RPM), and target emission standard (EPA, E-mark, or CPCB) when ordering."
+    }
+},
 ];
 // ============================================================
 //  导出数据供其他页面使用
