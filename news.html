@@ -228,6 +228,125 @@
     //  新闻数据 (共 9 篇，包含所有历史新闻和新增指南)
     // ============================================================
     const newsData = [
+                // --- 新增：圆盘耙片选购指南 ---
+        {
+            id: 12,
+            icon: "fa-cog", // 或者是 fa-circle-notch
+            color: "#2E7D32",
+            date: "2026-12-09",
+            tags: ["Disc Blade", "Spare Parts", "Replacement Guide", "Tillage Parts"],
+            title: {
+                en: "How to Identify the Right Replacement Disc Blade for Your Harrow",
+                es: "Cómo Identificar la Hoja de Disco de Repuesto Correcta para su Grada",
+                fr: "Comment Identifier la Bonne Lame de Disque de Rechange pour Votre Herse",
+                ar: "كيفية تحديد شفرة القرص البديلة الصحيحة للمحراث الخاص بك",
+                ru: "Как определить правильный запасной диск для вашей бороны",
+                pt: "Como Identificar a Lâmina de Disco de Substituição Correta para sua Grade"
+            },
+            summary: {
+                en: "Don't rely only on diameter and thickness. Learn how to check center holes, bolt-hole arrangements, concavity, and edge profiles to avoid compatibility issues when sourcing replacement disc blades.",
+                es: "No confíe solo en el diámetro y el grosor. Aprenda a verificar los orificios centrales, la disposición de los pernos y los perfiles de los bordes para evitar problemas de compatibilidad.",
+                fr: "Ne vous fiez pas uniquement au diamètre et à l'épaisseur. Apprenez à vérifier les trous centraux, la disposition des boulons et les profils des bords pour éviter les problèmes de compatibilité.",
+                ar: "لا تعتمد فقط على القطر والسماكة. تعلم كيفية فحص الثقوب المركزية وترتيب مسامير التثبيت وملفات الحواف لتجنب مشاكل التوافق.",
+                ru: "Не полагайтесь только на диаметр и толщину. Узнайте, как проверить центральные отверстия, расположение болтов и профили кромок, чтобы избежать проблем с совместимостью.",
+                pt: "Não confie apenas no diâmetro e na espessura. Aprenda a verificar furos centrais, arranjos de parafusos e perfis de bordas para evitar problemas de compatibilidade."
+            },
+            content: {
+                en: `
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">When replacing disc blades on an agricultural disc harrow, choosing the correct replacement is not simply a matter of matching the diameter and thickness. Disc blades with similar dimensions may still differ in center hole configuration, bolt-hole arrangement, concavity, and edge profile. These details can affect whether a replacement blade matches the original equipment.</p>
+                    
+                    <p>For agricultural machinery importers, spare parts wholesalers, dealers, and maintenance businesses, confirming the specifications before ordering can help reduce compatibility problems and unnecessary purchasing costs.</p>
+
+                    <h2>1. Start with the Original Disc Blade Specifications</h2>
+                    <p>Before requesting a quotation, collect as much information as possible about the original disc blade. The following specifications are particularly important:</p>
+                    <ul>
+                        <li><strong>Disc diameter:</strong> The overall diameter of the disc blade.</li>
+                        <li><strong>Disc thickness:</strong> The thickness of the steel plate.</li>
+                        <li><strong>Center hole:</strong> The shape and dimensions of the center mounting hole.</li>
+                        <li><strong>Bolt-hole arrangement:</strong> The number, diameter, and position of mounting holes, if applicable.</li>
+                        <li><strong>Concavity:</strong> The depth and shape of the curved disc surface.</li>
+                        <li><strong>Edge profile:</strong> Whether the blade has a plain or notched edge, as well as its bevel profile.</li>
+                    </ul>
+                    <p>Do not rely on only one or two dimensions when identifying a replacement. A blade may have the same diameter and thickness as the original but still have a different mounting configuration.</p>
+
+                    <h2>2. Check the Disc Diameter and Thickness</h2>
+                    <p>Disc diameter and thickness are two basic specifications used to identify a replacement disc blade. For example, a buyer may request: 24-inch × 5 mm disc blades, 24-inch × 6 mm disc blades, or 26-inch × 5 mm disc blades.</p>
+                    <p>These dimensions provide a useful starting point for product identification. However, they do not represent the complete specification. Even when two blades have the same diameter and thickness, their center holes, concavity, and edge profiles may be different. Therefore, always confirm the other dimensions before placing a bulk order.</p>
+
+                    <h2>3. Confirm the Center Hole and Mounting Configuration</h2>
+                    <p>The center hole is an important part of the disc blade specification because it determines how the blade is mounted on the equipment. When checking the original blade, record:</p>
+                    <ul>
+                        <li>The shape of the center hole.</li>
+                        <li>The width and length of the opening, where applicable.</li>
+                        <li>The number and diameter of additional mounting holes.</li>
+                        <li>The distance between mounting holes, if applicable.</li>
+                    </ul>
+                    <p>If you are unsure how to measure the hole configuration, take clear photographs of both sides of the original disc blade and include a ruler or measuring tool for reference.</p>
+
+                    <div class="my-6">
+                        <img src="/image/disc-blade-center-holes.jpg" alt="Different Center Hole Types of Disc Blades" class="rounded-lg w-full shadow-md" onerror="this.src='https://placehold.co/800x300/e5e7eb/666?text=Center+Hole+Configurations'">
+                        <p class="text-center text-sm text-gray-500 mt-2">Various center hole and mounting configurations</p>
+                    </div>
+
+                    <h2>4. Pay Attention to Concavity and Disc Profile</h2>
+                    <p>The disc blade is not simply a flat steel plate. Its curved profile is another important specification. Concavity refers to the curved shape of the disc blade. When replacing an existing blade, compare the new blade with the original in terms of overall curved shape, concavity depth, disc profile, and mounting position.</p>
+                    <p>If you cannot provide the concavity measurement, sending an existing blade sample or a detailed drawing can make confirmation easier.</p>
+
+                    <h2>5. Identify the Edge Type and Bevel Profile</h2>
+                    <p>Disc blades are available in different edge configurations, including plain and notched designs. When identifying a replacement, check the shape and depth of the notches, the bevel profile of the cutting edge, and whether the replacement needs to match the original exactly.</p>
+
+                    <div class="my-6">
+                        <img src="/image/disc-blade-bevel-profile.jpg" alt="Disc Blade Bevel Profiles and Edge Types" class="rounded-lg w-full shadow-md" onerror="this.src='https://placehold.co/800x300/e5e7eb/666?text=Bevel+Profiles'">
+                        <p class="text-center text-sm text-gray-500 mt-2">BE and BI bevel profiles for plain and notched discs</p>
+                    </div>
+
+                    <h2>6. Check the Harrow Model and Application</h2>
+                    <p>If you do not have a complete specification sheet for the original disc blade, the machine information can provide another reference. Prepare the following details: Harrow brand and model, original disc blade diameter and thickness, number of disc blades installed, and photos of the machine.</p>
+                    <p><em>Please note:</em> The harrow model alone may not be sufficient. Equipment specifications can vary between versions or configurations.</p>
+
+                    <h2>7. Practical Checklist Before Requesting a Quotation</h2>
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full bg-white border border-gray-200 text-sm">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="py-3 px-4 border-b text-left">Information</th>
+                                    <th class="py-3 px-4 border-b text-left">What to provide</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="py-2 px-4 border-b font-medium">Disc diameter</td><td class="py-2 px-4 border-b">For example, 24 inches or 26 inches</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Disc thickness</td><td class="py-2 px-4 border-b">For example, 5 mm or 6 mm</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Center hole</td><td class="py-2 px-4 border-b">Shape and dimensions</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Mounting holes</td><td class="py-2 px-4 border-b">Number, diameter, and positions</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Concavity</td><td class="py-2 px-4 border-b">Profile or measurement</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Edge type</td><td class="py-2 px-4 border-b">Plain or notched</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Harrow information</td><td class="py-2 px-4 border-b">Brand and model</td></tr>
+                                <tr><td class="py-2 px-4 border-b font-medium">Reference material</td><td class="py-2 px-4 border-b">Photos, drawings, or an existing sample</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h2>8. Work with a Supplier Who Can Confirm the Specifications</h2>
+                    <p>When purchasing replacement disc blades, price is important, but specification matching should come first. At Hecoth, we supply agricultural disc blades in different specifications, along with related components such as bearing assemblies, square axles, and round axles.</p>
+
+                    <div class="bg-green-50 p-6 rounded-lg my-8 border-l-4 border-[#2E7D32]">
+                        <h3 class="mt-0 text-[#2E7D32]">Looking for Replacement Disc Blades?</h3>
+                        <p class="mb-4">To help us identify the right replacement disc blade for your harrow, send us your required dimensions, photos of the original blade, or a drawing. Our team will review the information and discuss the specs with you.</p>
+                        <ul class="mb-0 space-y-2">
+                            <li><strong>Disc Blades:</strong> <a href="https://www.hecoth.com/product.html?id=PT-010" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">Premium Agricultural Disc Blades</a></li>
+                            <li><strong>Disc Harrows:</strong> <a href="https://www.hecoth.com/product.html?id=TL-002" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">1BZ Hydraulic Disc Harrow</a></li>
+                            <li><strong>Matching Tractors:</strong> <a href="https://www.hecoth.com/product.html?id=TR-002" target="_blank" rel="noopener noreferrer" class="text-[#2E7D32] font-bold hover:underline">TTE Series (50-80HP)</a></li>
+                        </ul>
+                    </div>
+                `,
+                // 为保持代码整洁，其它语言暂用简短的提示（你可以后续自行翻译替换）
+                es: `<p>Al reemplazar las hojas de disco, no confíe solo en el diámetro y el grosor. Verifique la configuración del orificio central y el perfil del borde.</p>`,
+                fr: `<p>Lors du remplacement des lames de disque, ne vous fiez pas uniquement au diamètre et à l'épaisseur. Vérifiez la configuration du trou central et le profil du bord.</p>`,
+                ar: `<p>عند استبدال شفرات القرص، لا تعتمد فقط على القطر والسمك. تحقق من تكوين الفتحة المركزية وملف الحافة.</p>`,
+                ru: `<p>При замене дисков не полагайтесь только на диаметр и толщину. Проверьте конфигурацию центрального отверстия и профиль кромки.</p>`,
+                pt: `<p>Ao substituir lâminas de disco, não confie apenas no diâmetro e na espessura. Verifique a configuração do furo central e o perfil da borda.</p>`
+            }
+        },
         // --- 新增的文章 ---
         {
             id: 11,
