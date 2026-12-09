@@ -2909,6 +2909,7 @@ const Products = [
                 "Available in various hole configurations (center hole and bolt holes)",
                 "Suitable for light, medium, and heavy-duty tillage",
                 "Cost-effective OEM quality replacement parts"
+                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Not sure how to choose? Read our Disc Blade Buying Guide</a>"
             ],
             es: [
                 "Amplia gama de tamaños: 10\" a 36\" de diámetro, 2mm a 12mm de espesor",
@@ -2919,6 +2920,7 @@ const Products = [
                 "Configuraciones de orificios variadas",
                 "Adecuados para labranza ligera, media y pesada",
                 "Repuestos de calidad OEM a precio competitivo"
+                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Not sure how to choose? Read our Disc Blade Buying Guide</a>"
             ],
             fr: [
                 "Large gamme de tailles: 10\" à 36\" de diamètre, 2mm à 12mm d'épaisseur",
@@ -2929,6 +2931,7 @@ const Products = [
                 "Configurations de trous variées",
                 "Adaptés au travail du sol léger, moyen et lourd",
                 "Pièces de rechange qualité OEM à prix compétitif"
+                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Vous ne savez pas comment choisir ? Lisez notre Guide d'Achat de Disques</a>"
             ],
             ar: [
                 "مجموعة واسعة من الأحجام: قطر 10 إلى 36 بوصة، سمك 2 إلى 12 ملم",
@@ -2939,6 +2942,7 @@ const Products = [
                 "تكوينات ثقوب متنوعة",
                 "مناسبة للحراثة الخفيفة والمتوسطة والثقيلة",
                 "قطع غيار بجودة OEM وبأسعار تنافسية"
+                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 لست متأكداً من كيفية الاختيار؟ اقرأ دليل شراء أقراص المحراث الخاص بنا</a>"
             ],
             ru: [
                 "Широкий размерный ряд: диаметр 10-36 дюймов, толщина 2-12 мм",
@@ -2949,7 +2953,7 @@ const Products = [
                 "Различные конфигурации отверстий",
                 "Подходит для легкой, средней и тяжелой обработки",
                 "Качество OEM по конкурентоспособной цене"
-            ],
+                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Не уверены, как выбрать? Читайте наше Руководство по покупке дисков</a>"
             pt: [
                 "Ampla gama de tamanhos: diâmetro de 10\" a 36\", espessura de 2mm a 12mm",
                 "Bordas lisas e dentadas para diferentes condições de solo",
@@ -2959,6 +2963,7 @@ const Products = [
                 "Configurações de furos variadas",
                 "Adequado para preparo do solo leve, médio e pesado",
                 "Peças de reposição com qualidade OEM a preço competitivo"
+                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Não tem certeza de como escolher? Leia nosso Guia de Compra de Discos</a>"
             ]
         },
         specs: {
