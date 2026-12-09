@@ -2875,169 +2875,176 @@ const Products = [
             application: "Heavy-duty seedbed preparation, large fields, medium soil fields, stubble cleaning"
         }
     },
-        // ============================================================
-    //  🔧 配件 → 农机圆盘犁片 / 耙片 (Disc Blades)
-    // ============================================================
-    {
-        id: "PT-002",
-        category: "parts",
-        subCategory: null,
-        image: "/image/disc-blade.jpg",
-        name: {
-            en: "Agricultural Disc Harrow & Plough Blades - Premium Tractor Spare Parts",
-            es: "Discos de Grada y Arado Agrícola - Repuestos Premium para Tractor",
-            fr: "Lames de Herse et Charrue Agricole - Pièces Détachées Premium pour Tracteur",
-            ar: "شفرات الأقراص للمشط والمحراث الزراعي - قطع غيار ممتازة للجرار",
-            ru: "Диски для борон и плугов - Премиальные запасные части для тракторов",
-            pt: "Discos de Grade e Arado Agrícola - Peças de Reposição Premium para Trator"
+     // ============================================================
+//  🔧 配件 → 农机圆盘犁片 / 耙片 (Disc Blades)
+// ============================================================
+{
+    id: "PT-002",
+    category: "parts",
+    subCategory: null,
+    image: "/image/disc-blade.jpg",
+    name: {
+        en: "Agricultural Disc Harrow & Plough Blades - Premium Tractor Spare Parts",
+        es: "Discos de Grada y Arado Agrícola - Repuestos Premium para Tractor",
+        fr: "Lames de Herse et Charrue Agricole - Pièces Détachées Premium pour Tracteur",
+        ar: "شفرات الأقراص للمشط والمحراث الزراعي - قطع غيار ممتازة للجرار",
+        ru: "Диски для борон и плугов - Премиальные запасные части для тракторов",
+        pt: "Discos de Grade e Arado Agrícola - Peças de Reposição Premium para Trator"
+    },
+    desc: {
+        en: "High-quality agricultural disc blades for disc harrows and disc ploughs. Available in plain and notched designs, with diameters from 10 to 36 inches and thicknesses from 2mm to 12mm. Manufactured from wear-resistant steel for long service life. Suitable for various tillage implements and compatible with major tractor brands. Ideal for farm maintenance, spare parts replacement, and OEM applications.",
+        es: "Discos agrícolas de alta calidad para gradas y arados de discos. Disponibles en diseños lisos y dentados, con diámetros de 10 a 36 pulgadas y espesores de 2mm a 12mm. Fabricados en acero resistente al desgaste. Ideales para mantenimiento de granjas y reposición de piezas.",
+        fr: "Lames de disques agricoles de haute qualité pour herses et charrues à disques. Disponibles en versions lisses et crantées, avec des diamètres de 10 à 36 pouces et des épaisseurs de 2mm à 12mm. Idéales pour l'entretien des fermes et le remplacement de pièces.",
+        ar: "شفرات أقراص زراعية عالية الجودة للمشاط والمحاريث القرصية. متوفرة بتصاميم عادية ومسننة، بأقطار من 10 إلى 36 بوصة وسماكات من 2 ملم إلى 12 ملم. مثالية لصيانة المزارع واستبدال قطع الغيار.",
+        ru: "Высококачественные диски для дисковых борон и плугов. Доступны в гладком и зубчатом исполнении, диаметром от 10 до 36 дюймов и толщиной от 2 до 12 мм. Идеальны для обслуживания ферм и замены запчастей.",
+        pt: "Discos agrícolas de alta qualidade para grades e arados de discos. Disponíveis em designs lisos e dentados, com diâmetros de 10 a 36 polegadas e espessuras de 2mm a 12mm. Ideais para manutenção de fazendas e reposição de peças."
+    },
+    features: {
+        en: [
+            "Wide size range: 10\" to 36\" diameter, 2mm to 12mm thickness",
+            "Plain and notched edge designs for different soil conditions",
+            "Wear-resistant steel for extended service life",
+            "Standard package quantities: 100 pcs, 50 pcs, or 25 pcs per carton",
+            "Compatible with most disc harrow and disc plough brands",
+            "Available in various hole configurations (center hole and bolt holes)",
+            "Suitable for light, medium, and heavy-duty tillage",
+            "Cost-effective OEM quality replacement parts",
+            // 👇 修复了此处漏掉的逗号，并简化了 HTML 标签
+            "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Not sure how to choose? Read our Disc Blade Buying Guide</a>"
+        ],
+        es: [
+            "Amplia gama de tamaños: 10\" a 36\" de diámetro, 2mm a 12mm de espesor",
+            "Bordes lisos y dentados para diferentes condiciones de suelo",
+            "Acero resistente al desgaste",
+            "Paquetes estándar: 100, 50 o 25 piezas por cajón",
+            "Compatibles con la mayoría de las marcas de gradas y arados",
+            "Configuraciones de orificios variadas",
+            "Adecuados para labranza ligera, media y pesada",
+            "Repuestos de calidad OEM a precio competitivo",
+            // 👇 修复逗号
+            "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 ¿No está seguro de cómo elegir? Lea nuestra Guía de Compra de Discos</a>"
+        ],
+        fr: [
+            "Large gamme de tailles: 10\" à 36\" de diamètre, 2mm à 12mm d'épaisseur",
+            "Bords lisses et crantés pour différentes conditions de sol",
+            "Acier résistant à l'usure",
+            "Conditionnement standard: 100, 50 ou 25 pièces par carton",
+            "Compatibles avec la plupart des marques de herses et charrues",
+            "Configurations de trous variées",
+            "Adaptés au travail du sol léger, moyen et lourd",
+            "Pièces de rechange qualité OEM à prix compétitif",
+            // 👇 修复逗号
+            "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Vous ne savez pas comment choisir ? Lisez notre Guide d'Achat de Disques</a>"
+        ],
+        ar: [
+            "مجموعة واسعة من الأحجام: قطر 10 إلى 36 بوصة، سمك 2 إلى 12 ملم",
+            "حواف عادية ومسننة لظروف التربة المختلفة",
+            "صلب مقاوم للتآكل",
+            "تغليف قياسي: 100 أو 50 أو 25 قطعة لكل كرتون",
+            "متوافقة مع معظم ماركات المشاط والمحاريث",
+            "تكوينات ثقوب متنوعة",
+            "مناسبة للحراثة الخفيفة والمتوسطة والثقيلة",
+            "قطع غيار بجودة OEM وبأسعار تنافسية",
+            // 👇 修复逗号
+            "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 لست متأكداً من كيفية الاختيار؟ اقرأ دليل شراء أقراص المحراث الخاص بنا</a>"
+        ],
+        ru: [
+            "Широкий размерный ряд: диаметр 10-36 дюймов, толщина 2-12 мм",
+            "Гладкие и зубчатые края для разных почв",
+            "Износостойкая сталь",
+            "Стандартная упаковка: 100, 50 или 25 шт. в коробке",
+            "Совместимость с большинством марок борон и плугов",
+            "Различные конфигурации отверстий",
+            "Подходит для легкой, средней и тяжелой обработки",
+            "Качество OEM по конкурентоспособной цене",
+            // 👇 修复逗号
+            "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Не уверены, как выбрать? Читайте наше Руководство по покупке дисков</a>"
+        ],
+        pt: [
+            "Ampla gama de tamanhos: diâmetro de 10\" a 36\", espessura de 2mm a 12mm",
+            "Bordas lisas e dentadas para diferentes condições de solo",
+            "Aço resistente ao desgaste",
+            "Embalagem padrão: 100, 50 ou 25 peças por caixa",
+            "Compatível com a maioria das marcas de grades e arados",
+            "Configurações de furos variadas",
+            "Adequado para preparo do solo leve, médio e pesado",
+            "Peças de reposição com qualidade OEM a preço competitivo",
+            // 👇 修复逗号
+            "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Não tem certeza de como escolher? Leia nosso Guia de Compra de Discos</a>"
+        ]
+    },
+    specs: {
+        en: {
+            "Material": "Wear-resistant steel (Boron steel / 65Mn)",
+            "Type": "Plain / Notched",
+            "Diameter Range": "10\" - 36\" (254mm - 914mm)",
+            "Thickness Range": "2mm - 12mm",
+            "Weight Range": "0.86kg - 67.61kg",
+            "Package": "25 / 50 / 100 pcs per carton",
+            "Compatibility": "Disc harrows, disc ploughs, tillage equipment",
+            "Application": "Agricultural tillage, seedbed preparation, stubble cleaning"
         },
-        desc: {
-            en: "High-quality agricultural disc blades for disc harrows and disc ploughs. Available in plain and notched designs, with diameters from 10 to 36 inches and thicknesses from 2mm to 12mm. Manufactured from wear-resistant steel for long service life. Suitable for various tillage implements and compatible with major tractor brands. Ideal for farm maintenance, spare parts replacement, and OEM applications.",
-            es: "Discos agrícolas de alta calidad para gradas y arados de discos. Disponibles en diseños lisos y dentados, con diámetros de 10 a 36 pulgadas y espesores de 2mm a 12mm. Fabricados en acero resistente al desgaste. Ideales para mantenimiento de granjas y reposición de piezas.",
-            fr: "Lames de disques agricoles de haute qualité pour herses et charrues à disques. Disponibles en versions lisses et crantées, avec des diamètres de 10 à 36 pouces et des épaisseurs de 2mm à 12mm. Idéales pour l'entretien des fermes et le remplacement de pièces.",
-            ar: "شفرات أقراص زراعية عالية الجودة للمشاط والمحاريث القرصية. متوفرة بتصاميم عادية ومسننة، بأقطار من 10 إلى 36 بوصة وسماكات من 2 ملم إلى 12 ملم. مثالية لصيانة المزارع واستبدال قطع الغيار.",
-            ru: "Высококачественные диски для дисковых борон и плугов. Доступны в гладком и зубчатом исполнении, диаметром от 10 до 36 дюймов и толщиной от 2 до 12 мм. Идеальны для обслуживания ферм и замены запчастей.",
-            pt: "Discos agrícolas de alta qualidade para grades e arados de discos. Disponíveis em designs lisos e dentados, com diâmetros de 10 a 36 polegadas e espessuras de 2mm a 12mm. Ideais para manutenção de fazendas e reposição de peças."
+        es: {
+            "Material": "Acero resistente al desgaste (Boro / 65Mn)",
+            "Tipo": "Liso / Dentado",
+            "Diámetro": "10\" - 36\" (254mm - 914mm)",
+            "Espesor": "2mm - 12mm",
+            "Peso": "0.86kg - 67.61kg",
+            "Embalaje": "25 / 50 / 100 piezas por cajón",
+            "Compatibilidad": "Gradas y arados de discos",
+            "Aplicación": "Labranza agrícola, preparación de lecho de siembra"
         },
-        features: {
-            en: [
-                "Wide size range: 10\" to 36\" diameter, 2mm to 12mm thickness",
-                "Plain and notched edge designs for different soil conditions",
-                "Wear-resistant steel for extended service life",
-                "Standard package quantities: 100 pcs, 50 pcs, or 25 pcs per carton",
-                "Compatible with most disc harrow and disc plough brands",
-                "Available in various hole configurations (center hole and bolt holes)",
-                "Suitable for light, medium, and heavy-duty tillage",
-                "Cost-effective OEM quality replacement parts"
-                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Not sure how to choose? Read our Disc Blade Buying Guide</a>"
-            ],
-            es: [
-                "Amplia gama de tamaños: 10\" a 36\" de diámetro, 2mm a 12mm de espesor",
-                "Bordes lisos y dentados para diferentes condiciones de suelo",
-                "Acero resistente al desgaste",
-                "Paquetes estándar: 100, 50 o 25 piezas por cajón",
-                "Compatibles con la mayoría de las marcas de gradas y arados",
-                "Configuraciones de orificios variadas",
-                "Adecuados para labranza ligera, media y pesada",
-                "Repuestos de calidad OEM a precio competitivo"
-                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Not sure how to choose? Read our Disc Blade Buying Guide</a>"
-            ],
-            fr: [
-                "Large gamme de tailles: 10\" à 36\" de diamètre, 2mm à 12mm d'épaisseur",
-                "Bords lisses et crantés pour différentes conditions de sol",
-                "Acier résistant à l'usure",
-                "Conditionnement standard: 100, 50 ou 25 pièces par carton",
-                "Compatibles avec la plupart des marques de herses et charrues",
-                "Configurations de trous variées",
-                "Adaptés au travail du sol léger, moyen et lourd",
-                "Pièces de rechange qualité OEM à prix compétitif"
-                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Vous ne savez pas comment choisir ? Lisez notre Guide d'Achat de Disques</a>"
-            ],
-            ar: [
-                "مجموعة واسعة من الأحجام: قطر 10 إلى 36 بوصة، سمك 2 إلى 12 ملم",
-                "حواف عادية ومسننة لظروف التربة المختلفة",
-                "صلب مقاوم للتآكل",
-                "تغليف قياسي: 100 أو 50 أو 25 قطعة لكل كرتون",
-                "متوافقة مع معظم ماركات المشاط والمحاريث",
-                "تكوينات ثقوب متنوعة",
-                "مناسبة للحراثة الخفيفة والمتوسطة والثقيلة",
-                "قطع غيار بجودة OEM وبأسعار تنافسية"
-                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 لست متأكداً من كيفية الاختيار؟ اقرأ دليل شراء أقراص المحراث الخاص بنا</a>"
-            ],
-            ru: [
-                "Широкий размерный ряд: диаметр 10-36 дюймов, толщина 2-12 мм",
-                "Гладкие и зубчатые края для разных почв",
-                "Износостойкая сталь",
-                "Стандартная упаковка: 100, 50 или 25 шт. в коробке",
-                "Совместимость с большинством марок борон и плугов",
-                "Различные конфигурации отверстий",
-                "Подходит для легкой, средней и тяжелой обработки",
-                "Качество OEM по конкурентоспособной цене"
-                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Не уверены, как выбрать? Читайте наше Руководство по покупке дисков</a>"
-            pt: [
-                "Ampla gama de tamanhos: diâmetro de 10\" a 36\", espessura de 2mm a 12mm",
-                "Bordas lisas e dentadas para diferentes condições de solo",
-                "Aço resistente ao desgaste",
-                "Embalagem padrão: 100, 50 ou 25 peças por caixa",
-                "Compatível com a maioria das marcas de grades e arados",
-                "Configurações de furos variadas",
-                "Adequado para preparo do solo leve, médio e pesado",
-                "Peças de reposição com qualidade OEM a preço competitivo"
-                "<a href='news.html?id=12' target='_blank' class='text-[#2E7D32] font-bold underline hover:text-green-800'>👉 Não tem certeza de como escolher? Leia nosso Guia de Compra de Discos</a>"
-            ]
+        fr: {
+            "Matériau": "Acier résistant à l'usure (Bore / 65Mn)",
+            "Type": "Lisse / Cranté",
+            "Diamètre": "10\" - 36\" (254mm - 914mm)",
+            "Épaisseur": "2mm - 12mm",
+            "Poids": "0.86kg - 67.61kg",
+            "Emballage": "25 / 50 / 100 pièces par carton",
+            "Compatibilité": "Herses et charrues à disques",
+            "Application": "Travail du sol agricole, préparation du lit de semences"
         },
-        specs: {
-            en: {
-                "Material": "Wear-resistant steel (Boron steel / 65Mn)",
-                "Type": "Plain / Notched",
-                "Diameter Range": "10\" - 36\" (254mm - 914mm)",
-                "Thickness Range": "2mm - 12mm",
-                "Weight Range": "0.86kg - 67.61kg",
-                "Package": "25 / 50 / 100 pcs per carton",
-                "Compatibility": "Disc harrows, disc ploughs, tillage equipment",
-                "Application": "Agricultural tillage, seedbed preparation, stubble cleaning"
-            },
-            es: {
-                "Material": "Acero resistente al desgaste (Boro / 65Mn)",
-                "Tipo": "Liso / Dentado",
-                "Diámetro": "10\" - 36\" (254mm - 914mm)",
-                "Espesor": "2mm - 12mm",
-                "Peso": "0.86kg - 67.61kg",
-                "Embalaje": "25 / 50 / 100 piezas por cajón",
-                "Compatibilidad": "Gradas y arados de discos",
-                "Aplicación": "Labranza agrícola, preparación de lecho de siembra"
-            },
-            fr: {
-                "Matériau": "Acier résistant à l'usure (Bore / 65Mn)",
-                "Type": "Lisse / Cranté",
-                "Diamètre": "10\" - 36\" (254mm - 914mm)",
-                "Épaisseur": "2mm - 12mm",
-                "Poids": "0.86kg - 67.61kg",
-                "Emballage": "25 / 50 / 100 pièces par carton",
-                "Compatibilité": "Herses et charrues à disques",
-                "Application": "Travail du sol agricole, préparation du lit de semences"
-            },
-            ar: {
-                "المادة": "صلب مقاوم للتآكل (صلب البورون / 65Mn)",
-                "النوع": "عادي / مسنن",
-                "القطر": "10 - 36 بوصة (254 - 914 ملم)",
-                "السماكة": "2 - 12 ملم",
-                "الوزن": "0.86 - 67.61 كجم",
-                "التغليف": "25 / 50 / 100 قطعة لكل كرتون",
-                "التوافق": "المشاط والمحاريث القرصية",
-                "التطبيق": "الحراثة الزراعية، تجهيز أحواض البذور"
-            },
-            ru: {
-                "Материал": "Износостойкая сталь (борсодержащая / 65Mn)",
-                "Тип": "Гладкий / Зубчатый",
-                "Диаметр": "10-36 дюймов (254-914 мм)",
-                "Толщина": "2-12 мм",
-                "Вес": "0.86-67.61 кг",
-                "Упаковка": "25 / 50 / 100 шт. в коробке",
-                "Совместимость": "Дисковые бороны и плуги",
-                "Применение": "Обработка почвы, подготовка грядок"
-            },
-            pt: {
-                "Material": "Aço resistente ao desgaste (Boro / 65Mn)",
-                "Tipo": "Liso / Dentado",
-                "Diâmetro": "10\" - 36\" (254mm - 914mm)",
-                "Espessura": "2mm - 12mm",
-                "Peso": "0.86kg - 67.61kg",
-                "Embalagem": "25 / 50 / 100 peças por caixa",
-                "Compatibilidade": "Grades e arados de discos",
-                "Aplicação": "Preparo do solo agrícola, preparação de canteiros"
-            }
+        ar: {
+            "المادة": "صلب مقاوم للتآكل (صلب البورون / 65Mn)",
+            "النوع": "عادي / مسنن",
+            "القطر": "10 - 36 بوصة (254 - 914 ملم)",
+            "السماكة": "2 - 12 ملم",
+            "الوزن": "0.86 - 67.61 كجم",
+            "التغليف": "25 / 50 / 100 قطعة لكل كرتون",
+            "التوافق": "المشاط والمحاريث القرصية",
+            "التطبيق": "الحراثة الزراعية، تجهيز أحواض البذور"
         },
-        inquiry: {
-            minOrder: "100 pcs (small sizes) / 25 pcs (large sizes)",
-            leadTime: "15-30 days",
-            warranty: "6-12 months",
-            moq: "25 pcs",
-            shipping: "FOB Qingdao / CIF available",
-            application: "Disc harrow and disc plough replacement parts, agricultural tillage equipment maintenance",
-            customization: "Plain or notched design, size and thickness customization available"
+        ru: {
+            "Материал": "Износостойкая сталь (борсодержащая / 65Mn)",
+            "Тип": "Гладкий / Зубчатый",
+            "Диаметр": "10-36 дюймов (254-914 мм)",
+            "Толщина": "2-12 мм",
+            "Вес": "0.86-67.61 кг",
+            "Упаковка": "25 / 50 / 100 шт. в коробке",
+            "Совместимость": "Дисковые бороны и плуги",
+            "Применение": "Обработка почвы, подготовка грядок"
+        },
+        pt: {
+            "Material": "Aço resistente ao desgaste (Boro / 65Mn)",
+            "Tipo": "Liso / Dentado",
+            "Diâmetro": "10\" - 36\" (254mm - 914mm)",
+            "Espessura": "2mm - 12mm",
+            "Peso": "0.86kg - 67.61kg",
+            "Embalagem": "25 / 50 / 100 peças por caixa",
+            "Compatibilidade": "Grades e arados de discos",
+            "Aplicação": "Preparo do solo agrícola, preparação de canteiros"
         }
     },
+    inquiry: {
+        minOrder: "100 pcs (small sizes) / 25 pcs (large sizes)",
+        leadTime: "15-30 days",
+        warranty: "6-12 months",
+        moq: "25 pcs",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Disc harrow and disc plough replacement parts, agricultural tillage equipment maintenance",
+        customization: "Plain or notched design, size and thickness customization available"
+    }
+},
         // ============================================================
     //  🚜 拖拉机 → TTB系列 (90-120HP 重型拖拉机)
     // ============================================================
