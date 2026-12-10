@@ -12171,6 +12171,224 @@ const Products = [
         customization: "Please specify your required horsepower (HP), fuel system preference (Mechanical/Electronic/Common Rail), and target emission standard (EPA, E-MARK, etc.) when ordering."
     }
 },
+// ============================================================
+//  🌾 农机具 → 割草机械 → 零转向割草机 (Zero Turn Mower)
+// ============================================================
+{
+    id: "MW-002", 
+    category: "farm-machinery",
+    subCategory: "mowing",
+    image: "/image/zero-turn-mower-he54.jpg", // 请替换为你的真实图片路径
+    name: {
+        en: "HE-54 Commercial Zero Turn Mower - 26HP Twin-Cylinder Riding Lawn Mower",
+        es: "Cortacésped de Radio de Giro Cero HE-54 - Cortacésped Comercial de 26HP",
+        fr: "Tondeuse à Rayon de Braquage Zéro HE-54 - Tondeuse Commerciale 26CV",
+        ar: "جزازة عشب ذات دوران صفري HE-54 - جزازة تجارية 26 حصان",
+        ru: "Коммерческая газонокосилка с нулевым радиусом поворота HE-54 - 26 л.с.",
+        pt: "Cortador de Grama Zero Turn HE-54 - Cortador Comercial de 26HP"
+    },
+    desc: {
+        en: "Transform your lawn care efficiency with the HE-54 Commercial Zero Turn Mower. Powered by a robust 26HP twin-cylinder OHV engine (803cc) and equipped with a massive 54-inch, 3-blade cutting deck, it delivers professional-grade performance for large estates, parks, and commercial landscaping. Featuring an electronic PTO clutch, 15-gear knob control for cutting height (25-114mm), and a luxury 4-way adjustable seat, it ensures maximum comfort and precision. With a top speed of 11.2 km/h, this belt-driven mower significantly reduces mowing time while providing a perfectly manicured finish.",
+        es: "Transforme la eficiencia de su césped con la cortacésped HE-54. Equipada con un motor OHV de 26HP y una plataforma de corte de 54 pulgadas, ofrece un rendimiento de nivel profesional. Cuenta con embrague PTO electrónico, control de altura de 15 marchas y un asiento de lujo ajustable en cuatro direcciones.",
+        fr: "Transformez l'efficacité de l'entretien de votre pelouse avec la tondeuse HE-54. Équipée d'un moteur OHV de 26CV et d'un plateau de coupe de 54 pouces, elle offre des performances de niveau professionnel. Elle dispose d'un embrayage PTO électronique, d'un réglage de hauteur à 15 vitesses et d'un siège de luxe réglable dans quatre directions.",
+        ar: "قم بتحويل كفاءة العناية بحديقتك مع جزازة HE-54. مزودة بمحرك OHV بقوة 26 حصانًا ومنصة قص بحجم 54 بوصة، وتوفر أداءً احترافيًا. تتميز بقابض PTO إلكتروني وتحكم بـ 15 تروسًا في ارتفاع القص ومقعد فاخر قابل للتعديل بأربع طرق.",
+        ru: "Преобразите эффективность ухода за газоном с помощью коммерческой газонокосилки HE-54. Оснащенная мощным двигателем OHV 26 л.с. и 54-дюймовой 3-ножевой декой, она обеспечивает профессиональную производительность. Имеет электронную муфту PTO, 15-ступенчатую регулировку высоты и роскошное сиденье с 4-сторонней регулировкой.",
+        pt: "Transforme a eficiência do cuidado com o seu gramado com o cortador HE-54. Equipado com um motor OHV de 26HP e uma plataforma de corte de 54 polegadas, oferece desempenho de nível profissional. Possui embreagem PTO eletrônica, controle de altura de 15 marchas e assento de luxo ajustável em quatro direções."
+    },
+    features: {
+        en: [
+            "Powerful 26HP/3600rpm Twin-Cylinder OHV Engine (803cc) for tackling thick grass effortlessly.",
+            "54-Inch Cutting Width with 3 Heavy-Duty Blades for maximum mowing efficiency.",
+            "Electronic PTO Clutch: Allows for easy engagement and disengagement of the blades.",
+            "Luxury 4-Way Adjustable Seat: Meets different operator needs for extended comfort.",
+            "15-Gear Knob Control for Chassis Lift: Easily adjust cutting height from 25mm to 114mm.",
+            "Professional Lawn Tires: Larger tires (Front 13x6.5, Rear 20x12) provide superior stability and traction.",
+            "Fast Travel Speed: 11.2 km/h forward and 5.6 km/h astern to reduce job time.",
+            "Belt Drive System: Reliable and easy to maintain.",
+            "Large 13.2L Fuel Tank for extended operating hours without frequent refueling.",
+            "Heavy-Duty Build: Weighs 318 kg, ensuring stability on uneven terrain."
+        ],
+        es: [
+            "Potente motor OHV de 26HP/3600rpm (803cc) de dos cilindros.",
+            "Ancho de corte de 54 pulgadas con 3 cuchillas de servicio pesado.",
+            "Embrague PTO electrónico para un acoplamiento fácil.",
+            "Asiento de lujo ajustable en 4 direcciones.",
+            "Control de perilla de 15 marchas para elevación del chasis (25-114mm).",
+            "Neumáticos profesionales para césped para mayor estabilidad.",
+            "Velocidad de avance de 11.2 km/h y marcha atrás de 5.6 km/h.",
+            "Sistema de transmisión por correa confiable.",
+            "Tanque de combustible de 13.2L.",
+            "Construcción resistente (318 kg)."
+        ],
+        fr: [
+            "Moteur OHV bicylindre puissant de 26CV/3600tr/min (803cc).",
+            "Largeur de coupe de 54 pouces avec 3 lames robustes.",
+            "Embrayage PTO électronique.",
+            "Siège de luxe réglable dans 4 directions.",
+            "Contrôle par bouton à 15 vitesses pour le levage du châssis (25-114mm).",
+            "Pneus de pelouse professionnels pour une meilleure stabilité.",
+            "Vitesse avant de 11,2 km/h et arrière de 5,6 km/h.",
+            "Système d'entraînement par courroie fiable.",
+            "Réservoir de carburant de 13,2 L.",
+            "Construction robuste (318 kg)."
+        ],
+        ar: [
+            "محرك OHV قوي ثنائي الأسطوانات بقوة 26 حصانًا (803 سم مكعب).",
+            "عرض قطع 54 بوصة مع 3 شفرات للخدمة الشاقة.",
+            "قابض PTO إلكتروني.",
+            "مقعد فاخر قابل للتعديل بأربع طرق.",
+            "تحكم بـ 15 تروسًا لرفع الهيكل (25-114 ملم).",
+            "إطارات عشب احترافية لثبات أفضل.",
+            "سرعة أمامية 11.2 كم/ساعة وخلفية 5.6 كم/ساعة.",
+            "نظام نقل حركة بالحزام موثوق.",
+            "خزان وقود بسعة 13.2 لتر.",
+            "بناء متين (318 كجم)."
+        ],
+        ru: [
+            "Мощный двухцилиндровый двигатель OHV 26 л.с. (803 куб. см).",
+            "Ширина скашивания 54 дюйма с 3 усиленными ножами.",
+            "Электронная муфта PTO.",
+            "Роскошное сиденье с регулировкой в 4 направлениях.",
+            "15-ступенчатая регулировка высоты шасси (25-114 мм).",
+            "Профессиональные газонные шины для лучшей устойчивости.",
+            "Скорость вперед 11,2 км/ч и назад 5,6 км/ч.",
+            "Надежный ременной привод.",
+            "Топливный бак на 13,2 л.",
+            "Прочная конструкция (318 кг)."
+        ],
+        pt: [
+            "Motor OHV bicilíndrico potente de 26HP/3600rpm (803cc).",
+            "Largura de corte de 54 polegadas com 3 lâminas reforçadas.",
+            "Embreagem PTO eletrônica.",
+            "Assento de luxo ajustável em 4 direções.",
+            "Controle de botão de 15 marchas para elevação do chassi (25-114mm).",
+            "Pneus profissionais para gramado para maior estabilidade.",
+            "Velocidade à frente de 11,2 km/h e à ré de 5,6 km/h.",
+            "Sistema de transmissão por correia confiável.",
+            "Tanque de combustível de 13,2L.",
+            "Construção resistente (318 kg)."
+        ]
+    },
+    specs: {
+        en: {
+            "Model": "HE-54",
+            "Cutting Width": "54\" (1371 mm), 3 Blades",
+            "Cutting Height": "25-114 mm",
+            "Engine Type": "4-Stroke, Twin-Cylinder, OHV",
+            "Power": "26 HP / 3600 rpm",
+            "Displacement": "803 cc",
+            "Chassis Lift": "15 Gear / Knob Control",
+            "Drive Mode": "Belt Drive",
+            "Tank Capacity": "13.2 L",
+            "Forward Speed": "11.2 km/h",
+            "Astern Speed": "5.6 km/h",
+            "Front Wheel Size": "13 x 6.5 inches",
+            "Rear Wheel Size": "20 x 12 inches",
+            "PTO Clutch": "Electronic Clutch",
+            "Packaging Dimensions": "2100 × 1500 × 1300 mm",
+            "Machine Weight": "318 kg"
+        },
+        es: {
+            "Modelo": "HE-54",
+            "Ancho de Corte": "54\" (1371 mm), 3 Cuchillas",
+            "Altura de Corte": "25-114 mm",
+            "Tipo de Motor": "4 Tiempos, Bicilíndrico, OHV",
+            "Potencia": "26 HP / 3600 rpm",
+            "Cilindrada": "803 cc",
+            "Elevación de Chasis": "15 Marchas / Control de Perilla",
+            "Modo de Transmisión": "Correa",
+            "Capacidad del Tanque": "13.2 L",
+            "Velocidad de Avance": "11.2 km/h",
+            "Velocidad de Retroceso": "5.6 km/h",
+            "Tamaño Rueda Delantera": "13 x 6.5 pulgadas",
+            "Tamaño Rueda Trasera": "20 x 12 pulgadas",
+            "Embrague PTO": "Embrague Electrónico",
+            "Dimensiones de Embalaje": "2100 × 1500 × 1300 mm",
+            "Peso de la Máquina": "318 kg"
+        },
+        fr: {
+            "Modèle": "HE-54",
+            "Largeur de Coupe": "54\" (1371 mm), 3 Lames",
+            "Hauteur de Coupe": "25-114 mm",
+            "Type de Moteur": "4 Temps, Bicylindre, OHV",
+            "Puissance": "26 CV / 3600 tr/min",
+            "Cylindrée": "803 cc",
+            "Levage du Châssis": "15 Vitesses / Contrôle par Bouton",
+            "Mode d'Entraînement": "Courroie",
+            "Capacité du Réservoir": "13.2 L",
+            "Vitesse Avant": "11.2 km/h",
+            "Vitesse Arrière": "5.6 km/h",
+            "Taille des Roues Avant": "13 x 6.5 pouces",
+            "Taille des Roues Arrière": "20 x 12 pouces",
+            "Embrayage PTO": "Embrayage Électronique",
+            "Dimensions d'Emballage": "2100 × 1500 × 1300 mm",
+            "Poids de la Machine": "318 kg"
+        },
+        ar: {
+            "الموديل": "HE-54",
+            "عرض القص": "54 بوصة (1371 ملم)، 3 شفرات",
+            "ارتفاع القص": "25-114 ملم",
+            "نوع المحرك": "رباعي الأشواط، ثنائي الأسطوانات، OHV",
+            "القوة": "26 حصان / 3600 دورة في الدقيقة",
+            "الإزاحة": "803 سم مكعب",
+            "رفع الهيكل": "15 تروس / تحكم بمقبض",
+            "وضع الدفع": "حزام",
+            "سعة الخزان": "13.2 لتر",
+            "السرعة الأمامية": "11.2 كم/ساعة",
+            "السرعة الخلفية": "5.6 كم/ساعة",
+            "حجم العجلة الأمامية": "13 × 6.5 بوصة",
+            "حجم العجلة الخلفية": "20 × 12 بوصة",
+            "قابض PTO": "قابض إلكتروني",
+            "أبعاد التغليف": "2100 × 1500 × 1300 ملم",
+            "وزن الماكينة": "318 كجم"
+        },
+        ru: {
+            "Модель": "HE-54",
+            "Ширина Скашивания": "54\" (1371 мм), 3 ножа",
+            "Высота Скашивания": "25-114 мм",
+            "Тип Двигателя": "4-тактный, двухцилиндровый, OHV",
+            "Мощность": "26 л.с. / 3600 об/мин",
+            "Рабочий Объем": "803 куб. см",
+            "Подъем Шасси": "15 передач / регулировка ручкой",
+            "Тип Привода": "Ременной",
+            "Объем Бака": "13,2 л",
+            "Скорость Вперед": "11,2 км/ч",
+            "Скорость Назад": "5,6 км/ч",
+            "Размер Передних Колес": "13 x 6,5 дюймов",
+            "Размер Задних Колес": "20 x 12 дюймов",
+            "Муфта PTO": "Электронная муфта",
+            "Габариты Упаковки": "2100 × 1500 × 1300 мм",
+            "Вес Машины": "318 кг"
+        },
+        pt: {
+            "Modelo": "HE-54",
+            "Largura de Corte": "54\" (1371 mm), 3 Lâminas",
+            "Altura de Corte": "25-114 mm",
+            "Tipo de Motor": "4 Tempos, Bicilíndrico, OHV",
+            "Potência": "26 HP / 3600 rpm",
+            "Cilindrada": "803 cc",
+            "Elevação do Chassi": "15 Marchas / Controle de Botão",
+            "Modo de Transmissão": "Correia",
+            "Capacidade do Tanque": "13,2 L",
+            "Velocidade à Frente": "11,2 km/h",
+            "Velocidade à Ré": "5,6 km/h",
+            "Tamanho do Pneu Dianteiro": "13 x 6,5 polegadas",
+            "Tamanho do Pneu Traseiro": "20 x 12 polegadas",
+            "Embreagem PTO": "Embreagem Eletrônica",
+            "Dimensões da Embalagem": "2100 × 1500 × 1300 mm",
+            "Peso da Máquina": "318 kg"
+        }
+    },
+    inquiry: {
+        minOrder: "1 unit",
+        leadTime: "20-35 days",
+        warranty: "12 months",
+        moq: "1 unit",
+        shipping: "FOB Qingdao / CIF available",
+        application: "Large estates, commercial landscaping, parks, golf courses, sports fields",
+        customization: "Please specify if you need specific tire treads or grass collection accessories for your local market."
+    }
+},
 ];
 // ============================================================
 //  导出数据供其他页面使用
